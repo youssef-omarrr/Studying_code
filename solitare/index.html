@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14'%3E%3Crect x='1' y='2' width='8' height='11' rx='1' fill='%23008080' stroke='%23000'/%3E%3Crect x='5' y='1' width='8' height='11' rx='1' fill='%23fff' stroke='%23000'/%3E%3Cpath d='M9 4l2 2.5L9 9 7 6.5z' fill='%23c00'/%3E%3C/svg%3E">
+<title>Solitaire, no script</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="pen-header"><p>Windows Solitaire · Created by Wes Cherry · Ported by Agustin Capeletto</p></header>
+
+<!-- State & deal -->
+<div class=nu-rseed-deal style="--game-s:1"><div class=nu-rseed-r-deal><div class=nu-ent-h-deal><div class=sol-s>
+  <div class=sol><div class=sol-u><div class=pile-w1><div class=pile-w2><div class=pile-bank><div class=sol-r>
+    <div class=game-calc><div class=g1><div class=undo-wash><div class=undo-bank><div class=cg><div class=rbw><div class=rbi><div class=rba><div class=in2>
+      <div class=keep><div class=kb><i class="gw gw0"></i></div><div class=kb><i class="gw gw1"></i></div></div></div></div></div></div></div></div></div></div></div>
+  <div class=deck-map>
+    <div class=deck-row style="--Dn:0;--D3:var(--D1r);--D4:var(--D1s);--D5:var(--D1t);--D6:var(--D1u);--D7:var(--D1v);">
+    <div class=deck-row style="--Dn:1;--D8:var(--D1r);--D9:var(--D1s);--Da:var(--D1t);--Db:var(--D1u);--Dc:var(--D1v);">
+    <div class=deck-row style="--Dn:2;--Dd:var(--D1r);--De:var(--D1s);--Df:var(--D1t);--Dg:var(--D1u);--Dh:var(--D1v);">
+    <div class=deck-row style="--Dn:3;--Di:var(--D1r);--Dj:var(--D1s);--Dk:var(--D1t);--Dl:var(--D1u);--Dm:var(--D1v);">
+
+<!-- Window -->
+<div class=sol-ui><div class=sol-ur>
+  <input type=radio name=bk id=bk0 tabindex=-1><input type=radio name=bk id=bk1 tabindex=-1><input type=radio name=bk id=bk2 tabindex=-1><input type=radio name=bk id=bk3 tabindex=-1><input type=radio name=bk id=bk4 tabindex=-1><input type=radio name=bk id=bk5 tabindex=-1><input type=radio name=bk id=bk6 tabindex=-1><input type=radio name=bk id=bk7 tabindex=-1><input type=radio name=bk id=bk8 tabindex=-1><input type=radio name=bk id=bk9 checked tabindex=-1><input type=radio name=bk id=bk10 tabindex=-1><input type=radio name=bk id=bk11 tabindex=-1>
+  <input type=checkbox id=dk tabindex=-1><input type=checkbox id=hw tabindex=-1><input type=checkbox id=ab tabindex=-1><input type=checkbox id=ht tabindex=-1>
+  <div class=nu-vp><input type=checkbox id=wk-c tabindex=-1>
+    <div class="dw sw"><i class=grip></i>
+      <div class=fc>
+        <div class=title><span><i class=ico></i>Solitaire</span><span class=tb><b class=mn></b><b class=mx></b><b class=cl></b></span></div>
+        <!-- Menu -->
+        <div class=menu>
+          <div class="m gm" tabindex=0><u>G</u>ame<div class=pop>
+            <div class="mi game-act-deal"><input type=checkbox class="mi-k act s6" tabindex=0 aria-label="Deal"><u>D</u>eal</div>
+            <div class="mi game-act-undo"><input type=checkbox class="mi-k act s0 s6" tabindex=0 aria-label="Undo"><u>U</u>ndo</div>
+            <label for=ht class=ht-m tabindex=-1><u>H</u>int</label>
+            <hr>
+            <label for=dk tabindex=-1>De<u>c</u>k...</label>
+            <hr>
+            <div class="mi game-act-draw1 d1"><input type=checkbox class="mi-k act s1 s6" tabindex=0 aria-label="Draw One">Draw One</div>
+            <div class="mi game-act-draw3 d3"><input type=checkbox class="mi-k act s0 s1 s6" tabindex=0 aria-label="Draw Three">Draw Three</div>
+            <hr>
+            <div class="mi game-act-veg vg"><input type=checkbox class="mi-k act s2 s6" tabindex=0 aria-label="Vegas Scoring"><u>V</u>egas Scoring</div></div></div>
+          <div class="m hp" tabindex=0><u>H</u>elp<div class=pop>
+            <label for=hw tabindex=-1><u>H</u>elp Topics</label>
+            <hr>
+            <label for=ab tabindex=-1><u>A</u>bout Solitaire</label></div></div></div>
+        <!-- Cards -->
+        <div class=felt><div class=sol-da><div class=sol-dr><div class=sol-b tabindex=-1><div class=nu-dd><div class=nu-dd-in><label class=wk-s for=wk-c>
+          <div class=card-rack>
+            <div class=card-suit>
+              <div class="nu-dd-w nu-c act" data-source=0><span class=nu-dd-g></span><i class=kc data-card=0 style="--dl:57.54s"></i></div>
+              <div class="nu-dd-w nu-c act s0" data-source=1><span class=nu-dd-g></span><i class=kc data-card=1 style="--dl:51.39s"></i></div>
+              <div class="nu-dd-w nu-c act s1" data-source=2><span class=nu-dd-g></span><i class=kc data-card=2 style="--dl:46.05s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1" data-source=3><span class=nu-dd-g></span><i class=kc data-card=3 style="--dl:40.39s"></i></div>
+              <div class="nu-dd-w nu-c act s2" data-source=4><span class=nu-dd-g></span><i class=kc data-card=4 style="--dl:36.57s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s2" data-source=5><span class=nu-dd-g></span><i class=kc data-card=5 style="--dl:30.43s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s2" data-source=6><span class=nu-dd-g></span><i class=kc data-card=6 style="--dl:24.32s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s2" data-source=7><span class=nu-dd-g></span><i class=kc data-card=7 style="--dl:19.76s"></i></div>
+              <div class="nu-dd-w nu-c act s3" data-source=8><span class=nu-dd-g></span><i class=kc data-card=8 style="--dl:13.86s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s3" data-source=9><span class=nu-dd-g></span><i class=kc data-card=9 style="--dl:11.28s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s3" data-source=10><span class=nu-dd-g></span><i class=kc data-card=10 style="--dl:6.2s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s3" data-source=11><span class=nu-dd-g></span><i class=kc data-card=11 style="--dl:2.3s"></i></div>
+              <div class="nu-dd-w nu-c act s2 s3" data-source=12><span class=nu-dd-g></span><i class=kc data-card=12 style="--dl:0s"></i></div></div>
+            <div class=card-suit>
+              <div class="nu-dd-w nu-c act s0 s2 s3" data-source=13><span class=nu-dd-g></span><i class=kc data-card=13 style="--dl:58.64s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s2 s3" data-source=14><span class=nu-dd-g></span><i class=kc data-card=14 style="--dl:53.03s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s2 s3" data-source=15><span class=nu-dd-g></span><i class=kc data-card=15 style="--dl:46.87s"></i></div>
+              <div class="nu-dd-w nu-c act s4" data-source=16><span class=nu-dd-g></span><i class=kc data-card=16 style="--dl:42.03s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s4" data-source=17><span class=nu-dd-g></span><i class=kc data-card=17 style="--dl:37.23s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s4" data-source=18><span class=nu-dd-g></span><i class=kc data-card=18 style="--dl:31.09s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s4" data-source=19><span class=nu-dd-g></span><i class=kc data-card=19 style="--dl:25.97s"></i></div>
+              <div class="nu-dd-w nu-c act s2 s4" data-source=20><span class=nu-dd-g></span><i class=kc data-card=20 style="--dl:20.42s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s2 s4" data-source=21><span class=nu-dd-g></span><i class=kc data-card=21 style="--dl:15.52s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s2 s4" data-source=22><span class=nu-dd-g></span><i class=kc data-card=22 style="--dl:12.11s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s2 s4" data-source=23><span class=nu-dd-g></span><i class=kc data-card=23 style="--dl:6.76s"></i></div>
+              <div class="nu-dd-w nu-c act s3 s4" data-source=24><span class=nu-dd-g></span><i class=kc data-card=24 style="--dl:2.97s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s3 s4" data-source=25><span class=nu-dd-g></span><i class=kc data-card=25 style="--dl:0.67s"></i></div></div>
+            <div class=card-suit>
+              <div class="nu-dd-w nu-c act s1 s3 s4" data-source=26><span class=nu-dd-g></span><i class=kc data-card=26 style="--dl:60.69s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s3 s4" data-source=27><span class=nu-dd-g></span><i class=kc data-card=27 style="--dl:55.49s"></i></div>
+              <div class="nu-dd-w nu-c act s2 s3 s4" data-source=28><span class=nu-dd-g></span><i class=kc data-card=28 style="--dl:48.92s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s2 s3 s4" data-source=29><span class=nu-dd-g></span><i class=kc data-card=29 style="--dl:44.08s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s2 s3 s4" data-source=30><span class=nu-dd-g></span><i class=kc data-card=30 style="--dl:38.06s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s2 s3 s4" data-source=31><span class=nu-dd-g></span><i class=kc data-card=31 style="--dl:33.15s"></i></div>
+              <div class="nu-dd-w nu-c act s5" data-source=32><span class=nu-dd-g></span><i class=kc data-card=32 style="--dl:26.8s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s5" data-source=33><span class=nu-dd-g></span><i class=kc data-card=33 style="--dl:21.45s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s5" data-source=34><span class=nu-dd-g></span><i class=kc data-card=34 style="--dl:16.33s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s5" data-source=35><span class=nu-dd-g></span><i class=kc data-card=35 style="--dl:12.8s"></i></div>
+              <div class="nu-dd-w nu-c act s2 s5" data-source=36><span class=nu-dd-g></span><i class=kc data-card=36 style="--dl:8.83s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s2 s5" data-source=37><span class=nu-dd-g></span><i class=kc data-card=37 style="--dl:3.8s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s2 s5" data-source=38><span class=nu-dd-g></span><i class=kc data-card=38 style="--dl:1.51s"></i></div></div>
+            <div class=card-suit>
+              <div class="nu-dd-w nu-c act s0 s1 s2 s5" data-source=39><span class=nu-dd-g></span><i class=kc data-card=39 style="--dl:61.92s"></i></div>
+              <div class="nu-dd-w nu-c act s3 s5" data-source=40><span class=nu-dd-g></span><i class=kc data-card=40 style="--dl:57.13s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s3 s5" data-source=41><span class=nu-dd-g></span><i class=kc data-card=41 style="--dl:49.47s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s3 s5" data-source=42><span class=nu-dd-g></span><i class=kc data-card=42 style="--dl:44.9s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s3 s5" data-source=43><span class=nu-dd-g></span><i class=kc data-card=43 style="--dl:38.47s"></i></div>
+              <div class="nu-dd-w nu-c act s2 s3 s5" data-source=44><span class=nu-dd-g></span><i class=kc data-card=44 style="--dl:33.69s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s2 s3 s5" data-source=45><span class=nu-dd-g></span><i class=kc data-card=45 style="--dl:29.27s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s2 s3 s5" data-source=46><span class=nu-dd-g></span><i class=kc data-card=46 style="--dl:23.92s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s2 s3 s5" data-source=47><span class=nu-dd-g></span><i class=kc data-card=47 style="--dl:16.87s"></i></div>
+              <div class="nu-dd-w nu-c act s4 s5" data-source=48><span class=nu-dd-g></span><i class=kc data-card=48 style="--dl:13.6s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s4 s5" data-source=49><span class=nu-dd-g></span><i class=kc data-card=49 style="--dl:9.83s"></i></div>
+              <div class="nu-dd-w nu-c act s1 s4 s5" data-source=50><span class=nu-dd-g></span><i class=kc data-card=50 style="--dl:5.04s"></i></div>
+              <div class="nu-dd-w nu-c act s0 s1 s4 s5" data-source=51><span class=nu-dd-g></span><i class=kc data-card=51 style="--dl:2.04s"></i></div></div></div></label>
+          <!-- Drop targets -->
+          <div class="nu-dd-w nu-tg act d-tab s2 s4 s5" style="--ti:0"><span class=nu-dd-g></span></div>
+          <div class="nu-dd-w nu-tg act d-tab s0 s2 s4 s5" style="--ti:1"><span class=nu-dd-g></span></div>
+          <div class="nu-dd-w nu-tg act d-tab s1 s2 s4 s5" style="--ti:2"><span class=nu-dd-g></span></div>
+          <div class="nu-dd-w nu-tg act d-tab s0 s1 s2 s4 s5" style="--ti:3"><span class=nu-dd-g></span></div>
+          <div class="nu-dd-w nu-tg act d-tab s3 s4 s5" style="--ti:4"><span class=nu-dd-g></span></div>
+          <div class="nu-dd-w nu-tg act d-tab s0 s3 s4 s5" style="--ti:5"><span class=nu-dd-g></span></div>
+          <div class="nu-dd-w nu-tg act d-tab s1 s3 s4 s5" style="--ti:6"><span class=nu-dd-g></span></div>
+          <div class="nu-dd-w nu-tg act d-fnd s0 s1 s3 s4 s5" style="--ti:0"><span class=nu-dd-g></span></div>
+          <div class="nu-dd-w nu-tg act d-fnd s2 s3 s4 s5" style="--ti:1"><span class=nu-dd-g></span></div>
+          <div class="nu-dd-w nu-tg act d-fnd s0 s2 s3 s4 s5" style="--ti:2"><span class=nu-dd-g></span></div>
+          <div class="nu-dd-w nu-tg act d-fnd s1 s2 s3 s4 s5" style="--ti:3"><span class=nu-dd-g></span></div></div></div>
+          <!-- Slots -->
+          <i class=wk-o></i><i class="stk-hit act s0 s1 s2 s6"></i><i class="base stk" style="left:11px;top:5px"></i><i class="base f" style="left:257px;top:5px"></i><i class="base f" style="left:339px;top:5px"></i><i class="base f" style="left:421px;top:5px"></i><i class="base f" style="left:503px;top:5px"></i>
+          <!-- Win animation -->
+          <div class=win-g><div class=win-t>
+            <div class=wc style="--wt0:0;--dx:-5;--p0:17.25;--y0:-28.75;--wsteps:36"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:67;--dx:-5;--p0:21.75;--y0:-54.5;--p1:123.5;--y1:103.25;--wsteps:42"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p><p><p b></div></div>
+            <div class=wc style="--wt0:151;--dx:3;--p0:7.75;--y0:1.5;--wsteps:27"><div class=wt><p><p><p><p><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:204;--dx:3;--p0:8.25;--y0:1;--wsteps:15"><div class=wt><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:230;--dx:-5;--p0:-6.5;--y0:3.75;--p1:88.75;--y1:138.75;--wsteps:36"><div class=wt><p><p><p><p><p><p><p><p><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:297;--dx:-5;--p0:-9.25;--y0:-2.75;--p1:85.5;--y1:130.75;--wsteps:42"><div class=wt><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:380;--dx:-4;--p0:-0.25;--y0:6.25;--p1:94.5;--y1:139.75;--wsteps:63"><div class=wt><p><p><p><p><p><p><p><p><p j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:504;--dx:-5;--p0:-8.25;--y0:-0.75;--p1:86.5;--y1:132.75;--wsteps:60"><div class=wt><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:620;--dx:-6;--p0:3.5;--y0:6.75;--wsteps:30"><div class=wt><p><p><p><p><p><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:676;--dx:-2;--p0:-4.75;--y0:5.5;--p1:89.25;--y1:137;--p2:165.25;--y2:221;--p3:228.25;--y3:280.25;--wsteps:105"><div class=wt><p><p><p><p><p><p><p><p><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c l><p d></div></div>
+            <div class=wc style="--wt0:883;--dx:-5;--p0:-3.75;--y0:6.5;--p1:90.25;--y1:137.5;--wsteps:51"><div class=wt><p><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:983;--dx:-4;--p0:-6.25;--y0:3.25;--p1:88.5;--y1:136.75;--p2:165.75;--y2:222.75;--wsteps:75"><div class=wt><p><p><p><p><p><p><p><p j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p c><p c><p c></div></div>
+            <div class=wc style="--wt0:1128;--dx:-4;--p0:-9.75;--y0:-2.5;--p1:86.25;--y1:131.25;--wsteps:42"><div class=wt><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:1211;--dx:-6;--p0:-4.5;--y0:5.75;--p1:88.75;--y1:137.75;--wsteps:36"><div class=wt><p><p><p><p><p><p><p><p><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:1280;--dx:2;--p0:12.75;--y0:-12.5;--p1:109.25;--y1:127;--wsteps:42"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:1360;--dx:3;--p0:4.75;--y0:4.75;--wsteps:15"><div class=wt><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:1386;--dx:-2;--p0:21.5;--y0:-53.25;--p1:122.25;--y1:97.75;--wsteps:84"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p><p><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:1552;--dx:3;--p0:9.75;--y0:-3.5;--p1:104.5;--y1:129.75;--wsteps:42"><div class=wt><p><p><p><p><p><p><p><p><p><p><p f j><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:1633;--dx:3;--p0:13.25;--y0:-12.75;--wsteps:27"><div class=wt><p><p><p><p><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:1687;--dx:-2;--p0:22.5;--y0:-59.25;--p1:124.75;--y1:99;--p2:206.75;--y2:198;--p3:274.5;--y3:262.75;--wsteps:147"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b g k><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c l><p d><p d><p d><p d><p d><p d><p d><p d></div></div>
+            <div class=wc style="--wt0:1976;--dx:-5;--p0:-9.5;--y0:-3.25;--p1:85.75;--y1:131.75;--wsteps:33"><div class=wt><p><p><p><p><p><p><p><p f j><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:2042;--dx:-4;--p0:11.5;--y0:-9.25;--p1:106.75;--y1:125.5;--wsteps:54"><div class=wt><p><p><p><p><p><p><p><p><p><p><p j><p b><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:2145;--dx:-2;--p0:4.5;--y0:4.75;--p1:99.75;--y1:139;--p2:176.5;--y2:223.75;--p3:239.5;--y3:277.75;--wsteps:126"><div class=wt><p><p><p><p><p><p><p><p><p><p j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b k><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c h l><p d><p d><p d><p d><p d><p d></div></div>
+            <div class=wc style="--wt0:2392;--dx:2;--p0:24.75;--y0:-76;--wsteps:21"><div class=wt><p><p><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:2432;--dx:-2;--p0:0.5;--y0:5.75;--p1:93.75;--y1:137;--p2:170.5;--y2:221.75;--wsteps:84"><div class=wt><p><p><p><p><p><p><p><p><p j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b k><p c><p c><p c><p c><p c></div></div>
+            <div class=wc style="--wt0:2597;--dx:-5;--p0:11.75;--y0:-10.5;--p1:108.25;--y1:129;--wsteps:42"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:2680;--dx:-2;--p0:12.75;--y0:-13.5;--p1:109.25;--y1:126.75;--p2:187.25;--y2:213;--p3:252.5;--y3:272.75;--wsteps:126"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b k><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c h l><p d><p d><p d><p d></div></div>
+            <div class=wc style="--wt0:2927;--dx:-5;--p0:8.25;--y0:-0.5;--p1:104.25;--y1:133.5;--wsteps:60"><div class=wt><p><p><p><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:3043;--dx:-5;--p0:6.75;--y0:1.5;--p1:101.75;--y1:131.75;--wsteps:33"><div class=wt><p><p><p><p><p><p><p><p><p><p><p b></div></div>
+            <div class=wc style="--wt0:3109;--dx:-2;--p0:25.25;--y0:-77.75;--p1:128.25;--y1:82;--p2:213.25;--y2:187.5;--wsteps:105"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b g k><p c><p c><p c><p c><p c></div></div>
+            <div class=wc style="--wt0:3315;--dx:3;--p0:5.5;--y0:3.75;--wsteps:27"><div class=wt><p><p><p><p><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:3369;--dx:-2;--p0:23.5;--y0:-66.25;--p1:125.75;--y1:92;--p2:209.75;--y2:193;--p3:277.5;--y3:257.75;--wsteps:144"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b k><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c h l><p d><p d><p d><p d><p d><p d></div></div>
+            <div class=wc style="--wt0:3657;--dx:-5;--p0:-1.5;--y0:5.75;--p1:91.75;--y1:137.75;--wsteps:33"><div class=wt><p><p><p><p><p><p><p><p><p j><p b><p b></div></div>
+            <div class=wc style="--wt0:3723;--dx:-5;--p0:6.25;--y0:3.5;--p1:100.25;--y1:134.25;--wsteps:42"><div class=wt><p><p><p><p><p><p><p><p><p><p><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:3806;--dx:4;--p0:19.25;--y0:-41;--wsteps:21"><div class=wt><p><p><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:3847;--dx:-3;--p0:-7.5;--y0:0.75;--p1:87.75;--y1:135;--p2:164.5;--y2:219.75;--wsteps:96"><div class=wt><p><p><p><p><p><p><p><p j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b k><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c></div></div>
+            <div class=wc style="--wt0:4039;--dx:2;--p0:-3.5;--y0:4.75;--p1:91.75;--y1:139;--p2:168.5;--y2:223.75;--wsteps:84"><div class=wt><p><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b g k><p c><p c><p c><p c><p c></div></div>
+            <div class=wc style="--wt0:4203;--dx:-2;--p0:9.5;--y0:-4.25;--p1:104.75;--y1:130;--p2:183.25;--y2:219.75;--wsteps:105"><div class=wt><p><p><p><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b k><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c></div></div>
+            <div class=wc style="--wt0:4408;--dx:2;--p0:6.75;--y0:0.5;--p1:101.5;--y1:133.75;--wsteps:42"><div class=wt><p><p><p><p><p><p><p><p><p><p><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:4490;--dx:-5;--p0:21.75;--y0:-57.5;--p1:123.75;--y1:96.5;--wsteps:60"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p><p><p b><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:4605;--dx:-4;--p0:21.75;--y0:-57.5;--p1:123.5;--y1:100.25;--wsteps:42"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p><p><p b></div></div>
+            <div class=wc style="--wt0:4687;--dx:-2;--p0:13.75;--y0:-18.5;--p1:110.25;--y1:121.75;--p2:189.75;--y2:214.25;--wsteps:105"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p f j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p c><p c><p c><p c><p c><p c><p c><p c><p c></div></div>
+            <div class=wc style="--wt0:4892;--dx:3;--p0:18.75;--y0:-40.25;--wsteps:30"><div class=wt><p><p><p><p><p><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:4947;--dx:-3;--p0:-6.75;--y0:1.5;--p1:87.25;--y1:133;--p2:165.25;--y2:218.75;--wsteps:96"><div class=wt><p><p><p><p><p><p><p><p j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c></div></div>
+            <div class=wc style="--wt0:5139;--dx:-2;--p0:1.25;--y0:5.5;--p1:95.25;--y1:137;--p2:171.25;--y2:220.5;--wsteps:84"><div class=wt><p><p><p><p><p><p><p><p><p><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p c><p c><p c><p c><p c></div></div>
+            <div class=wc style="--wt0:5303;--dx:1;--p0:-4.25;--y0:3.25;--p1:90.5;--y1:136.75;--p2:167.75;--y2:222;--p3:230.25;--y3:274.75;--wsteps:123"><div class=wt><p><p><p><p><p><p><p><p><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b g k><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c l><p d><p d><p d><p d><p d><p d><p d></div></div>
+            <div class=wc style="--wt0:5549;--dx:-3;--p0:16.5;--y0:-28.25;--p1:115.5;--y1:115.75;--p2:195.5;--y2:219.25;--wsteps:84"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b k><p c></div></div>
+            <div class=wc style="--wt0:5713;--dx:2;--p0:-5.75;--y0:2.5;--wsteps:21"><div class=wt><p><p><p><p><p><p><p></div></div>
+            <div class=wc style="--wt0:5754;--dx:-3;--p0:-7.5;--y0:-0.25;--p1:87.75;--y1:134.25;--wsteps:57"><div class=wt><p><p><p><p><p><p><p><p j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:5864;--dx:-2;--p0:4.25;--y0:4.5;--p1:98.25;--y1:136;--p2:176.25;--y2:221.75;--wsteps:105"><div class=wt><p><p><p><p><p><p><p><p><p><p j><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b k><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c><p c></div></div>
+            <div class=wc style="--wt0:6069;--dx:-4;--p0:14.75;--y0:-22.5;--p1:113.25;--y1:120.5;--wsteps:63"><div class=wt><p><p><p><p><p><p><p><p><p><p><p><p j><p b><p b><p b><p b><p b><p b><p b><p b><p b></div></div>
+            <div class=wc style="--wt0:6192;--dx:-5;--p0:6.25;--y0:2.5;--p1:100.25;--y1:133.75;--wsteps:60"><div class=wt><p><p><p><p><p><p><p><p><p><p><p b><p b><p b><p b><p b><p b><p b><p b><p b><p b></div></div></div></div>
+          <!-- Input -->
+          <div class=dd-rd><div class=dd-rd2><div class=dd-ro><div class=dd-k><i class=dd-w></i></div><div class=dd-kv><i class=dd-wv></i></div></div></div></div></div></div></div></div>
+        <!-- Status bar -->
+        <div class=bar><span class=msg><span class=dl></span><span class=won></span></span><span class=sc></span><span class=home></span><span class=clk-c><span class=clk-g><span class=time>Time: <span class=dg><span class=dg-in><i style=--p:10000><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></i><i style=--p:1000><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></i><i style=--p:100><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></i><i style=--p:10><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></i><i style=--p:1><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></i></span></span></span></span></span></div>
+        <!-- Dialogs -->
+        <div class=dlg role=dialog aria-labelledby=hwt><div class=title><span id=hwt>Solitaire Help</span><span class=tb><label for=hw aria-label=Close><b class=cl></b></label></span></div><div class=dtx><b>To play Solitaire</b><ol><li>On the Game menu, click Deal for a fresh shuffle.</li><li>Build the row stacks down, red on black and black on red: drag a card or stack onto its place, or click it to pick it up and click its column. Only a king goes on an empty row stack.</li><li>Double-click a card to send it to its suit stack.</li><li>Click the stock to turn cards over. Game, Undo takes back up to 12 moves; Game, Hint highlights legal moves; Game, Deck picks any of the 12 backs; Game, Vegas Scoring switches scoring rules.</li></ol><p>Standard: +10 foundation, +5 waste/reveal, -15 from foundation, -100 (-20 Draw Three) recycle. Vegas: -$52 start, +$5 per foundation card (1 pass Draw One, 3 passes Draw Three).</p></div></div>
+        <div class=abd role=dialog aria-labelledby=abt><div class=title><span id=abt>About Solitaire</span><span class=tb><label for=ab aria-label=Close><b class=cl></b></label></span></div><div class=dtx><b>Windows 95 Solitaire 4.2.0 — Pure CSS</b><p>CSS deals all 52 cards, checks each move and keeps score. The game runs without JavaScript.</p><p>Seven 19-bit numbers hold the face-up runs inside a zero-timeline transition bank. CSS works out where all 52 cards go from the deal and the pile state. Four timelines carry the state and one carries input. Firefox uses one more for live drag.</p></div><div class=dka><label for=ab class=dkok>OK</label></div></div>
+        <div class=dkd role=dialog aria-labelledby=dkt><div class=title><span id=dkt>Select Card Back</span><span class=tb><label for=dk aria-label=Close><b class=cl></b></label></span></div>
+          <div class=dkg><label for=bk0 class="dkc b0" title="Crosshatch" aria-label="Crosshatch"></label><label for=bk1 class="dkc b1" title="Weave" aria-label="Weave"></label><label for=bk2 class="dkc b2" title="Robot" aria-label="Robot"></label><label for=bk3 class="dkc b3" title="Roses" aria-label="Roses"></label><label for=bk4 class="dkc b4" title="Black Vine" aria-label="Black Vine"></label><label for=bk5 class="dkc b5" title="Blue Vine" aria-label="Blue Vine"></label><label for=bk6 class="dkc b6" title="Fish (Cyan)" aria-label="Fish (Cyan)"></label><label for=bk7 class="dkc b7" title="Fish (Blue)" aria-label="Fish (Blue)"></label><label for=bk8 class="dkc b8" title="Shell" aria-label="Shell"></label><label for=bk9 class="dkc b9" title="Castle" aria-label="Castle"></label><label for=bk10 class="dkc b10" title="Beach" aria-label="Beach"></label><label for=bk11 class="dkc b11" title="Hand" aria-label="Hand"></label></div>
+          <div class=dka><label for=dk class=dkok>OK</label></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+</body>
+</html>

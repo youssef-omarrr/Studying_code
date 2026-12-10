@@ -1,0 +1,2172 @@
+/* Properties */
+@property --gx0n { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --gx0f { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --gy0n { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --gy0f { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --gx1n { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --gx1f { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --gy1n { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --gy1f { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --D0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --D1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --D2 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --D3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --D4 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --D5 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --D6 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --D7 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --D8 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --D9 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Da { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Db { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Dc { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Dd { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --De { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Df { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Dg { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Dh { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Di { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Dj { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Dk { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Dl { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --Dm { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pv-a { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pv-b { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --p-tog { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --w0-c { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pb-a { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pb-b { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pb-wa { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pb-wb { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pb-all { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pb-tog { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pi0 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pi1 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pi2 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pi3 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pi4 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pi5 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pi6 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pi7 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pi8 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pi9 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --stock-low { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --stock-high { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --head-0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --bottom-0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-1-0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-0-0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-colour-0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-base-0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --h0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --head-1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --bottom-1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-1-1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-0-1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-colour-1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-base-1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --h1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --head-2 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --bottom-2 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-1-2 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-0-2 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-colour-2 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-base-2 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --h2 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --head-3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --bottom-3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-1-3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-0-3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-colour-3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-base-3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --h3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --head-4 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --bottom-4 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-1-4 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-0-4 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-colour-4 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-base-4 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --h4 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --head-5 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --bottom-5 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-1-5 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-0-5 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-colour-5 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-base-5 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --h5 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --head-6 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --bottom-6 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-1-6 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-mask-0-6 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --rank-colour-6 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-base-6 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --h6 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --deal-down { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --deal-buried-low { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --deal-buried-high { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --stock-positions-0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --stock-positions-1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --stock-positions-2 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --stock-positions-3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --stock-positions-4 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --stock-positions-5 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --slen { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --cell-stock-place { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --cell-in-waste { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --cell-deal-index { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --cell-home { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --cell-in-deal { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --v { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --cell-rank { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --cell-suit { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --cell-bit { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --cell-parity { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --cell-top { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-move-rank { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-move-suits { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-move-parity { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --reveal-bit { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --reveal-parity { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --n-stock-low { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --n-stock-high { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --from-tab { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --to-tab { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --from-wst { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --to-wst { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --n-stock-w { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --reveal-rank { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pile-reveal { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --pile-keep { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --nu-rseed-deal { syntax: '<number>'; inherits: true; initial-value: 1; }
+@property --nu-ev-deal { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --nu-ek-deal { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --ent-deal { syntax: '<number>'; inherits: true; initial-value: 1; }
+@property --undo-word { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --undo-head { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --undo-count { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --undo-write { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --u-dst { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --u-src { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --undo-input { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --gmv { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --on { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --sseq { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --dr3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --veg { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --swkc { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --clk-run { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --clk-tog { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pw-a { syntax: '<number>'; inherits: true; initial-value: 9; }
+@property --pw-b { syntax: '<number>'; inherits: true; initial-value: 9; }
+@property --p-all { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pass { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --d1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --f0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --f1 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --f2 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --f3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --d4 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --sc { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --scur { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --wlen { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pkd { syntax: '<number>'; inherits: true; initial-value: 52; }
+@property --wfan { syntax: '<number>'; inherits: true; initial-value: 1; }
+@property --d2 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --d3 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --d5 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --d6 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --sd { syntax: '<integer>'; inherits: true; initial-value: 1; }
+@property --ucan { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --game-mm { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --game-r7 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --game-due { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --game-won { syntax: '<integer>'; inherits: true; initial-value: 0; }
+@property --rec-ok { syntax: '<integer>'; inherits: true; initial-value: 1; }
+@property --score { syntax: '<integer>'; inherits: true; initial-value: 0; }
+@property --vneg { syntax: '<integer>'; inherits: true; initial-value: 0; }
+@property --vabs { syntax: '<integer>'; inherits: true; initial-value: 52; }
+@property --home { syntax: '<integer>'; inherits: true; initial-value: 0; }
+@property --dd-me { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --dd-w0 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --dd-h0 { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --dd-lx { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --dd-ly { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --dd0n { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --dd0f { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --ddvn { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --ddvf { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --ff-arm { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --dcell { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --dcell-hold { syntax: '<number>'; inherits: false; initial-value: -1; }
+@property --nu-lseq { syntax: '<number>'; inherits: true; initial-value: 2; }
+@property --in-seq { syntax: '<number>'; inherits: false; initial-value: 2; }
+@property --nu-drag-id { syntax: '<number>'; inherits: true; initial-value: -1; }
+@property --nu-drag-hold { syntax: '<number>'; inherits: true; initial-value: -1; }
+@property --nu-act { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --dd-pend { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --dwin { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --nu-ldbl { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --dloc { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --drow { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --nu-dragging { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --n-sseq { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --wk-vis { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --drag-vis { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --pk { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --wbase { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --wtop { syntax: '<number>'; inherits: true; initial-value: -1; }
+@property --mc { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --dst-col { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --src-cell { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --do-mv { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --mv-sl { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --mv-dl { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --mv-ln { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --ok-tab { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --ok-fnd { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --do-draw { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --do-rec { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --will-rev { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --fnd-d { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --src-loc { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --uoldl { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --unewl { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --n-wlen { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --cl { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --cr { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --tab { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --stk { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --wst { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --fnd { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --cd { syntax: '<number>'; inherits: false; initial-value: 0; }
+@property --cx { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --cy { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --cz { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --ce { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --py0 { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --wrk { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --wsu { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --u { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --nu-dx { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --nu-dy { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --drag-run { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --t { syntax: '<integer>'; inherits: false; initial-value: 0; }
+@property --tt { syntax: '<integer>'; inherits: true; initial-value: 0; }
+@property --dn-l { syntax: '<integer>'; inherits: true; initial-value: 1; }
+@property --dg-d { syntax: '<integer>'; inherits: true; initial-value: 0; }
+@property --dg-a { syntax: '<percentage>'; inherits: false; initial-value: 0%; }
+
+/* Keyframes */
+@keyframes kgx0 { entry 0%{--gx0n:-1000000}exit 0%{--gx0n:1000000}entry 100%{--gx0f:999999}to{--gx0f:-1000001} }
+@keyframes kgy0 { entry 0%{--gy0n:-1000000}exit 0%{--gy0n:1000000}entry 100%{--gy0f:999999}to{--gy0f:-1000001} }
+@keyframes kgx1 { entry 0%{--gx1n:-1000000}exit 0%{--gx1n:1000000}entry 100%{--gx1f:999999}to{--gx1f:-1000001} }
+@keyframes kgy1 { entry 0%{--gy1n:-1000000}exit 0%{--gy1n:1000000}entry 100%{--gy1f:999999}to{--gy1f:-1000001} }
+@keyframes kdd0 { entry 0%{--dd0n:-10000}exit 0%{--dd0n:10000}entry 100%{--dd0f:9999}to{--dd0f:-10001} }
+@keyframes kddv { entry 0%{--ddvn:-10000}exit 0%{--ddvn:10000}entry 100%{--ddvf:9999}to{--ddvf:-10001} }
+@keyframes dd-dw0 { 0%{--dwin:1}100%{--dwin:0} }
+@keyframes dd-dw1 { 0%{--dwin:1}100%{--dwin:0} }
+@keyframes dd-tk { from{margin-left:0}to{margin-left:1px} }
+@keyframes dd-arm { from{--drag-vis:0}to{--drag-vis:1} }
+@keyframes nu-ent-deal { from{--nu-ev-deal:0}to{--nu-ev-deal:1000000} }
+@keyframes nu-ekick-deal { from{--nu-ek-deal:0}to{--nu-ek-deal:1} }
+@keyframes nu-rbank { 0.0000%{width:random(--rd0,1px,65520px,1px)}6.6667%{width:random(--rd1,1px,65520px,1px)}13.3333%{width:random(--rd2,1px,65520px,1px)}20.0000%{width:random(--rd3,1px,65520px,1px)}26.6667%{width:random(--rd4,1px,65520px,1px)}33.3333%{width:random(--rd5,1px,65520px,1px)}40.0000%{width:random(--rd6,1px,65520px,1px)}46.6667%{width:random(--rd7,1px,65520px,1px)}53.3333%{width:random(--rd8,1px,65520px,1px)}60.0000%{width:random(--rd9,1px,65520px,1px)}66.6667%{width:random(--rd10,1px,65520px,1px)}73.3333%{width:random(--rd11,1px,65520px,1px)}80.0000%{width:random(--rd12,1px,65520px,1px)}86.6667%{width:random(--rd13,1px,65520px,1px)}93.3333%{width:random(--rd14,1px,65520px,1px)}100.0000%{width:random(--rd15,1px,65520px,1px)} }
+
+/* Deal & timelines */
+:root {
+  --raised: inset -1px -1px #0a0a0a,inset 1px 1px #fff,inset -2px -2px #808080,inset 2px 2px #dfdfdf;
+  --frame: inset -1px -1px #0a0a0a,inset 1px 1px #dfdfdf,inset -2px -2px #808080,inset 2px 2px #fff;
+  --pressed: inset -1px -1px #fff,inset 1px 1px #0a0a0a,inset -2px -2px #dfdfdf,inset 2px 2px #808080;
+}
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: #008080;
+  overflow: hidden;
+}
+.nu-rseed-deal {
+  container-type: inline-size;
+  width: calc(var(--game-s,1)*1px);
+  width: calc(random(0,65520,1)*1px);
+  height: 0;
+}
+.nu-rseed-r-deal { --nu-rseed-deal: clamp(0,round(100cqw/1px),65520); width: 100vw; }
+@supports not (font: -apple-system-body) { .nu-rseed-r-deal { --nu-rseed-deal: random(0,65520,1); } }
+.nu-ent-h-deal {
+  animation: nu-ent-deal 100s steps(1000000) infinite paused,nu-ekick-deal .1s;
+  --ent-deal: mod(round(var(--nu-rseed-deal,1) + var(--nu-ev-deal)),65521);
+}
+body:has(.game-act-deal .act:active) .nu-ent-h-deal {
+  animation-name: nu-ent-deal,none;
+  animation-play-state: running;
+}
+.sol-s { timeline-scope: --gx0,--gy0,--gx1,--gy1,--dd0; }
+.sol {
+  animation: kgx0 linear both,kgy0 linear both,kgx1 linear both,kgy1 linear both;
+  animation-timeline: --gx0,--gy0,--gx1,--gy1;
+}
+.sol-u {
+  --gx0n: inherit;
+  --gx0f: inherit;
+  --gy0n: inherit;
+  --gy0f: inherit;
+  --gx1n: inherit;
+  --gx1f: inherit;
+  --gy1n: inherit;
+  --gy1f: inherit;
+  margin-top: 0cqh;
+  --v0: round(var(--gx0n));
+  --v1: round(var(--gx0f) + var(--gx0n));
+  --v2: round(var(--gy0n));
+  --v3: round(var(--gy0f) + var(--gy0n));
+  --on: mod(var(--v0),2);
+  --sseq: mod(round(down,var(--v0)/2),2);
+  --dr3: mod(round(down,var(--v0)/4),2);
+  --veg: mod(round(down,var(--v0)/8),2);
+  --swkc: mod(round(down,var(--v0)/16),2);
+  --clk-run: mod(round(down,var(--v0)/32),2);
+  --clk-tog: mod(round(down,var(--v0)/64),2);
+  --pw-a: mod(round(down,var(--v0)/128),16);
+  --pw-b: mod(round(down,var(--v0)/2048),16);
+  --p-all: mod(round(down,var(--v0)/32768),2);
+  --pass: mod(round(down,var(--v0)/65536),4);
+  --d1: round(down,var(--v0)/262144);
+  --f0: mod(var(--v1),16);
+  --f1: mod(round(down,var(--v1)/16),16);
+  --f2: mod(round(down,var(--v1)/256),16);
+  --f3: mod(round(down,var(--v1)/4096),16);
+  --d4: round(down,var(--v1)/65536);
+  --sc: mod(var(--v2),256);
+  --scur: mod(round(down,var(--v2)/256),32);
+  --wlen: round(down,var(--v2)/8192);
+  --pkd: mod(var(--v3),64);
+  --wfan: mod(round(down,var(--v3)/64),4);
+  --d2: mod(round(down,var(--v3)/256),4);
+  --d3: mod(round(down,var(--v3)/1024),4);
+  --d5: mod(round(down,var(--v3)/4096),8);
+  --d6: round(down,var(--v3)/32768);
+  --undo-word: round(var(--gx1f) + var(--gx1n));
+  --pv-a: round(var(--gy1n));
+  --pv-b: round(var(--gy1f) + var(--gy1n));
+  --gmv: round(var(--gx1n));
+  --game-mm: mod(round(var(--gmv)), 256);
+  --undo-head: mod(round(down, (round(var(--gmv)) + 0.5) / 256), 12);
+  --undo-count: mod(round(down, (round(var(--gmv)) + 0.5) / 3072), 13);
+  --undo-write: round(down, (round(var(--gmv)) + 0.5) / 39936);
+  --ucan: clamp(0,var(--undo-count),1);
+  --p-tog: mod(var(--game-mm) + var(--on),2);
+  --p-ctrl: calc(var(--pw-a) + 16*var(--pw-b) + 256*var(--p-all) + 512*var(--p-tog));
+}
+.pile-bank {
+  --pb-a: var(--pv-a);
+  --pb-b: var(--pv-b);
+  --pb-wa: var(--pw-a);
+  --pb-wb: var(--pw-b);
+  --pb-all: var(--p-all);
+  --pb-tog: var(--p-tog);
+  --psgn: calc(1 - 2*var(--pb-tog));
+  --pna: calc(1 - var(--pb-all));
+  --pk0: mod(var(--pb-a)*37 + 11,2027);
+  --pk1: mod(var(--pb-a)*53 + 29,2029);
+  --pk2: mod(var(--pb-a)*71 + 43,2039);
+  --dp0-l1: round(down,0/13);
+  --dp0-r1: mod(mod(0,13) + 208 - round(down,mod(var(--dp0-l1)*(var(--dp0-l1)*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13);
+  --dp0-suit: mod(var(--dp0-l1) + 200 - round(down,mod(var(--dp0-r1)*(var(--dp0-r1)*173 + var(--pk1)) + var(--pk1)*23 + 47,991)/5),4);
+  --dp0-rank: mod(var(--dp0-r1) + 208 - round(down,mod(var(--dp0-suit)*(var(--dp0-suit)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+  --dp1-l1: round(down,2/13);
+  --dp1-r1: mod(mod(2,13) + 208 - round(down,mod(var(--dp1-l1)*(var(--dp1-l1)*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13);
+  --dp1-suit: mod(var(--dp1-l1) + 200 - round(down,mod(var(--dp1-r1)*(var(--dp1-r1)*173 + var(--pk1)) + var(--pk1)*23 + 47,991)/5),4);
+  --dp1-rank: mod(var(--dp1-r1) + 208 - round(down,mod(var(--dp1-suit)*(var(--dp1-suit)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+  --dp2-l1: round(down,5/13);
+  --dp2-r1: mod(mod(5,13) + 208 - round(down,mod(var(--dp2-l1)*(var(--dp2-l1)*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13);
+  --dp2-suit: mod(var(--dp2-l1) + 200 - round(down,mod(var(--dp2-r1)*(var(--dp2-r1)*173 + var(--pk1)) + var(--pk1)*23 + 47,991)/5),4);
+  --dp2-rank: mod(var(--dp2-r1) + 208 - round(down,mod(var(--dp2-suit)*(var(--dp2-suit)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+  --dp3-l1: round(down,9/13);
+  --dp3-r1: mod(mod(9,13) + 208 - round(down,mod(var(--dp3-l1)*(var(--dp3-l1)*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13);
+  --dp3-suit: mod(var(--dp3-l1) + 200 - round(down,mod(var(--dp3-r1)*(var(--dp3-r1)*173 + var(--pk1)) + var(--pk1)*23 + 47,991)/5),4);
+  --dp3-rank: mod(var(--dp3-r1) + 208 - round(down,mod(var(--dp3-suit)*(var(--dp3-suit)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+  --dp4-l1: round(down,14/13);
+  --dp4-r1: mod(mod(14,13) + 208 - round(down,mod(var(--dp4-l1)*(var(--dp4-l1)*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13);
+  --dp4-suit: mod(var(--dp4-l1) + 200 - round(down,mod(var(--dp4-r1)*(var(--dp4-r1)*173 + var(--pk1)) + var(--pk1)*23 + 47,991)/5),4);
+  --dp4-rank: mod(var(--dp4-r1) + 208 - round(down,mod(var(--dp4-suit)*(var(--dp4-suit)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+  --dp5-l1: round(down,20/13);
+  --dp5-r1: mod(mod(20,13) + 208 - round(down,mod(var(--dp5-l1)*(var(--dp5-l1)*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13);
+  --dp5-suit: mod(var(--dp5-l1) + 200 - round(down,mod(var(--dp5-r1)*(var(--dp5-r1)*173 + var(--pk1)) + var(--pk1)*23 + 47,991)/5),4);
+  --dp5-rank: mod(var(--dp5-r1) + 208 - round(down,mod(var(--dp5-suit)*(var(--dp5-suit)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+  --dp6-l1: round(down,27/13);
+  --dp6-r1: mod(mod(27,13) + 208 - round(down,mod(var(--dp6-l1)*(var(--dp6-l1)*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13);
+  --dp6-suit: mod(var(--dp6-l1) + 200 - round(down,mod(var(--dp6-r1)*(var(--dp6-r1)*173 + var(--pk1)) + var(--pk1)*23 + 47,991)/5),4);
+  --dp6-rank: mod(var(--dp6-r1) + 208 - round(down,mod(var(--dp6-suit)*(var(--dp6-suit)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+  --pi0: calc(var(--psgn)*(1 + var(--pb-all)*calc(32*round(pow(2,var(--dp0-rank)))*(2 + clamp(0,var(--dp0-suit) - 1,1)) + 16*mod(var(--dp0-rank) + max(0,1 - abs(var(--dp0-suit) - 1)) + max(0,1 - abs(var(--dp0-suit) - 2)),2) + var(--dp0-rank)) + var(--pna)*(max(0,1 - abs(var(--pb-wa) - 0))*var(--pb-a) + (1 - max(0,1 - abs(var(--pb-wa) - 0)))*max(0,1 - abs(var(--pb-wb) - 0))*var(--pb-b))));
+  --ps0: var(--pi0);
+  --pi1: calc(var(--psgn)*(1 + var(--pb-all)*calc(32*round(pow(2,var(--dp1-rank)))*(2 + clamp(0,var(--dp1-suit) - 1,1)) + 16*mod(var(--dp1-rank) + max(0,1 - abs(var(--dp1-suit) - 1)) + max(0,1 - abs(var(--dp1-suit) - 2)),2) + var(--dp1-rank)) + var(--pna)*(max(0,1 - abs(var(--pb-wa) - 1))*var(--pb-a) + (1 - max(0,1 - abs(var(--pb-wa) - 1)))*max(0,1 - abs(var(--pb-wb) - 1))*var(--pb-b))));
+  --ps1: var(--pi1);
+  --pi2: calc(var(--psgn)*(1 + var(--pb-all)*calc(32*round(pow(2,var(--dp2-rank)))*(2 + clamp(0,var(--dp2-suit) - 1,1)) + 16*mod(var(--dp2-rank) + max(0,1 - abs(var(--dp2-suit) - 1)) + max(0,1 - abs(var(--dp2-suit) - 2)),2) + var(--dp2-rank)) + var(--pna)*(max(0,1 - abs(var(--pb-wa) - 2))*var(--pb-a) + (1 - max(0,1 - abs(var(--pb-wa) - 2)))*max(0,1 - abs(var(--pb-wb) - 2))*var(--pb-b))));
+  --ps2: var(--pi2);
+  --pi3: calc(var(--psgn)*(1 + var(--pb-all)*calc(32*round(pow(2,var(--dp3-rank)))*(2 + clamp(0,var(--dp3-suit) - 1,1)) + 16*mod(var(--dp3-rank) + max(0,1 - abs(var(--dp3-suit) - 1)) + max(0,1 - abs(var(--dp3-suit) - 2)),2) + var(--dp3-rank)) + var(--pna)*(max(0,1 - abs(var(--pb-wa) - 3))*var(--pb-a) + (1 - max(0,1 - abs(var(--pb-wa) - 3)))*max(0,1 - abs(var(--pb-wb) - 3))*var(--pb-b))));
+  --ps3: var(--pi3);
+  --pi4: calc(var(--psgn)*(1 + var(--pb-all)*calc(32*round(pow(2,var(--dp4-rank)))*(2 + clamp(0,var(--dp4-suit) - 1,1)) + 16*mod(var(--dp4-rank) + max(0,1 - abs(var(--dp4-suit) - 1)) + max(0,1 - abs(var(--dp4-suit) - 2)),2) + var(--dp4-rank)) + var(--pna)*(max(0,1 - abs(var(--pb-wa) - 4))*var(--pb-a) + (1 - max(0,1 - abs(var(--pb-wa) - 4)))*max(0,1 - abs(var(--pb-wb) - 4))*var(--pb-b))));
+  --ps4: var(--pi4);
+  --pi5: calc(var(--psgn)*(1 + var(--pb-all)*calc(32*round(pow(2,var(--dp5-rank)))*(2 + clamp(0,var(--dp5-suit) - 1,1)) + 16*mod(var(--dp5-rank) + max(0,1 - abs(var(--dp5-suit) - 1)) + max(0,1 - abs(var(--dp5-suit) - 2)),2) + var(--dp5-rank)) + var(--pna)*(max(0,1 - abs(var(--pb-wa) - 5))*var(--pb-a) + (1 - max(0,1 - abs(var(--pb-wa) - 5)))*max(0,1 - abs(var(--pb-wb) - 5))*var(--pb-b))));
+  --ps5: var(--pi5);
+  --pi6: calc(var(--psgn)*(1 + var(--pb-all)*calc(32*round(pow(2,var(--dp6-rank)))*(2 + clamp(0,var(--dp6-suit) - 1,1)) + 16*mod(var(--dp6-rank) + max(0,1 - abs(var(--dp6-suit) - 1)) + max(0,1 - abs(var(--dp6-suit) - 2)),2) + var(--dp6-rank)) + var(--pna)*(max(0,1 - abs(var(--pb-wa) - 6))*var(--pb-a) + (1 - max(0,1 - abs(var(--pb-wa) - 6)))*max(0,1 - abs(var(--pb-wb) - 6))*var(--pb-b))));
+  --ps6: var(--pi6);
+  --pi7: calc(var(--psgn)*(1 + var(--pb-all)*4095 + var(--pna)*(max(0,1 - abs(var(--pb-wa) - 7))*var(--pb-a) + (1 - max(0,1 - abs(var(--pb-wa) - 7)))*max(0,1 - abs(var(--pb-wb) - 7))*var(--pb-b))));
+  --ps7: var(--pi7);
+  --pi8: calc(var(--psgn)*(1 + var(--pb-all)*4095 + var(--pna)*(max(0,1 - abs(var(--pb-wa) - 8))*var(--pb-a) + (1 - max(0,1 - abs(var(--pb-wa) - 8)))*max(0,1 - abs(var(--pb-wb) - 8))*var(--pb-b))));
+  --ps8: var(--pi8);
+  --pi9: calc(var(--psgn)*(1 + var(--pb-a)));
+  --ps9: var(--pi9);
+  --ps-ack: var(--pb-tog);
+  transition-property: --ps0,--ps1,--ps2,--ps3,--ps4,--ps5,--ps6,--ps7,--ps8,--ps9,--ps-ack;
+  transition-duration: 0s;
+  transition-behavior: allow-discrete;
+  transition-delay: calc(var(--pna)*min(1,abs(var(--pb-wa) - 0))*min(1,abs(var(--pb-wb) - 0))*1e7s),calc(var(--pna)*min(1,abs(var(--pb-wa) - 1))*min(1,abs(var(--pb-wb) - 1))*1e7s),calc(var(--pna)*min(1,abs(var(--pb-wa) - 2))*min(1,abs(var(--pb-wb) - 2))*1e7s),calc(var(--pna)*min(1,abs(var(--pb-wa) - 3))*min(1,abs(var(--pb-wb) - 3))*1e7s),calc(var(--pna)*min(1,abs(var(--pb-wa) - 4))*min(1,abs(var(--pb-wb) - 4))*1e7s),calc(var(--pna)*min(1,abs(var(--pb-wa) - 5))*min(1,abs(var(--pb-wb) - 5))*1e7s),calc(var(--pna)*min(1,abs(var(--pb-wa) - 6))*min(1,abs(var(--pb-wb) - 6))*1e7s),calc(var(--pna)*min(1,abs(var(--pb-wa) - 7))*min(1,abs(var(--pb-wb) - 7))*1e7s),calc(var(--pna)*min(1,abs(var(--pb-wa) - 8))*min(1,abs(var(--pb-wb) - 8))*1e7s),calc(var(--pna)*1e7s),0s;
+}
+@supports (-moz-appearance: none) {
+  .pile-w1 {
+    position: fixed;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+    width: calc(100vw + var(--p-ctrl)*1px);
+    height: 1px;
+    container-type: inline-size;
+  }
+  .pile-w2 {
+    position: fixed;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+    --w0-c: max(0,round((100cqw - 100vw)/1px));
+    width: calc(100vw + var(--pv-a)*1px);
+    height: calc(100vh + var(--pv-b)*1px);
+    container-type: size;
+  }
+  .pile-bank {
+    --pb-a: max(0,round((100cqw - 100vw)/1px));
+    --pb-b: max(0,round((100cqh - 100vh)/1px));
+    --pb-wa: mod(var(--w0-c),16);
+    --pb-wb: mod(round(down,var(--w0-c)/16),16);
+    --pb-all: mod(round(down,var(--w0-c)/256),2);
+    --pb-tog: round(down,var(--w0-c)/512);
+  }
+}
+.deck-map {
+  --pk0: mod(var(--sd)*37 + 11,2027);
+  --pk1: mod(var(--sd)*53 + 29,2029);
+  --pk2: mod(var(--sd)*71 + 43,2039);
+  --D0: calc(1*mod(round(down,mod(0*(0*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13) + 16*mod(round(down,mod(1*(1*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13) + 256*mod(round(down,mod(2*(2*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13) + 4096*mod(round(down,mod(3*(3*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13));
+  --D1: calc(var(--pk1)*23 + 47);
+}
+.deck-row {
+  display: contents;
+  --D2: mod(round(down,mod(var(--Dn)*(var(--Dn)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+  --Do: mod(var(--Dn) + round(down,mod(mod(0 + var(--D2),13)*(mod(0 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --Dp: calc(13*var(--Do) + mod(0 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--Do)))),16),13));
+  --Dq: min(7,round(down,(sqrt(8*(var(--Dp) + 1) + 1.01) - 1)/2));
+  --Dr: mod(var(--Dn) + round(down,mod(mod(1 + var(--D2),13)*(mod(1 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --Ds: calc(13*var(--Dr) + mod(1 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--Dr)))),16),13));
+  --Dt: min(7,round(down,(sqrt(8*(var(--Ds) + 1) + 1.01) - 1)/2));
+  --Du: mod(var(--Dn) + round(down,mod(mod(2 + var(--D2),13)*(mod(2 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --Dv: calc(13*var(--Du) + mod(2 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--Du)))),16),13));
+  --Dw: min(7,round(down,(sqrt(8*(var(--Dv) + 1) + 1.01) - 1)/2));
+  --Dx: mod(var(--Dn) + round(down,mod(mod(3 + var(--D2),13)*(mod(3 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --Dy: calc(13*var(--Dx) + mod(3 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--Dx)))),16),13));
+  --Dz: min(7,round(down,(sqrt(8*(var(--Dy) + 1) + 1.01) - 1)/2));
+  --D10: mod(var(--Dn) + round(down,mod(mod(4 + var(--D2),13)*(mod(4 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --D11: calc(13*var(--D10) + mod(4 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--D10)))),16),13));
+  --D12: min(7,round(down,(sqrt(8*(var(--D11) + 1) + 1.01) - 1)/2));
+  --D13: mod(var(--Dn) + round(down,mod(mod(5 + var(--D2),13)*(mod(5 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --D14: calc(13*var(--D13) + mod(5 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--D13)))),16),13));
+  --D15: min(7,round(down,(sqrt(8*(var(--D14) + 1) + 1.01) - 1)/2));
+  --D16: mod(var(--Dn) + round(down,mod(mod(6 + var(--D2),13)*(mod(6 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --D17: calc(13*var(--D16) + mod(6 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--D16)))),16),13));
+  --D18: min(7,round(down,(sqrt(8*(var(--D17) + 1) + 1.01) - 1)/2));
+  --D19: mod(var(--Dn) + round(down,mod(mod(7 + var(--D2),13)*(mod(7 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --D1a: calc(13*var(--D19) + mod(7 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--D19)))),16),13));
+  --D1b: min(7,round(down,(sqrt(8*(var(--D1a) + 1) + 1.01) - 1)/2));
+  --D1c: mod(var(--Dn) + round(down,mod(mod(8 + var(--D2),13)*(mod(8 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --D1d: calc(13*var(--D1c) + mod(8 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--D1c)))),16),13));
+  --D1e: min(7,round(down,(sqrt(8*(var(--D1d) + 1) + 1.01) - 1)/2));
+  --D1f: mod(var(--Dn) + round(down,mod(mod(9 + var(--D2),13)*(mod(9 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --D1g: calc(13*var(--D1f) + mod(9 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--D1f)))),16),13));
+  --D1h: min(7,round(down,(sqrt(8*(var(--D1g) + 1) + 1.01) - 1)/2));
+  --D1i: mod(var(--Dn) + round(down,mod(mod(10 + var(--D2),13)*(mod(10 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --D1j: calc(13*var(--D1i) + mod(10 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--D1i)))),16),13));
+  --D1k: min(7,round(down,(sqrt(8*(var(--D1j) + 1) + 1.01) - 1)/2));
+  --D1l: mod(var(--Dn) + round(down,mod(mod(11 + var(--D2),13)*(mod(11 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --D1m: calc(13*var(--D1l) + mod(11 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--D1l)))),16),13));
+  --D1n: min(7,round(down,(sqrt(8*(var(--D1m) + 1) + 1.01) - 1)/2));
+  --D1o: mod(var(--Dn) + round(down,mod(mod(12 + var(--D2),13)*(mod(12 + var(--D2),13)*173 + var(--pk1)) + var(--D1),991)/5),4);
+  --D1p: calc(13*var(--D1o) + mod(12 + var(--D2) + mod(round(down,var(--D0)/round(pow(16,var(--D1o)))),16),13));
+  --D1q: min(7,round(down,(sqrt(8*(var(--D1p) + 1) + 1.01) - 1)/2));
+  --D1r: calc(1*(var(--Dp) - var(--Dq) + 3*clamp(0,var(--Dp) - 27,1) + max(0,1 - abs(var(--Dp) + 1 - var(--Dq)*(var(--Dq) + 1)/2))*(48 + var(--Dq) - var(--Dp))) + 64*(var(--Ds) - var(--Dt) + 3*clamp(0,var(--Ds) - 27,1) + max(0,1 - abs(var(--Ds) + 1 - var(--Dt)*(var(--Dt) + 1)/2))*(48 + var(--Dt) - var(--Ds))) + 4096*(var(--Dv) - var(--Dw) + 3*clamp(0,var(--Dv) - 27,1) + max(0,1 - abs(var(--Dv) + 1 - var(--Dw)*(var(--Dw) + 1)/2))*(48 + var(--Dw) - var(--Dv))));
+  --D1s: calc(1*(var(--Dy) - var(--Dz) + 3*clamp(0,var(--Dy) - 27,1) + max(0,1 - abs(var(--Dy) + 1 - var(--Dz)*(var(--Dz) + 1)/2))*(48 + var(--Dz) - var(--Dy))) + 64*(var(--D11) - var(--D12) + 3*clamp(0,var(--D11) - 27,1) + max(0,1 - abs(var(--D11) + 1 - var(--D12)*(var(--D12) + 1)/2))*(48 + var(--D12) - var(--D11))) + 4096*(var(--D14) - var(--D15) + 3*clamp(0,var(--D14) - 27,1) + max(0,1 - abs(var(--D14) + 1 - var(--D15)*(var(--D15) + 1)/2))*(48 + var(--D15) - var(--D14))));
+  --D1t: calc(1*(var(--D17) - var(--D18) + 3*clamp(0,var(--D17) - 27,1) + max(0,1 - abs(var(--D17) + 1 - var(--D18)*(var(--D18) + 1)/2))*(48 + var(--D18) - var(--D17))) + 64*(var(--D1a) - var(--D1b) + 3*clamp(0,var(--D1a) - 27,1) + max(0,1 - abs(var(--D1a) + 1 - var(--D1b)*(var(--D1b) + 1)/2))*(48 + var(--D1b) - var(--D1a))) + 4096*(var(--D1d) - var(--D1e) + 3*clamp(0,var(--D1d) - 27,1) + max(0,1 - abs(var(--D1d) + 1 - var(--D1e)*(var(--D1e) + 1)/2))*(48 + var(--D1e) - var(--D1d))));
+  --D1u: calc(1*(var(--D1g) - var(--D1h) + 3*clamp(0,var(--D1g) - 27,1) + max(0,1 - abs(var(--D1g) + 1 - var(--D1h)*(var(--D1h) + 1)/2))*(48 + var(--D1h) - var(--D1g))) + 64*(var(--D1j) - var(--D1k) + 3*clamp(0,var(--D1j) - 27,1) + max(0,1 - abs(var(--D1j) + 1 - var(--D1k)*(var(--D1k) + 1)/2))*(48 + var(--D1k) - var(--D1j))) + 4096*(var(--D1m) - var(--D1n) + 3*clamp(0,var(--D1m) - 27,1) + max(0,1 - abs(var(--D1m) + 1 - var(--D1n)*(var(--D1n) + 1)/2))*(48 + var(--D1n) - var(--D1m))));
+  --D1v: calc(1*(var(--D1p) - var(--D1q) + 3*clamp(0,var(--D1p) - 27,1) + max(0,1 - abs(var(--D1p) + 1 - var(--D1q)*(var(--D1q) + 1)/2))*(48 + var(--D1q) - var(--D1p))));
+}
+
+/* State */
+.sol-r {
+  --stock-low: calc(abs(var(--ps7,4096)) - 1);
+  --stock-high: calc(abs(var(--ps8,4096)) - 1);
+  --sd: calc(abs(var(--ps9,2)) - 1);
+  --pile-0: calc(abs(var(--ps0,1)) - 1);
+  --tagged-suits-0: round(down,var(--pile-0)/32);
+  --head-0: round(down,log(max(1,var(--tagged-suits-0)) + 0.5,2));
+  --head-bit-0: round(pow(2,var(--head-0)));
+  --bottom-0: mod(var(--pile-0),16);
+  --rank-mask-1-0: mod(var(--tagged-suits-0),var(--head-bit-0));
+  --rank-mask-0-0: calc(var(--head-bit-0) - round(pow(2,var(--bottom-0))) - var(--rank-mask-1-0));
+  --rank-colour-0: mod(round(down,var(--pile-0)/16),2);
+  --pile-base-0: calc(0 + 0 + var(--head-0) - 1);
+  --h0: calc(0 + var(--head-0) - var(--bottom-0));
+  --pile-1: calc(abs(var(--ps1,1)) - 1);
+  --tagged-suits-1: round(down,var(--pile-1)/32);
+  --head-1: round(down,log(max(1,var(--tagged-suits-1)) + 0.5,2));
+  --head-bit-1: round(pow(2,var(--head-1)));
+  --bottom-1: mod(var(--pile-1),16);
+  --rank-mask-1-1: mod(var(--tagged-suits-1),var(--head-bit-1));
+  --rank-mask-0-1: calc(var(--head-bit-1) - round(pow(2,var(--bottom-1))) - var(--rank-mask-1-1));
+  --rank-colour-1: mod(round(down,var(--pile-1)/16),2);
+  --pile-base-1: calc(24 + var(--d1) + var(--head-1) - 1);
+  --h1: calc(var(--d1) + var(--head-1) - var(--bottom-1));
+  --pile-2: calc(abs(var(--ps2,1)) - 1);
+  --tagged-suits-2: round(down,var(--pile-2)/32);
+  --head-2: round(down,log(max(1,var(--tagged-suits-2)) + 0.5,2));
+  --head-bit-2: round(pow(2,var(--head-2)));
+  --bottom-2: mod(var(--pile-2),16);
+  --rank-mask-1-2: mod(var(--tagged-suits-2),var(--head-bit-2));
+  --rank-mask-0-2: calc(var(--head-bit-2) - round(pow(2,var(--bottom-2))) - var(--rank-mask-1-2));
+  --rank-colour-2: mod(round(down,var(--pile-2)/16),2);
+  --pile-base-2: calc(48 + var(--d2) + var(--head-2) - 1);
+  --h2: calc(var(--d2) + var(--head-2) - var(--bottom-2));
+  --pile-3: calc(abs(var(--ps3,1)) - 1);
+  --tagged-suits-3: round(down,var(--pile-3)/32);
+  --head-3: round(down,log(max(1,var(--tagged-suits-3)) + 0.5,2));
+  --head-bit-3: round(pow(2,var(--head-3)));
+  --bottom-3: mod(var(--pile-3),16);
+  --rank-mask-1-3: mod(var(--tagged-suits-3),var(--head-bit-3));
+  --rank-mask-0-3: calc(var(--head-bit-3) - round(pow(2,var(--bottom-3))) - var(--rank-mask-1-3));
+  --rank-colour-3: mod(round(down,var(--pile-3)/16),2);
+  --pile-base-3: calc(72 + var(--d3) + var(--head-3) - 1);
+  --h3: calc(var(--d3) + var(--head-3) - var(--bottom-3));
+  --pile-4: calc(abs(var(--ps4,1)) - 1);
+  --tagged-suits-4: round(down,var(--pile-4)/32);
+  --head-4: round(down,log(max(1,var(--tagged-suits-4)) + 0.5,2));
+  --head-bit-4: round(pow(2,var(--head-4)));
+  --bottom-4: mod(var(--pile-4),16);
+  --rank-mask-1-4: mod(var(--tagged-suits-4),var(--head-bit-4));
+  --rank-mask-0-4: calc(var(--head-bit-4) - round(pow(2,var(--bottom-4))) - var(--rank-mask-1-4));
+  --rank-colour-4: mod(round(down,var(--pile-4)/16),2);
+  --pile-base-4: calc(96 + var(--d4) + var(--head-4) - 1);
+  --h4: calc(var(--d4) + var(--head-4) - var(--bottom-4));
+  --pile-5: calc(abs(var(--ps5,1)) - 1);
+  --tagged-suits-5: round(down,var(--pile-5)/32);
+  --head-5: round(down,log(max(1,var(--tagged-suits-5)) + 0.5,2));
+  --head-bit-5: round(pow(2,var(--head-5)));
+  --bottom-5: mod(var(--pile-5),16);
+  --rank-mask-1-5: mod(var(--tagged-suits-5),var(--head-bit-5));
+  --rank-mask-0-5: calc(var(--head-bit-5) - round(pow(2,var(--bottom-5))) - var(--rank-mask-1-5));
+  --rank-colour-5: mod(round(down,var(--pile-5)/16),2);
+  --pile-base-5: calc(120 + var(--d5) + var(--head-5) - 1);
+  --h5: calc(var(--d5) + var(--head-5) - var(--bottom-5));
+  --pile-6: calc(abs(var(--ps6,1)) - 1);
+  --tagged-suits-6: round(down,var(--pile-6)/32);
+  --head-6: round(down,log(max(1,var(--tagged-suits-6)) + 0.5,2));
+  --head-bit-6: round(pow(2,var(--head-6)));
+  --bottom-6: mod(var(--pile-6),16);
+  --rank-mask-1-6: mod(var(--tagged-suits-6),var(--head-bit-6));
+  --rank-mask-0-6: calc(var(--head-bit-6) - round(pow(2,var(--bottom-6))) - var(--rank-mask-1-6));
+  --rank-colour-6: mod(round(down,var(--pile-6)/16),2);
+  --pile-base-6: calc(144 + var(--d6) + var(--head-6) - 1);
+  --h6: calc(var(--d6) + var(--head-6) - var(--bottom-6));
+  --pk0: mod(var(--sd)*37 + 11,2027);
+  --pk1: mod(var(--sd)*53 + 29,2029);
+  --pk2: mod(var(--sd)*71 + 43,2039);
+  --deal-down: calc(1*var(--d1) + 8*var(--d2) + 64*var(--d3) + 512*var(--d4) + 4096*var(--d5) + 32768*var(--d6));
+  --deal-buried-low: calc(1*(round(pow(2,var(--d1))) - 1) + 2*(round(pow(2,var(--d2))) - 1) + 8*(round(pow(2,var(--d3))) - 1) + 64*(round(pow(2,var(--d4))) - 1) + 1024*(round(pow(2,var(--d5))) - 1));
+  --deal-buried-high: calc(round(pow(2,var(--d6))) - 1);
+  --stock-present-0: mod(round(down,var(--stock-low)/1),2);
+  --stock-present-1: mod(round(down,var(--stock-low)/2),2);
+  --stock-present-2: mod(round(down,var(--stock-low)/4),2);
+  --stock-present-3: mod(round(down,var(--stock-low)/8),2);
+  --stock-positions-0: calc(1*var(--stock-present-0)*(1 + 0) + 32*var(--stock-present-1)*(1 + 0 + var(--stock-present-0)) + 1024*var(--stock-present-2)*(1 + 0 + var(--stock-present-0) + var(--stock-present-1)) + 32768*var(--stock-present-3)*(1 + 0 + var(--stock-present-0) + var(--stock-present-1) + var(--stock-present-2)));
+  --stock-present-4: mod(round(down,var(--stock-low)/16),2);
+  --stock-present-5: mod(round(down,var(--stock-low)/32),2);
+  --stock-present-6: mod(round(down,var(--stock-low)/64),2);
+  --stock-present-7: mod(round(down,var(--stock-low)/128),2);
+  --stock-before-1: calc(0 + var(--stock-present-0) + var(--stock-present-1) + var(--stock-present-2) + var(--stock-present-3));
+  --stock-positions-1: calc(1*var(--stock-present-4)*(1 + var(--stock-before-1)) + 32*var(--stock-present-5)*(1 + var(--stock-before-1) + var(--stock-present-4)) + 1024*var(--stock-present-6)*(1 + var(--stock-before-1) + var(--stock-present-4) + var(--stock-present-5)) + 32768*var(--stock-present-7)*(1 + var(--stock-before-1) + var(--stock-present-4) + var(--stock-present-5) + var(--stock-present-6)));
+  --stock-present-8: mod(round(down,var(--stock-low)/256),2);
+  --stock-present-9: mod(round(down,var(--stock-low)/512),2);
+  --stock-present-10: mod(round(down,var(--stock-low)/1024),2);
+  --stock-present-11: mod(round(down,var(--stock-low)/2048),2);
+  --stock-before-2: calc(var(--stock-before-1) + var(--stock-present-4) + var(--stock-present-5) + var(--stock-present-6) + var(--stock-present-7));
+  --stock-positions-2: calc(1*var(--stock-present-8)*(1 + var(--stock-before-2)) + 32*var(--stock-present-9)*(1 + var(--stock-before-2) + var(--stock-present-8)) + 1024*var(--stock-present-10)*(1 + var(--stock-before-2) + var(--stock-present-8) + var(--stock-present-9)) + 32768*var(--stock-present-11)*(1 + var(--stock-before-2) + var(--stock-present-8) + var(--stock-present-9) + var(--stock-present-10)));
+  --stock-present-12: mod(round(down,var(--stock-high)/1),2);
+  --stock-present-13: mod(round(down,var(--stock-high)/2),2);
+  --stock-present-14: mod(round(down,var(--stock-high)/4),2);
+  --stock-present-15: mod(round(down,var(--stock-high)/8),2);
+  --stock-before-3: calc(var(--stock-before-2) + var(--stock-present-8) + var(--stock-present-9) + var(--stock-present-10) + var(--stock-present-11));
+  --stock-positions-3: calc(1*var(--stock-present-12)*(1 + var(--stock-before-3)) + 32*var(--stock-present-13)*(1 + var(--stock-before-3) + var(--stock-present-12)) + 1024*var(--stock-present-14)*(1 + var(--stock-before-3) + var(--stock-present-12) + var(--stock-present-13)) + 32768*var(--stock-present-15)*(1 + var(--stock-before-3) + var(--stock-present-12) + var(--stock-present-13) + var(--stock-present-14)));
+  --stock-present-16: mod(round(down,var(--stock-high)/16),2);
+  --stock-present-17: mod(round(down,var(--stock-high)/32),2);
+  --stock-present-18: mod(round(down,var(--stock-high)/64),2);
+  --stock-present-19: mod(round(down,var(--stock-high)/128),2);
+  --stock-before-4: calc(var(--stock-before-3) + var(--stock-present-12) + var(--stock-present-13) + var(--stock-present-14) + var(--stock-present-15));
+  --stock-positions-4: calc(1*var(--stock-present-16)*(1 + var(--stock-before-4)) + 32*var(--stock-present-17)*(1 + var(--stock-before-4) + var(--stock-present-16)) + 1024*var(--stock-present-18)*(1 + var(--stock-before-4) + var(--stock-present-16) + var(--stock-present-17)) + 32768*var(--stock-present-19)*(1 + var(--stock-before-4) + var(--stock-present-16) + var(--stock-present-17) + var(--stock-present-18)));
+  --stock-present-20: mod(round(down,var(--stock-high)/256),2);
+  --stock-present-21: mod(round(down,var(--stock-high)/512),2);
+  --stock-present-22: mod(round(down,var(--stock-high)/1024),2);
+  --stock-present-23: mod(round(down,var(--stock-high)/2048),2);
+  --stock-before-5: calc(var(--stock-before-4) + var(--stock-present-16) + var(--stock-present-17) + var(--stock-present-18) + var(--stock-present-19));
+  --stock-positions-5: calc(1*var(--stock-present-20)*(1 + var(--stock-before-5)) + 32*var(--stock-present-21)*(1 + var(--stock-before-5) + var(--stock-present-20)) + 1024*var(--stock-present-22)*(1 + var(--stock-before-5) + var(--stock-present-20) + var(--stock-present-21)) + 32768*var(--stock-present-23)*(1 + var(--stock-before-5) + var(--stock-present-20) + var(--stock-present-21) + var(--stock-present-22)));
+  --stock-count: calc(var(--stock-before-5) + var(--stock-present-20) + var(--stock-present-21) + var(--stock-present-22) + var(--stock-present-23));
+  --slen: calc(var(--scur) + var(--stock-count) - var(--wlen));
+  --score: calc(var(--sc)*5);
+  --home: calc(var(--f0) + var(--f1) + var(--f2) + var(--f3));
+  --game-won: clamp(0,var(--home) - 51,1);
+  --rec-ok: calc((1 - var(--veg)) + var(--veg)*var(--dr3)*clamp(0,2 - var(--pass),1));
+}
+.sol-ur {
+  width: calc((1 + var(--sseq))*1px);
+  container: dwg/inline-size;
+  --vneg: clamp(0,52 - var(--home)*5,1);
+  --vabs: abs(var(--home)*5 - 52);
+  --wbase: max(0,var(--wlen) - var(--wfan));
+  --wtop: calc(var(--wlen) - 1);
+  & > input {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+.game-calc {
+  animation: kdd0 linear both;
+  animation-timeline: --dd0;
+  margin-top: 0cqh;
+  --dda-r: max(0,round(var(--dd0n)));
+  --in-seq: mod(var(--dda-r),4);
+  --in-id: mod(round(down,(var(--dda-r) + 0.5)/4),128);
+  --in-mv: mod(round(down,(var(--dda-r) + 0.5)/512),2);
+  --in-dbl: mod(round(down,(var(--dda-r) + 0.5)/1024),2);
+  --in-pend: mod(round(down,(var(--dda-r) + 0.5)/2048),2);
+  --in-tgt: clamp(0,max(0,round(var(--dd0f) + var(--dd0n))),11);
+  --e-in: calc((1 - var(--gc-act,0))*var(--in-pend)*clamp(0,2 - var(--in-seq),1)*abs(var(--in-seq) - var(--sseq)));
+  --ev-mv: var(--in-mv);
+  --n-sseq: calc(var(--e-in)*var(--in-seq) + (1 - var(--e-in))*var(--sseq));
+  --game-r7: var(--on);
+  --game-due: min(1,max(1 - var(--on),abs(var(--p-tog) - var(--ps-ack,0)),var(--e-in)));
+}
+.sol-s:has(.act:active) .game-calc { --gc-act: 1; }
+.sol-s:has(#wk-c:checked) .game-calc { --wk-c: 1; }
+.d-tab {
+  --tx: calc(11px + var(--ti)*82px);
+  --ty: 107px;
+  --ttw: 71px;
+  --th: 361px;
+}
+.d-fnd {
+  --tx: calc(257px + var(--ti)*82px);
+  --ty: 5px;
+  --ttw: 71px;
+  --th: 96px;
+}
+.sol-da, .sol-dr {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  height: 100%;
+}
+.fc {
+  --nu-lseq: calc(var(--nu-act)*mod(var(--sseq) + 1,2) + (1 - var(--nu-act))*2);
+  --dd-pend: calc((1 - var(--nu-act))*clamp(0,2 - var(--nu-lseq),1)*abs(var(--nu-lseq) - var(--sseq)));
+  --nu-drag-hold: calc(var(--nu-act)*var(--nu-drag-id) + (1 - var(--nu-act))*127);
+  transition: --nu-lseq 0s linear calc((1 - var(--nu-act))*10000000s),--nu-drag-hold 0s linear calc((1 - var(--nu-act))*10000000s);
+  &:has(.act.s0:active) { --db0: 1; }
+  &:has(.act.s1:active) { --db1: 1; }
+  &:has(.act.s2:active) { --db2: 1; }
+  &:has(.act.s3:active) { --db3: 1; }
+  &:has(.act.s4:active) { --db4: 1; }
+  &:has(.act.s5:active) { --db5: 1; }
+  &:has(.act.s6:active) { --db6: 1; }
+  &:has(.act:active) {
+    --nu-act: 1;
+    --nu-drag-id: calc(var(--db0,0) + 2*var(--db1,0) + 4*var(--db2,0) + 8*var(--db3,0) + 16*var(--db4,0) + 32*var(--db5,0) + 64*var(--db6,0));
+  }
+}
+.sol-dr {
+  margin-top: 0cqh;
+  --dcell-hold: calc(var(--nu-act)*var(--dcell) + (1 - var(--nu-act))*999);
+  --nu-ldbl: calc(var(--nu-act)*var(--dwin)*max(0,1 - abs(var(--pkd) - var(--nu-drag-id))) + (1 - var(--nu-act))*9);
+  --dcell-cur: calc(var(--nu-act)*var(--dcell) + (1 - var(--nu-act))*var(--dcell-hold));
+  --dloc: round(down,var(--dcell-cur)/24);
+  --drow: mod(max(0,var(--dcell-cur)),24);
+  --dsu: round(down,(var(--nu-act)*var(--nu-drag-id) + (1 - var(--nu-act))*var(--nu-drag-hold))/13);
+  --dtab: clamp(0,7 - var(--dloc),1);
+  --dwst: max(0,1 - abs(var(--dloc) - 8));
+  --dfnd: max(0,1 - abs(var(--dloc) - 9));
+  --ddn: min(var(--drow),max(0,1 - abs(var(--dloc) - 1))*var(--d1) + max(0,1 - abs(var(--dloc) - 2))*var(--d2) + max(0,1 - abs(var(--dloc) - 3))*var(--d3) + max(0,1 - abs(var(--dloc) - 4))*var(--d4) + max(0,1 - abs(var(--dloc) - 5))*var(--d5) + max(0,1 - abs(var(--dloc) - 6))*var(--d6));
+  --dwt: calc(var(--dwst)*clamp(0,round(down,(min(var(--drow),var(--wbase)) - 1)/10),2));
+  --dft: calc(var(--dfnd)*round(down,var(--drow)/4));
+  --nu-dx: calc(var(--dtab)*(11 + var(--dloc)*82) + var(--dwst)*(93 + 2*var(--dwt) + clamp(0,var(--drow) - var(--wbase),2)*14) + var(--dfnd)*(257 + var(--dsu)*82 + 2*var(--dft)));
+  --nu-dy: calc(var(--dtab)*(107 + var(--drow)*15 - var(--ddn)*12) + (1 - var(--dtab))*5 + var(--dwt) + var(--dft) + var(--dwst)*clamp(0,var(--drow) - var(--wbase),2));
+  transition: --dcell-hold 0s linear calc((1 - var(--nu-act))*10000000s),--nu-ldbl 0s linear calc((1 - var(--nu-act))*10000000s);
+}
+@container dwg (width: 1px) { .nu-vp { animation: dd-dw0 500ms steps(1,end) forwards; } }
+@container dwg (width: 2px) { .nu-vp { animation: dd-dw1 500ms steps(1,end) forwards; } }
+
+/* Deck */
+.card-rack, .card-suit { height: 0; }
+.sol-dr:has(.nu-c:active) {
+  --cell-r1: mod(var(--cell-rank) + round(down,mod(var(--cell-suit)*(var(--cell-suit)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+  --cell-l1: mod(var(--cell-suit) + round(down,mod(var(--cell-r1)*(var(--cell-r1)*173 + var(--pk1)) + var(--pk1)*23 + 47,991)/5),4);
+  --cell-ordinal: calc(13*var(--cell-l1) + mod(var(--cell-r1) + round(down,mod(var(--cell-l1)*(var(--cell-l1)*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13));
+  --cell-dealt-col: min(7,round(down,(sqrt(8*var(--cell-ordinal) + 1.01) - 1)/2));
+}
+.card-suit:nth-child(1) {
+  --cell-suit: 0;
+  --cell-top: var(--f0);
+  --suit-red: 0;
+  --sw0: var(--D3);
+  --sw1: var(--D4);
+  --sw2: var(--D5);
+  --sw3: var(--D6);
+  --sw4: var(--D7);
+}
+.card-suit:nth-child(2) {
+  --cell-suit: 1;
+  --cell-top: var(--f1);
+  --suit-red: 1;
+  --sw0: var(--D8);
+  --sw1: var(--D9);
+  --sw2: var(--Da);
+  --sw3: var(--Db);
+  --sw4: var(--Dc);
+}
+.card-suit:nth-child(3) {
+  --cell-suit: 2;
+  --cell-top: var(--f2);
+  --suit-red: 1;
+  --sw0: var(--Dd);
+  --sw1: var(--De);
+  --sw2: var(--Df);
+  --sw3: var(--Dg);
+  --sw4: var(--Dh);
+}
+.card-suit:nth-child(4) {
+  --cell-suit: 3;
+  --cell-top: var(--f3);
+  --suit-red: 0;
+  --sw0: var(--Di);
+  --sw1: var(--Dj);
+  --sw2: var(--Dk);
+  --sw3: var(--Dl);
+  --sw4: var(--Dm);
+}
+.card-suit > .nu-c:nth-child(-n+3) { --dw: var(--sw0); }
+.card-suit > .nu-c:nth-child(n+4):nth-child(-n+6) { --dw: var(--sw1); }
+.card-suit > .nu-c:nth-child(n+7):nth-child(-n+9) { --dw: var(--sw2); }
+.card-suit > .nu-c:nth-child(n+10):nth-child(-n+12) { --dw: var(--sw3); }
+.card-suit > .nu-c:nth-child(13) { --dw: var(--sw4); }
+.card-suit > .nu-c:nth-child(3n+1) { --cell-deal-index: mod(var(--dw),64); }
+.card-suit > .nu-c:nth-child(3n+2) { --cell-deal-index: mod(round(down,var(--dw)/64),64); }
+.card-suit > .nu-c:nth-child(3n) { --cell-deal-index: mod(round(down,var(--dw)/4096),64); }
+.card-suit > .nu-c {
+  --cell-rank: calc(sibling-index() - 1);
+  --cell-bit: round(pow(2,var(--cell-rank)));
+  --cell-parity: mod(var(--cell-rank) + var(--suit-red),2);
+  --i: calc(13*var(--cell-suit) + var(--cell-rank));
+  --cell-stock-band: clamp(0,var(--cell-deal-index) - 23,1);
+  --cell-home: clamp(0,var(--cell-top) - var(--cell-rank),1);
+  --cell-in-deal: calc((1 - var(--cell-home))*mod(round(down,((1 - var(--cell-stock-band))*(var(--deal-buried-low) + 32768*var(--deal-buried-high)) + var(--cell-stock-band)*(var(--stock-low) + 4096*var(--stock-high)))/round(pow(2,var(--cell-deal-index) - 24*var(--cell-stock-band)))),2));
+  --cell-buried-col: calc(1 + min(7,round(down,(sqrt(8*min(27,var(--cell-deal-index)) + 1.01) - 1)/2)));
+  --cell-stock-index: clamp(0,var(--cell-deal-index) - 24,23);
+  --cell-stock-group: round(down,var(--cell-stock-index)/4);
+  --cell-stock-word: calc(max(0,1 - abs(var(--cell-stock-group) - 0))*var(--stock-positions-0) + max(0,1 - abs(var(--cell-stock-group) - 1))*var(--stock-positions-1) + max(0,1 - abs(var(--cell-stock-group) - 2))*var(--stock-positions-2) + max(0,1 - abs(var(--cell-stock-group) - 3))*var(--stock-positions-3) + max(0,1 - abs(var(--cell-stock-group) - 4))*var(--stock-positions-4) + max(0,1 - abs(var(--cell-stock-group) - 5))*var(--stock-positions-5));
+  --cell-stock-place: mod(round(down,var(--cell-stock-word)/round(pow(2,5*mod(max(0,var(--cell-stock-index)),4)))),32);
+  --cell-in-waste: clamp(0,var(--wlen) + 1 - var(--cell-stock-place),1);
+  --tab: clamp(0,7 - var(--cl),1);
+  --stk: max(0,1 - abs(var(--cl) - 7));
+  --wst: max(0,1 - abs(var(--cl) - 8));
+  --fnd: max(0,1 - abs(var(--cl) - 9));
+  --cd: calc(max(0,1 - abs(var(--cl) - 1))*var(--d1) + max(0,1 - abs(var(--cl) - 2))*var(--d2) + max(0,1 - abs(var(--cl) - 3))*var(--d3) + max(0,1 - abs(var(--cl) - 4))*var(--d4) + max(0,1 - abs(var(--cl) - 5))*var(--d5) + max(0,1 - abs(var(--cl) - 6))*var(--d6));
+  --dn: min(var(--cr),var(--cd));
+  --u: calc(var(--tab)*clamp(0,var(--cr) - var(--cd) + 1,1) + var(--wst) + var(--fnd));
+  --st: calc(var(--stk)*clamp(0,round(down,(var(--slen) - 1 - var(--cr))/10),2));
+  --wt: calc(var(--wst)*clamp(0,round(down,(min(var(--cr),var(--wbase)) - 1)/10),2));
+  --ft: calc(var(--fnd)*round(down,var(--cr)/4));
+  --cx: calc(var(--tab)*(11 + var(--cl)*82) + var(--stk)*(11 + 2*var(--st)) + var(--wst)*(93 + 2*var(--wt) + clamp(0,var(--cr) - var(--wbase),2)*14) + var(--fnd)*(257 + var(--cell-suit)*82 + 2*var(--ft)));
+  --cy: calc(var(--tab)*(107 + var(--cr)*15 - var(--dn)*12) + (1 - var(--tab))*5 + var(--st) + var(--wt) + var(--ft) + var(--wst)*clamp(0,var(--cr) - var(--wbase),2));
+  --cz: calc(5 + (1 - var(--stk))*var(--cr)*2 + var(--stk)*(28 - var(--cr)) + var(--wst)*4 + var(--fnd)*2);
+  --ce: calc(var(--u)*(var(--tab) + var(--wst)*max(0,1 - abs(var(--cr) - var(--wtop))) + (1 - var(--veg))*var(--fnd)*max(0,1 - abs(var(--cr) - (var(--cell-top) - 1)))));
+}
+.card-suit:nth-child(-n+2) > .nu-c {
+  --v: calc(var(--cell-home)*(216 + var(--cell-rank)) + var(--cell-in-deal)*((1 - var(--cell-stock-band))*(24*var(--cell-buried-col) + (min(27,var(--cell-deal-index)) + var(--cell-buried-col)) - var(--cell-buried-col)*(var(--cell-buried-col) + 1)/2) + var(--cell-stock-band)*(167 + var(--cell-stock-place) + var(--scur) - var(--wlen) + var(--cell-in-waste)*(24 + var(--wlen) - var(--scur)))) + (1 - var(--cell-home))*(1 - var(--cell-in-deal))*(mod(round(down,var(--rank-mask-0-0)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-0)))*(var(--pile-base-0) - var(--cell-rank)) + mod(round(down,var(--rank-mask-0-1)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-1)))*(var(--pile-base-1) - var(--cell-rank)) + mod(round(down,var(--rank-mask-0-2)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-2)))*(var(--pile-base-2) - var(--cell-rank)) + mod(round(down,var(--rank-mask-0-3)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-3)))*(var(--pile-base-3) - var(--cell-rank)) + mod(round(down,var(--rank-mask-0-4)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-4)))*(var(--pile-base-4) - var(--cell-rank)) + mod(round(down,var(--rank-mask-0-5)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-5)))*(var(--pile-base-5) - var(--cell-rank)) + mod(round(down,var(--rank-mask-0-6)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-6)))*(var(--pile-base-6) - var(--cell-rank))));
+}
+.card-suit:nth-child(n+3) > .nu-c {
+  --v: calc(var(--cell-home)*(216 + var(--cell-rank)) + var(--cell-in-deal)*((1 - var(--cell-stock-band))*(24*var(--cell-buried-col) + (min(27,var(--cell-deal-index)) + var(--cell-buried-col)) - var(--cell-buried-col)*(var(--cell-buried-col) + 1)/2) + var(--cell-stock-band)*(167 + var(--cell-stock-place) + var(--scur) - var(--wlen) + var(--cell-in-waste)*(24 + var(--wlen) - var(--scur)))) + (1 - var(--cell-home))*(1 - var(--cell-in-deal))*(mod(round(down,var(--rank-mask-1-0)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-0)))*(var(--pile-base-0) - var(--cell-rank)) + mod(round(down,var(--rank-mask-1-1)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-1)))*(var(--pile-base-1) - var(--cell-rank)) + mod(round(down,var(--rank-mask-1-2)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-2)))*(var(--pile-base-2) - var(--cell-rank)) + mod(round(down,var(--rank-mask-1-3)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-3)))*(var(--pile-base-3) - var(--cell-rank)) + mod(round(down,var(--rank-mask-1-4)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-4)))*(var(--pile-base-4) - var(--cell-rank)) + mod(round(down,var(--rank-mask-1-5)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-5)))*(var(--pile-base-5) - var(--cell-rank)) + mod(round(down,var(--rank-mask-1-6)/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-6)))*(var(--pile-base-6) - var(--cell-rank))));
+}
+.sol-dr:has(.nu-c:active) {
+  --i: var(--nu-drag-id);
+  --cell-rank: mod(var(--i),13);
+  --cell-suit: round(down,var(--i)/13);
+  --cell-bit: round(pow(2,var(--cell-rank)));
+  --cell-choice: clamp(0,var(--cell-suit) - 1,1);
+  --cell-parity: mod(max(0,1 - abs(var(--cell-suit) - 1)) + max(0,1 - abs(var(--cell-suit) - 2)) + var(--cell-rank),2);
+  --cell-top: calc(max(0,1 - abs(var(--cell-suit) - 0))*var(--f0) + max(0,1 - abs(var(--cell-suit) - 1))*var(--f1) + max(0,1 - abs(var(--cell-suit) - 2))*var(--f2) + max(0,1 - abs(var(--cell-suit) - 3))*var(--f3));
+  --cell-buried: clamp(0,clamp(0,var(--cell-dealt-col),1)*mod(round(down,var(--deal-down)/round(pow(2,3*max(0,var(--cell-dealt-col) - 1)))),8) - (var(--cell-ordinal) - var(--cell-dealt-col)*(var(--cell-dealt-col) + 1)/2),1);
+  --cell-stock-index: calc(var(--cell-ordinal) - 28);
+  --cell-stock-group: round(down,var(--cell-stock-index)/4);
+  --cell-stock-word: calc(max(0,1 - abs(var(--cell-stock-group) - 0))*var(--stock-positions-0) + max(0,1 - abs(var(--cell-stock-group) - 1))*var(--stock-positions-1) + max(0,1 - abs(var(--cell-stock-group) - 2))*var(--stock-positions-2) + max(0,1 - abs(var(--cell-stock-group) - 3))*var(--stock-positions-3) + max(0,1 - abs(var(--cell-stock-group) - 4))*var(--stock-positions-4) + max(0,1 - abs(var(--cell-stock-group) - 5))*var(--stock-positions-5));
+  --cell-stock-place: mod(round(down,var(--cell-stock-word)/round(pow(2,5*mod(max(0,var(--cell-stock-index)),4)))),32);
+  --cell-in-waste: clamp(0,var(--wlen) + 1 - var(--cell-stock-place),1);
+  --v: calc(clamp(0,var(--cell-top) - var(--cell-rank),1)*(216 + var(--cell-rank)) + var(--cell-buried)*(24*var(--cell-dealt-col) + var(--cell-ordinal) - var(--cell-dealt-col)*(var(--cell-dealt-col) + 1)/2) + clamp(0,var(--cell-stock-place),1)*(167 + var(--cell-stock-place) + var(--scur) - var(--wlen) + var(--cell-in-waste)*(24 + var(--wlen) - var(--scur))) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-0) + var(--cell-choice)*var(--rank-mask-1-0))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-0)))*(var(--pile-base-0) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-1) + var(--cell-choice)*var(--rank-mask-1-1))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-1)))*(var(--pile-base-1) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-2) + var(--cell-choice)*var(--rank-mask-1-2))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-2)))*(var(--pile-base-2) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-3) + var(--cell-choice)*var(--rank-mask-1-3))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-3)))*(var(--pile-base-3) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-4) + var(--cell-choice)*var(--rank-mask-1-4))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-4)))*(var(--pile-base-4) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-5) + var(--cell-choice)*var(--rank-mask-1-5))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-5)))*(var(--pile-base-5) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-6) + var(--cell-choice)*var(--rank-mask-1-6))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-6)))*(var(--pile-base-6) - var(--cell-rank)));
+  --dcell: var(--v);
+}
+.sol-s:has(.nu-c .nu-dd-g:active) .game-calc, .sol-dr:has(.nu-c .nu-dd-g:active) { --nu-dragging: 1; }
+.g1 {
+  display: inline-grid;
+  width: max-content;
+  position: fixed;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  --e-deal: max(1 - var(--on),var(--e-in)*max(0,1 - abs(var(--in-id) - 64)));
+  --ok: calc(var(--on)*(1 - var(--game-won)));
+  --e-ev: calc(var(--ok)*var(--e-in));
+  --e-undo: calc(var(--e-ev)*max(0,1 - abs(var(--in-id) - 65)));
+  --e-d1: calc(var(--e-ev)*max(0,1 - abs(var(--in-id) - 66)));
+  --e-d3: calc(var(--e-ev)*max(0,1 - abs(var(--in-id) - 67)));
+  --e-veg: calc(var(--e-ev)*max(0,1 - abs(var(--in-id) - 68)));
+  --e-stk: calc(var(--e-ev)*max(0,1 - abs(var(--in-id) - 71)));
+  --is-board: clamp(0,64 - var(--in-id),1);
+  --is-tg: calc(var(--is-board)*clamp(0,var(--in-id) - 51,1));
+  --e-dd: calc(var(--e-ev)*var(--is-board)*min(1,var(--is-tg) + (1 - var(--is-tg))*var(--ev-mv)*clamp(0,11 - var(--in-tgt),1)));
+  --e-ec: calc(var(--e-ev)*var(--is-board)*(1 - var(--is-tg))*(1 - var(--ev-mv)));
+  --e-can: calc(var(--e-ev)*var(--is-board)*(1 - var(--is-tg))*var(--ev-mv)*max(0,1 - abs(var(--in-tgt) - 11)));
+  --e-set: min(1,var(--e-d1) + var(--e-d3) + var(--e-veg));
+  --run: calc((1 - var(--e-deal))*(1 - var(--e-set)));
+  --no-u: calc(var(--run)*(1 - var(--e-undo)));
+  --ec-id: calc(var(--e-ec)*var(--in-id) + (1 - var(--e-ec))*52);
+  --dd-from: calc(var(--is-tg)*var(--pkd) + (1 - var(--is-tg))*var(--in-id));
+  --dd-to: calc(var(--is-tg)*(var(--in-id) - 52) + (1 - var(--is-tg))*var(--in-tgt));
+  --is-dbl: calc(var(--in-dbl)*max(0,1 - abs(var(--pkd) - var(--ec-id))));
+  --wf-dbl: calc(var(--no-u)*var(--e-ec)*var(--is-dbl)*clamp(0,52 - var(--ec-id),1));
+  --e-mv: calc(var(--no-u)*min(1,var(--wf-dbl) + var(--e-dd)));
+  --e-stkc: calc(var(--no-u)*var(--e-stk));
+  --e-pick: calc(var(--no-u)*(1 - var(--e-mv))*(1 - var(--e-stkc))*min(1,var(--e-ec) + var(--e-can)));
+  --cg-w: calc(1 + var(--e-deal)*5 + (1 - var(--e-deal))*(var(--e-set) + (1 - var(--e-set))*(var(--e-undo)*3 + (1 - var(--e-undo))*(var(--e-mv)*4 + (1 - var(--e-mv))*(var(--e-stkc)*2 + (1 - var(--e-stkc))*var(--e-pick))))));
+  --want-fnd: min(1,var(--wf-dbl) + var(--no-u)*(1 - var(--wf-dbl))*var(--e-dd)*clamp(0,52 - var(--dd-from),1)*clamp(0,var(--dd-to) - 6,1)*max(0,1 - abs(var(--dd-to) - (7 + round(down,var(--dd-from)/13)))));
+  --want-tab: calc(var(--no-u)*var(--e-dd)*clamp(0,52 - var(--dd-from),1)*clamp(0,7 - var(--dd-to),1));
+  --mc: clamp(0,var(--wf-dbl)*var(--ec-id) + (1 - var(--wf-dbl))*var(--dd-from),51);
+  --dst-col: clamp(0,var(--dd-to),6);
+  --dst-len: calc(max(0,1 - abs(var(--dst-col)))*var(--h0) + max(0,1 - abs(var(--dst-col) - 1))*var(--h1) + max(0,1 - abs(var(--dst-col) - 2))*var(--h2) + max(0,1 - abs(var(--dst-col) - 3))*var(--h3) + max(0,1 - abs(var(--dst-col) - 4))*var(--h4) + max(0,1 - abs(var(--dst-col) - 5))*var(--h5) + max(0,1 - abs(var(--dst-col) - 6))*var(--h6));
+}
+
+/* Rules */
+.cg {
+  width: calc(var(--cg-w)*1px);
+  height: 1px;
+  container: cg/inline-size;
+}
+.rbw, .rbi {
+  width: 0;
+  height: 0;
+  container-type: inline-size;
+}
+.undo-bank {
+  width: calc((1 + mod(var(--undo-head) + 11,12))*1px);
+  container: undo/inline-size;
+  --undo-input: var(--undo-word);
+  --undo-slot0: var(--undo-input);
+  --undo-slot1: var(--undo-input);
+  --undo-slot2: var(--undo-input);
+  --undo-slot3: var(--undo-input);
+  --undo-slot4: var(--undo-input);
+  --undo-slot5: var(--undo-input);
+  --undo-slot6: var(--undo-input);
+  --undo-slot7: var(--undo-input);
+  --undo-slot8: var(--undo-input);
+  --undo-slot9: var(--undo-input);
+  --undo-slot10: var(--undo-input);
+  --undo-slot11: var(--undo-input);
+  transition-property: --undo-slot0,--undo-slot1,--undo-slot2,--undo-slot3,--undo-slot4,--undo-slot5,--undo-slot6,--undo-slot7,--undo-slot8,--undo-slot9,--undo-slot10,--undo-slot11;
+  transition-duration: 0s;
+  transition-behavior: allow-discrete;
+  transition-delay: calc(min(1,abs(var(--undo-write) - 0))*1e7s),calc(min(1,abs(var(--undo-write) - 1))*1e7s),calc(min(1,abs(var(--undo-write) - 2))*1e7s),calc(min(1,abs(var(--undo-write) - 3))*1e7s),calc(min(1,abs(var(--undo-write) - 4))*1e7s),calc(min(1,abs(var(--undo-write) - 5))*1e7s),calc(min(1,abs(var(--undo-write) - 6))*1e7s),calc(min(1,abs(var(--undo-write) - 7))*1e7s),calc(min(1,abs(var(--undo-write) - 8))*1e7s),calc(min(1,abs(var(--undo-write) - 9))*1e7s),calc(min(1,abs(var(--undo-write) - 10))*1e7s),calc(min(1,abs(var(--undo-write) - 11))*1e7s);
+}
+@supports (-moz-appearance: none) {
+  .undo-wash {
+    width: calc((var(--undo-write) + 1)*1px);
+    height: calc((var(--undo-word) + 1)*1px);
+    container-type: size;
+  }
+  .undo-bank { --undo-write: calc(round(100cqw/1px) - 1); --undo-input: calc(round(100cqh/1px) - 1); }
+}
+@container cg (width: 4px) {
+  @container undo (width: 1px) { .in2 { --undo-top: round(down,(var(--undo-slot0) + 0.5)/2); } }
+  @container undo (width: 2px) { .in2 { --undo-top: round(down,(var(--undo-slot1) + 0.5)/2); } }
+  @container undo (width: 3px) { .in2 { --undo-top: round(down,(var(--undo-slot2) + 0.5)/2); } }
+  @container undo (width: 4px) { .in2 { --undo-top: round(down,(var(--undo-slot3) + 0.5)/2); } }
+  @container undo (width: 5px) { .in2 { --undo-top: round(down,(var(--undo-slot4) + 0.5)/2); } }
+  @container undo (width: 6px) { .in2 { --undo-top: round(down,(var(--undo-slot5) + 0.5)/2); } }
+  @container undo (width: 7px) { .in2 { --undo-top: round(down,(var(--undo-slot6) + 0.5)/2); } }
+  @container undo (width: 8px) { .in2 { --undo-top: round(down,(var(--undo-slot7) + 0.5)/2); } }
+  @container undo (width: 9px) { .in2 { --undo-top: round(down,(var(--undo-slot8) + 0.5)/2); } }
+  @container undo (width: 10px) { .in2 { --undo-top: round(down,(var(--undo-slot9) + 0.5)/2); } }
+  @container undo (width: 11px) { .in2 { --undo-top: round(down,(var(--undo-slot10) + 0.5)/2); } }
+  @container undo (width: 12px) { .in2 { --undo-top: round(down,(var(--undo-slot11) + 0.5)/2); } }
+}
+.keep {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+  contain: strict;
+}
+.kb {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  contain: strict;
+}
+.gw {
+  position: absolute;
+  view-timeline-axis: x,y;
+  view-timeline-inset: -1000000px calc(100% - 1000000px),-1000000px calc(100% - 1000000px);
+}
+.gw0 {
+  left: calc((var(--n-g0,var(--v0)))*-1px);
+  width: calc((var(--n-g1,var(--v1)) + 1)*1px);
+  top: calc((var(--n-g2,var(--v2)))*-1px);
+  height: calc((var(--n-g3,var(--v3)) + 1)*1px);
+  view-timeline-name: --gx0,--gy0;
+}
+.gw1 {
+  left: calc((var(--n-gm,var(--gmv)))*-1px);
+  width: calc((var(--n-undo-word,var(--undo-word)) + 1)*1px);
+  top: calc((var(--n-pv-a,var(--pv-a)))*-1px);
+  height: calc((var(--n-pv-b,var(--pv-b)) + 1)*1px);
+  view-timeline-name: --gx1,--gy1;
+}
+@container cg (width: 2px) {
+  .in2 {
+    --n-dr3: calc(var(--e-d3) + (1 - var(--e-d1))*(1 - var(--e-d3))*var(--dr3));
+    --n-veg: calc(var(--e-veg)*(1 - var(--veg)) + (1 - var(--e-veg))*var(--veg));
+    --n-wfan: calc(var(--e-d1) + (1 - var(--e-d1))*var(--wfan));
+    --n-pkd: calc(var(--e-set)*52 + (1 - var(--e-set))*(clamp(0,52 - var(--ec-id),1)*(max(0,1 - abs(var(--pkd) - var(--ec-id)))*52 + (1 - max(0,1 - abs(var(--pkd) - var(--ec-id))))*var(--ec-id)) + (1 - clamp(0,52 - var(--ec-id),1))*var(--pkd)));
+    --n-g0: calc(1 + 2*var(--n-sseq) + 4*var(--n-dr3) + 8*var(--n-veg) + 16*var(--wk-c,0) + 32*var(--clk-run) + 64*var(--clk-tog) + 1152 + 18432 + 65536*var(--pass) + 262144*var(--d1));
+    --n-g3: calc(var(--n-pkd) + 64*var(--n-wfan) + 256*var(--d2) + 1024*var(--d3) + 4096*var(--d5) + 32768*var(--d6));
+    --n-gm: calc((mod(var(--game-mm) + 1,256)) + (var(--undo-head)) * 256 + (var(--undo-count)) * 3072 + (var(--undo-write)) * 39936);
+  }
+}
+@container cg (width: 3px) {
+  .in2 {
+    --has-stk: clamp(0,var(--slen) - var(--scur),1);
+    --do-draw: var(--has-stk);
+    --draw-k: clamp(1,var(--dr3)*min(3,max(0,var(--slen) - var(--scur))) + (1 - var(--dr3)),3);
+    --do-rec: calc((1 - var(--has-stk))*clamp(0,var(--wlen),1)*var(--rec-ok));
+    --rng-on: min(1,var(--do-draw) + var(--do-rec));
+    --n-sc: calc(clamp(0,var(--sc) - var(--do-rec)*(4*var(--dr3) + 20*(1 - var(--dr3))),255));
+    --n-scur: calc((1 - var(--do-rec))*clamp(0,var(--scur) + var(--do-draw)*var(--draw-k),24));
+    --n-wlen: calc((1 - var(--do-rec))*clamp(0,var(--wlen) + var(--do-draw)*var(--draw-k),24));
+    --n-wfan: calc(var(--do-rec) + (1 - var(--do-rec))*(var(--do-draw)*var(--draw-k) + (1 - var(--do-draw))*var(--wfan)));
+    --n-g0: calc(1 + 2*var(--n-sseq) + 4*var(--dr3) + 8*var(--veg) + 16*var(--wk-c,0) + 32*max(var(--clk-run),var(--rng-on)) + 64*var(--clk-tog) + 1152 + 18432 + 65536*min(3,var(--pass) + var(--do-rec)) + 262144*var(--d1));
+    --n-g2: calc(var(--n-sc) + 256*var(--n-scur) + 8192*var(--n-wlen));
+    --n-g3: calc(52 + 64*var(--n-wfan) + 256*var(--d2) + 1024*var(--d3) + 4096*var(--d5) + 32768*var(--d6));
+    --n-gm: calc((mod(var(--game-mm) + 1,256)) + (var(--undo-head)) * 256 + ((1 - var(--rng-on))*var(--undo-count)) * 3072 + (var(--undo-write)) * 39936);
+  }
+}
+@container cg (width: 4px) {
+  .in2 {
+    --u0m: max(0,var(--undo-top,0) - 1);
+    --umeta: mod(round(var(--u0m)), 16);
+    --u-dst: mod(round(down, (round(var(--u0m)) + 0.5) / 16), 146);
+    --u-src: round(down, (round(var(--u0m)) + 0.5) / 2336);
+    --uoldl: calc(min(6,round(down,(var(--u-src) + 0.5)/19)) + 2*clamp(0,var(--u-src) - 132,1) + clamp(0,var(--u-src) - 156,1));
+    --uoldr: calc(var(--u-src) - 19*var(--uoldl) + 19*var(--u-wst) + 14*var(--u-fnd));
+    --unewl: calc(min(6,round(down,(var(--u-dst) + 0.5)/19)) + 3*clamp(0,var(--u-dst) - 132,1));
+    --unewr: calc(var(--u-dst) - 19*var(--unewl) + 38*var(--u-nfnd));
+    --usuit: mod(var(--umeta),4);
+    --uflag: round(down,(var(--umeta) + 0.5)/4);
+    --u-fnd: max(0,1 - abs(var(--uoldl) - 9));
+    --u-nfnd: max(0,1 - abs(var(--unewl) - 9));
+    --u-wst: max(0,1 - abs(var(--uoldl) - 8));
+    --urev: calc((1 - var(--u-fnd))*var(--uflag));
+    --udrop: calc(var(--u-fnd)*var(--uflag));
+    --do-mv: var(--ucan);
+    --undo-len: calc(clamp(0,7 - var(--unewl),1)*max(1,max(0,1 - abs(var(--unewl)))*var(--h0) + max(0,1 - abs(var(--unewl) - 1))*var(--h1) + max(0,1 - abs(var(--unewl) - 2))*var(--h2) + max(0,1 - abs(var(--unewl) - 3))*var(--h3) + max(0,1 - abs(var(--unewl) - 4))*var(--h4) + max(0,1 - abs(var(--unewl) - 5))*var(--h5) + max(0,1 - abs(var(--unewl) - 6))*var(--h6) - var(--unewr)) + (1 - clamp(0,7 - var(--unewl),1)));
+    --mv-sl: var(--unewl);
+    --mv-sr: var(--unewr);
+    --mv-dl: var(--uoldl);
+    --mv-db: calc(var(--u-wst)*var(--wlen) + (1 - var(--u-wst))*var(--uoldr));
+    --mv-su: var(--usuit);
+    --mv-ln: var(--undo-len);
+    --pile-external-rank: var(--mv-sr);
+    --cell-stock-index: var(--uoldr);
+    --mv-hid: calc(var(--do-mv)*var(--urev)*clamp(0,7 - var(--uoldl),1)*var(--uoldl) + (1 - var(--do-mv)*var(--urev)*clamp(0,7 - var(--uoldl),1))*7);
+    --n-d1: calc(clamp(0,var(--d1) + var(--do-mv)*max(0,1 - abs(var(--mv-hid) - 1)),1));
+    --n-d2: calc(clamp(0,var(--d2) + var(--do-mv)*max(0,1 - abs(var(--mv-hid) - 2)),2));
+    --n-d3: calc(clamp(0,var(--d3) + var(--do-mv)*max(0,1 - abs(var(--mv-hid) - 3)),3));
+    --n-d4: calc(clamp(0,var(--d4) + var(--do-mv)*max(0,1 - abs(var(--mv-hid) - 4)),4));
+    --n-d5: calc(clamp(0,var(--d5) + var(--do-mv)*max(0,1 - abs(var(--mv-hid) - 5)),5));
+    --n-d6: calc(clamp(0,var(--d6) + var(--do-mv)*max(0,1 - abs(var(--mv-hid) - 6)),6));
+    --n-sc: calc(clamp(0,var(--sc) + var(--do-mv)*(var(--u-fnd)*var(--udrop) - var(--u-nfnd)*(2 + var(--urev)) - var(--u-wst)*(1 - var(--u-nfnd)) - (1 - var(--u-fnd))*(1 - var(--u-nfnd))*(1 - var(--u-wst))*var(--urev)),255));
+    --n-wlen: calc(clamp(0,var(--wlen) + var(--do-mv)*var(--u-wst),24));
+    --n-wfan: calc(clamp(1,min(max(1,var(--wlen) + var(--do-mv)*var(--u-wst)),var(--wfan) + var(--do-mv)*var(--u-wst)*var(--dr3)),3));
+    --n-pkd: calc(var(--do-mv)*52 + (1 - var(--do-mv))*var(--pkd));
+    --n-gm: calc((mod(var(--game-mm) + 1,256)) + (mod(var(--undo-head) + 12 - var(--do-mv),12)) * 256 + (max(0,var(--undo-count) - var(--do-mv))) * 3072 + (var(--undo-write)) * 39936);
+  }
+}
+@container cg (width: 5px) {
+  .in2 {
+    --i: var(--mc);
+    --cell-r1: mod(var(--cell-rank) + round(down,mod(var(--cell-suit)*(var(--cell-suit)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+    --cell-l1: mod(var(--cell-suit) + round(down,mod(var(--cell-r1)*(var(--cell-r1)*173 + var(--pk1)) + var(--pk1)*23 + 47,991)/5),4);
+    --cell-ordinal: calc(13*var(--cell-l1) + mod(var(--cell-r1) + round(down,mod(var(--cell-l1)*(var(--cell-l1)*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13));
+    --cell-dealt-col: min(7,round(down,(sqrt(8*var(--cell-ordinal) + 1.01) - 1)/2));
+    --cell-rank: mod(var(--i),13);
+    --cell-suit: round(down,var(--i)/13);
+    --cell-bit: round(pow(2,var(--cell-rank)));
+    --cell-choice: clamp(0,var(--cell-suit) - 1,1);
+    --cell-parity: mod(max(0,1 - abs(var(--cell-suit) - 1)) + max(0,1 - abs(var(--cell-suit) - 2)) + var(--cell-rank),2);
+    --cell-top: calc(max(0,1 - abs(var(--cell-suit) - 0))*var(--f0) + max(0,1 - abs(var(--cell-suit) - 1))*var(--f1) + max(0,1 - abs(var(--cell-suit) - 2))*var(--f2) + max(0,1 - abs(var(--cell-suit) - 3))*var(--f3));
+    --cell-buried: clamp(0,clamp(0,var(--cell-dealt-col),1)*mod(round(down,var(--deal-down)/round(pow(2,3*max(0,var(--cell-dealt-col) - 1)))),8) - (var(--cell-ordinal) - var(--cell-dealt-col)*(var(--cell-dealt-col) + 1)/2),1);
+    --cell-stock-index: calc(var(--cell-ordinal) - 28);
+    --cell-stock-group: round(down,var(--cell-stock-index)/4);
+    --cell-stock-word: calc(max(0,1 - abs(var(--cell-stock-group) - 0))*var(--stock-positions-0) + max(0,1 - abs(var(--cell-stock-group) - 1))*var(--stock-positions-1) + max(0,1 - abs(var(--cell-stock-group) - 2))*var(--stock-positions-2) + max(0,1 - abs(var(--cell-stock-group) - 3))*var(--stock-positions-3) + max(0,1 - abs(var(--cell-stock-group) - 4))*var(--stock-positions-4) + max(0,1 - abs(var(--cell-stock-group) - 5))*var(--stock-positions-5));
+    --cell-stock-place: mod(round(down,var(--cell-stock-word)/round(pow(2,5*mod(max(0,var(--cell-stock-index)),4)))),32);
+    --cell-in-waste: clamp(0,var(--wlen) + 1 - var(--cell-stock-place),1);
+    --v: calc(clamp(0,var(--cell-top) - var(--cell-rank),1)*(216 + var(--cell-rank)) + var(--cell-buried)*(24*var(--cell-dealt-col) + var(--cell-ordinal) - var(--cell-dealt-col)*(var(--cell-dealt-col) + 1)/2) + clamp(0,var(--cell-stock-place),1)*(167 + var(--cell-stock-place) + var(--scur) - var(--wlen) + var(--cell-in-waste)*(24 + var(--wlen) - var(--scur))) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-0) + var(--cell-choice)*var(--rank-mask-1-0))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-0)))*(var(--pile-base-0) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-1) + var(--cell-choice)*var(--rank-mask-1-1))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-1)))*(var(--pile-base-1) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-2) + var(--cell-choice)*var(--rank-mask-1-2))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-2)))*(var(--pile-base-2) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-3) + var(--cell-choice)*var(--rank-mask-1-3))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-3)))*(var(--pile-base-3) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-4) + var(--cell-choice)*var(--rank-mask-1-4))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-4)))*(var(--pile-base-4) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-5) + var(--cell-choice)*var(--rank-mask-1-5))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-5)))*(var(--pile-base-5) - var(--cell-rank)) + mod(round(down,((1 - var(--cell-choice))*var(--rank-mask-0-6) + var(--cell-choice)*var(--rank-mask-1-6))/var(--cell-bit)),2)*(1 - abs(var(--cell-parity) - var(--rank-colour-6)))*(var(--pile-base-6) - var(--cell-rank)));
+    --src-cell: var(--v);
+    --t-rank: calc(max(0,1 - abs(var(--dst-col) - 0))*var(--bottom-0) + max(0,1 - abs(var(--dst-col) - 1))*var(--bottom-1) + max(0,1 - abs(var(--dst-col) - 2))*var(--bottom-2) + max(0,1 - abs(var(--dst-col) - 3))*var(--bottom-3) + max(0,1 - abs(var(--dst-col) - 4))*var(--bottom-4) + max(0,1 - abs(var(--dst-col) - 5))*var(--bottom-5) + max(0,1 - abs(var(--dst-col) - 6))*var(--bottom-6));
+    --t-red: mod(max(0,1 - abs(var(--dst-col) - 0))*var(--rank-colour-0) + max(0,1 - abs(var(--dst-col) - 1))*var(--rank-colour-1) + max(0,1 - abs(var(--dst-col) - 2))*var(--rank-colour-2) + max(0,1 - abs(var(--dst-col) - 3))*var(--rank-colour-3) + max(0,1 - abs(var(--dst-col) - 4))*var(--rank-colour-4) + max(0,1 - abs(var(--dst-col) - 5))*var(--rank-colour-5) + max(0,1 - abs(var(--dst-col) - 6))*var(--rank-colour-6) + var(--t-rank),2);
+    --src-loc: round(down,var(--src-cell)/24);
+    --src-row: mod(var(--src-cell),24);
+    --src-tab: clamp(0,7 - var(--src-loc),1);
+    --src-wst: max(0,1 - abs(var(--src-loc) - 8));
+    --src-fnd: max(0,1 - abs(var(--src-loc) - 9));
+    --m-suit: var(--cell-suit);
+    --m-rank: var(--cell-rank);
+    --m-red: calc(max(0,1 - abs(var(--m-suit) - 1)) + max(0,1 - abs(var(--m-suit) - 2)));
+    --src-h: calc(max(0,1 - abs(var(--src-loc)))*var(--h0) + max(0,1 - abs(var(--src-loc) - 1))*var(--h1) + max(0,1 - abs(var(--src-loc) - 2))*var(--h2) + max(0,1 - abs(var(--src-loc) - 3))*var(--h3) + max(0,1 - abs(var(--src-loc) - 4))*var(--h4) + max(0,1 - abs(var(--src-loc) - 5))*var(--h5) + max(0,1 - abs(var(--src-loc) - 6))*var(--h6));
+    --src-dn: calc(max(0,1 - abs(var(--src-loc) - 1))*var(--d1) + max(0,1 - abs(var(--src-loc) - 2))*var(--d2) + max(0,1 - abs(var(--src-loc) - 3))*var(--d3) + max(0,1 - abs(var(--src-loc) - 4))*var(--d4) + max(0,1 - abs(var(--src-loc) - 5))*var(--d5) + max(0,1 - abs(var(--src-loc) - 6))*var(--d6));
+    --f-top: var(--cell-top);
+    --is-up: min(1,clamp(0,var(--src-loc) - 7,1) + var(--src-tab)*clamp(0,var(--src-row) - var(--src-dn) + 1,1));
+    --cov: calc(var(--src-tab)*clamp(0,var(--src-h) - var(--src-row) - 1,1) + var(--src-wst)*clamp(0,var(--wlen) - var(--src-row) - 1,1) + var(--src-fnd)*min(1,abs(var(--m-rank) + 1 - var(--f-top))));
+    --will-rev: calc(clamp(0,var(--src-loc),1)*var(--src-tab)*max(0,1 - abs(var(--src-row) - var(--src-dn)))*clamp(0,var(--src-dn),1));
+    --ok-fnd: calc(var(--want-fnd)*var(--is-up)*min(1,var(--src-tab) + var(--src-wst))*(1 - var(--cov))*max(0,1 - abs(var(--m-rank) - var(--f-top))));
+    --run-len: calc(var(--src-tab)*max(1,var(--src-h) - var(--src-row)) + (1 - var(--src-tab)));
+    --ok-tab: calc(var(--want-tab)*(1 - var(--want-fnd))*var(--is-up)*min(1,abs(var(--src-loc) - var(--dst-col)))*min(1,var(--src-tab) + min(1,var(--src-wst) + (1 - var(--veg))*var(--src-fnd))*(1 - var(--cov)))*(max(0,1 - abs(var(--dst-len)))*max(0,1 - abs(var(--m-rank) - 12)) + clamp(0,var(--dst-len),1)*abs(var(--t-red) - var(--m-red))*max(0,1 - abs(var(--t-rank) - (var(--m-rank) + 1))))*clamp(0,20 - var(--dst-len) - var(--run-len),1));
+    --do-mv: min(1,var(--ok-fnd) + var(--ok-tab));
+    --mv-sl: var(--src-loc);
+    --mv-sr: var(--src-row);
+    --mv-dl: calc(var(--ok-fnd)*9 + var(--ok-tab)*var(--dst-col));
+    --mv-db: calc(var(--ok-fnd)*var(--m-rank) + var(--ok-tab)*var(--dst-len));
+    --mv-su: var(--m-suit);
+    --pile-external-rank: var(--m-rank);
+    --mv-ln: calc(var(--ok-fnd) + var(--ok-tab)*var(--run-len));
+    --mv-rev: calc(var(--do-mv)*(var(--will-rev)*var(--src-loc) + (1 - var(--will-rev))*7) + (1 - var(--do-mv))*7);
+    --n-d1: calc(clamp(0,var(--d1) - var(--do-mv)*max(0,1 - abs(var(--mv-rev) - 1)),1));
+    --n-d2: calc(clamp(0,var(--d2) - var(--do-mv)*max(0,1 - abs(var(--mv-rev) - 2)),2));
+    --n-d3: calc(clamp(0,var(--d3) - var(--do-mv)*max(0,1 - abs(var(--mv-rev) - 3)),3));
+    --n-d4: calc(clamp(0,var(--d4) - var(--do-mv)*max(0,1 - abs(var(--mv-rev) - 4)),4));
+    --n-d5: calc(clamp(0,var(--d5) - var(--do-mv)*max(0,1 - abs(var(--mv-rev) - 5)),5));
+    --n-d6: calc(clamp(0,var(--d6) - var(--do-mv)*max(0,1 - abs(var(--mv-rev) - 6)),6));
+    --n-sc: calc(clamp(0,var(--sc) + (var(--ok-fnd)*(2 + var(--will-rev)) + var(--ok-tab)*(var(--will-rev) + var(--src-wst) - 3*var(--src-fnd))),255));
+    --n-wlen: calc(clamp(0,var(--wlen) - (var(--ok-fnd) + var(--ok-tab))*var(--src-wst),24));
+    --n-wfan: calc(clamp(1,min(max(1,var(--wlen) - (var(--ok-fnd) + var(--ok-tab))*var(--src-wst)),var(--wfan) - (var(--ok-fnd) + var(--ok-tab))*var(--src-wst)),3));
+    --cpkd: min(1,var(--ok-fnd) + var(--want-tab));
+    --n-pkd: calc(var(--cpkd)*52 + (1 - var(--cpkd))*(var(--wf-dbl)*(max(0,1 - abs(var(--pkd) - var(--ec-id)))*52 + (1 - max(0,1 - abs(var(--pkd) - var(--ec-id))))*var(--ec-id)) + (1 - var(--wf-dbl))*var(--pkd)));
+    --u-meta: calc(var(--m-suit) + 4*(var(--src-fnd)*var(--ok-tab)*min(3,var(--sc)) + (1 - var(--src-fnd))*var(--will-rev)));
+    --n-undo-word: calc(var(--do-mv)*(2*(1 + calc((var(--u-meta)) + (19*var(--mv-dl) + var(--mv-db) - 38*var(--ok-fnd)) * 16 + (19*var(--src-loc) + var(--src-row) + var(--src-wst)*(var(--cell-stock-index) - var(--src-row) - 19) - 14*var(--src-fnd)) * 2336)) + 1 - mod(var(--undo-word),2)) + (1 - var(--do-mv))*var(--undo-word));
+    --n-gm: calc((mod(var(--game-mm) + 1,256)) + (mod(var(--undo-head) + var(--do-mv),12)) * 256 + (min(12,var(--undo-count) + var(--do-mv))) * 3072 + (var(--undo-write) + var(--do-mv)*(var(--undo-head) - var(--undo-write))) * 39936);
+  }
+}
+@container cg (width >= 4px) and (width <= 5px) {
+  .in2 {
+    --fnd-d: calc(var(--do-mv)*(max(0,1 - abs(var(--mv-dl) - 9)) - max(0,1 - abs(var(--mv-sl) - 9))));
+    --n-f0: calc(clamp(0,var(--f0) + max(0,1 - abs(var(--mv-su)))*var(--fnd-d),13));
+    --n-f1: calc(clamp(0,var(--f1) + max(0,1 - abs(var(--mv-su) - 1))*var(--fnd-d),13));
+    --n-f2: calc(clamp(0,var(--f2) + max(0,1 - abs(var(--mv-su) - 2))*var(--fnd-d),13));
+    --n-f3: calc(clamp(0,var(--f3) + max(0,1 - abs(var(--mv-su) - 3))*var(--fnd-d),13));
+    --pile-move-rank: clamp(0,max(0,1 - abs(var(--mv-sl) - 0))*(var(--head-0) - 1 + 0 - var(--mv-sr)) + max(0,1 - abs(var(--mv-sl) - 1))*(var(--head-1) - 1 + var(--d1) - var(--mv-sr)) + max(0,1 - abs(var(--mv-sl) - 2))*(var(--head-2) - 1 + var(--d2) - var(--mv-sr)) + max(0,1 - abs(var(--mv-sl) - 3))*(var(--head-3) - 1 + var(--d3) - var(--mv-sr)) + max(0,1 - abs(var(--mv-sl) - 4))*(var(--head-4) - 1 + var(--d4) - var(--mv-sr)) + max(0,1 - abs(var(--mv-sl) - 5))*(var(--head-5) - 1 + var(--d5) - var(--mv-sr)) + max(0,1 - abs(var(--mv-sl) - 6))*(var(--head-6) - 1 + var(--d6) - var(--mv-sr)) + (1 - clamp(0,7 - var(--mv-sl),1))*var(--pile-external-rank,0),12);
+    --pile-cut: round(pow(2,var(--pile-move-rank) + 1));
+    --pile-move-suits: calc((1 - clamp(0,7 - var(--mv-sl),1))*clamp(0,var(--mv-su) - 1,1)*var(--pile-cut)/2 + mod(max(0,1 - abs(var(--mv-sl) - 0))*var(--rank-mask-1-0) + max(0,1 - abs(var(--mv-sl) - 1))*var(--rank-mask-1-1) + max(0,1 - abs(var(--mv-sl) - 2))*var(--rank-mask-1-2) + max(0,1 - abs(var(--mv-sl) - 3))*var(--rank-mask-1-3) + max(0,1 - abs(var(--mv-sl) - 4))*var(--rank-mask-1-4) + max(0,1 - abs(var(--mv-sl) - 5))*var(--rank-mask-1-5) + max(0,1 - abs(var(--mv-sl) - 6))*var(--rank-mask-1-6),var(--pile-cut)));
+    --pile-move-parity: mod(var(--pile-move-rank) + max(0,1 - abs(var(--mv-su) - 1)) + max(0,1 - abs(var(--mv-su) - 2)),2);
+    --reveal-ordinal: clamp(0,var(--mv-sl)*(var(--mv-sl) + 1)/2 + var(--mv-sr) - 1,27);
+    --reveal-l1: round(down,var(--reveal-ordinal)/13);
+    --reveal-r1: mod(mod(var(--reveal-ordinal),13) + 208 - round(down,mod(var(--reveal-l1)*(var(--reveal-l1)*199 + var(--pk2)) + var(--pk2)*31 + 83,983)/5),13);
+    --reveal-suit: mod(var(--reveal-l1) + 200 - round(down,mod(var(--reveal-r1)*(var(--reveal-r1)*173 + var(--pk1)) + var(--pk1)*23 + 47,991)/5),4);
+    --reveal-rank: mod(var(--reveal-r1) + 208 - round(down,mod(var(--reveal-suit)*(var(--reveal-suit)*137 + var(--pk0)) + var(--pk0)*17 + 13,997)/5),13);
+    --reveal-bit: calc(clamp(0,var(--reveal-suit,0) - 1,1)*round(pow(2,var(--reveal-rank,0))));
+    --reveal-parity: mod(var(--reveal-rank,0) + max(0,1 - abs(var(--reveal-suit,0) - 1)) + max(0,1 - abs(var(--reveal-suit,0) - 2)),2);
+    --stock-change-bit: calc(var(--do-mv)*(max(0,1 - abs(var(--mv-dl) - 8)) - max(0,1 - abs(var(--mv-sl) - 8)))*round(pow(2,mod(max(0,var(--cell-stock-index)),12))));
+    --stock-change-upper: clamp(0,var(--cell-stock-index) - 11,1);
+    --n-stock-low: calc(var(--stock-low) + (1 - var(--stock-change-upper))*var(--stock-change-bit));
+    --n-stock-high: calc(var(--stock-high) + var(--stock-change-upper)*var(--stock-change-bit));
+    --from-tab: clamp(0,7 - var(--mv-sl),1);
+    --to-tab: clamp(0,7 - var(--mv-dl),1);
+    --from-wst: max(0,1 - abs(var(--mv-sl) - 8));
+    --to-wst: max(0,1 - abs(var(--mv-dl) - 8));
+    --n-stock-w: calc((1 - var(--stock-change-upper))*var(--n-stock-low) + var(--stock-change-upper)*var(--n-stock-high));
+    --n-pw-a: calc(var(--do-mv)*(var(--from-tab)*var(--mv-sl) + var(--from-wst)*(7 + var(--stock-change-upper)) + (1 - var(--from-tab) - var(--from-wst))*9) + (1 - var(--do-mv))*9);
+    --n-pw-b: calc(var(--do-mv)*(var(--to-tab)*var(--mv-dl) + var(--to-wst)*(7 + var(--stock-change-upper)) + (1 - var(--to-tab) - var(--to-wst))*9) + (1 - var(--do-mv))*9);
+    --n-g0: calc(1 + 2*var(--n-sseq) + 4*var(--dr3) + 8*var(--veg) + 16*var(--wk-c,0) + 32*max(var(--clk-run),var(--do-mv)) + 64*var(--clk-tog) + 128*var(--n-pw-a) + 2048*var(--n-pw-b) + 65536*var(--pass) + 262144*var(--n-d1));
+    --n-g1: calc(var(--n-f0) + 16*var(--n-f1) + 256*var(--n-f2) + 4096*var(--n-f3) + 65536*var(--n-d4));
+    --n-g2: calc(var(--n-sc) + 256*var(--scur) + 8192*var(--n-wlen));
+    --n-g3: calc(var(--n-pkd) + 64*var(--n-wfan) + 256*var(--n-d2) + 1024*var(--n-d3) + 4096*var(--n-d5) + 32768*var(--n-d6));
+  }
+  .in2 { container-name: pile-route; }
+  .keep {
+    --src-head: calc((1 - var(--pile-reveal,0))*var(--old-src-head,0) + var(--pile-reveal,0)*(var(--reveal-rank,0) + 1));
+    --src-bottom: calc((1 - var(--pile-reveal,0))*(var(--pile-move-rank) + 1) + var(--pile-reveal,0)*var(--reveal-rank,0));
+    --src-mask: calc((1 - var(--pile-reveal,0))*(var(--old-src-mask,0) - var(--pile-move-suits)) + var(--pile-reveal,0)*var(--reveal-bit,0));
+    --src-parity: calc((1 - var(--pile-reveal,0))*var(--old-src-parity,0) + var(--pile-reveal,0)*var(--reveal-parity,0));
+    --moved-src: calc(clamp(0,var(--src-head) - var(--src-bottom),1)*(32*(round(pow(2,var(--src-head))) + var(--src-mask)) + 16*var(--src-parity) + var(--src-bottom)));
+    --dst-head: calc(var(--pile-keep,0)*var(--old-dst-head,0) + (1 - var(--pile-keep,0))*(var(--pile-move-rank) + 1));
+    --dst-bottom: calc(var(--pile-move-rank) + 1 - var(--mv-ln));
+    --dst-mask: calc(var(--pile-keep,0)*var(--old-dst-mask,0) + var(--pile-move-suits));
+    --dst-parity: var(--pile-move-parity);
+    --moved-dst: calc(clamp(0,var(--dst-head) - var(--dst-bottom),1)*(32*(round(pow(2,var(--dst-head))) + var(--dst-mask)) + 16*var(--dst-parity) + var(--dst-bottom)));
+    --n-pv-a: calc(var(--do-mv)*(var(--from-tab)*var(--moved-src) + var(--from-wst)*var(--n-stock-w)));
+    --n-pv-b: calc(var(--do-mv)*(var(--to-tab)*var(--moved-dst) + var(--to-wst)*var(--n-stock-w)));
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-sl: 0) {
+    .keep {
+      --old-src-head: var(--head-0);
+      --old-src-mask: var(--rank-mask-1-0);
+      --old-src-parity: var(--rank-colour-0);
+      --pile-reveal: clamp(0,0 - 0,1);
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-dl: 0) {
+    .keep {
+      --old-dst-head: var(--head-0);
+      --old-dst-mask: var(--rank-mask-1-0);
+      --pile-keep: calc(clamp(0,var(--old-dst-head) - var(--bottom-0),1)*(1 - clamp(0,0 - 0,1)));
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-sl: 1) {
+    .keep {
+      --old-src-head: var(--head-1);
+      --old-src-mask: var(--rank-mask-1-1);
+      --old-src-parity: var(--rank-colour-1);
+      --pile-reveal: clamp(0,var(--d1) - var(--n-d1),1);
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-dl: 1) {
+    .keep {
+      --old-dst-head: var(--head-1);
+      --old-dst-mask: var(--rank-mask-1-1);
+      --pile-keep: calc(clamp(0,var(--old-dst-head) - var(--bottom-1),1)*(1 - clamp(0,var(--n-d1) - var(--d1),1)));
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-sl: 2) {
+    .keep {
+      --old-src-head: var(--head-2);
+      --old-src-mask: var(--rank-mask-1-2);
+      --old-src-parity: var(--rank-colour-2);
+      --pile-reveal: clamp(0,var(--d2) - var(--n-d2),1);
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-dl: 2) {
+    .keep {
+      --old-dst-head: var(--head-2);
+      --old-dst-mask: var(--rank-mask-1-2);
+      --pile-keep: calc(clamp(0,var(--old-dst-head) - var(--bottom-2),1)*(1 - clamp(0,var(--n-d2) - var(--d2),1)));
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-sl: 3) {
+    .keep {
+      --old-src-head: var(--head-3);
+      --old-src-mask: var(--rank-mask-1-3);
+      --old-src-parity: var(--rank-colour-3);
+      --pile-reveal: clamp(0,var(--d3) - var(--n-d3),1);
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-dl: 3) {
+    .keep {
+      --old-dst-head: var(--head-3);
+      --old-dst-mask: var(--rank-mask-1-3);
+      --pile-keep: calc(clamp(0,var(--old-dst-head) - var(--bottom-3),1)*(1 - clamp(0,var(--n-d3) - var(--d3),1)));
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-sl: 4) {
+    .keep {
+      --old-src-head: var(--head-4);
+      --old-src-mask: var(--rank-mask-1-4);
+      --old-src-parity: var(--rank-colour-4);
+      --pile-reveal: clamp(0,var(--d4) - var(--n-d4),1);
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-dl: 4) {
+    .keep {
+      --old-dst-head: var(--head-4);
+      --old-dst-mask: var(--rank-mask-1-4);
+      --pile-keep: calc(clamp(0,var(--old-dst-head) - var(--bottom-4),1)*(1 - clamp(0,var(--n-d4) - var(--d4),1)));
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-sl: 5) {
+    .keep {
+      --old-src-head: var(--head-5);
+      --old-src-mask: var(--rank-mask-1-5);
+      --old-src-parity: var(--rank-colour-5);
+      --pile-reveal: clamp(0,var(--d5) - var(--n-d5),1);
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-dl: 5) {
+    .keep {
+      --old-dst-head: var(--head-5);
+      --old-dst-mask: var(--rank-mask-1-5);
+      --pile-keep: calc(clamp(0,var(--old-dst-head) - var(--bottom-5),1)*(1 - clamp(0,var(--n-d5) - var(--d5),1)));
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-sl: 6) {
+    .keep {
+      --old-src-head: var(--head-6);
+      --old-src-mask: var(--rank-mask-1-6);
+      --old-src-parity: var(--rank-colour-6);
+      --pile-reveal: clamp(0,var(--d6) - var(--n-d6),1);
+    }
+  }
+  @container pile-route style(--do-mv: 1) and style(--mv-dl: 6) {
+    .keep {
+      --old-dst-head: var(--head-6);
+      --old-dst-mask: var(--rank-mask-1-6);
+      --pile-keep: calc(clamp(0,var(--old-dst-head) - var(--bottom-6),1)*(1 - clamp(0,var(--n-d6) - var(--d6),1)));
+    }
+  }
+}
+@container cg (width: 6px) {
+  .rbw { width: calc(var(--on)*mod(var(--game-mm),16)*1px); }
+  .rbi { animation: nu-rbank 15s linear calc(-1s*round(100cqw/1px)) paused both; }
+  .rba { --rb-sd: calc(var(--on)*clamp(0,round(100cqw/1px),65520)); }
+  .in2 {
+    --deal-s: mod(var(--ent-deal) + var(--rb-sd),65521);
+    --n-pv-a: var(--deal-s);
+    --n-g0: calc(1 + 2*var(--n-sseq) + 4*var(--on)*var(--dr3) + 8*var(--on)*var(--veg) + 16*var(--wk-c,0) + 64*var(--on)*(1 - var(--clk-tog)) + 1152 + 18432 + 32768 + 262144);
+    --n-g1: 262144;
+    --n-g2: 0;
+    --n-g3: 220788;
+    --n-gm: calc(var(--on)*mod(var(--game-mm) + 1,256));
+  }
+}
+#bk0:checked ~ .nu-vp .sol-b { --bi: 1; }
+#bk1:checked ~ .nu-vp .sol-b { --bi: 2; }
+#bk2:checked ~ .nu-vp .sol-b { --bi: 3; }
+#bk3:checked ~ .nu-vp .sol-b { --bi: 4; }
+#bk4:checked ~ .nu-vp .sol-b { --bi: 5; }
+#bk5:checked ~ .nu-vp .sol-b { --bi: 6; }
+#bk6:checked ~ .nu-vp .sol-b { --bi: 7; }
+#bk7:checked ~ .nu-vp .sol-b { --bi: 8; }
+#bk8:checked ~ .nu-vp .sol-b { --bi: 9; }
+#bk9:checked ~ .nu-vp .sol-b { --bi: 10; }
+#bk10:checked ~ .nu-vp .sol-b { --bi: 11; }
+#bk11:checked ~ .nu-vp .sol-b { --bi: 12; }
+
+/* Window & menus */
+.nu-vp {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100svh;
+  overflow: visible;
+  pointer-events: none;
+  & > input {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+.dw {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 10;
+  pointer-events: none;
+  --bw: 585px;
+  --tw: calc(var(--bw) - 8px);
+  --a: calc(var(--tw) + 3px);
+  & > * { pointer-events: auto; }
+}
+.grip {
+  display: block;
+  position: relative;
+  z-index: 1;
+  resize: both;
+  overflow: scroll;
+  opacity: 0;
+  min-width: var(--a);
+  min-height: 23px;
+  clip-path: inset(calc(100% - 20px) 0 0 calc(100% - var(--tw)));
+  width: calc(round(max(0px,(100vw - var(--bw))/2 - 3px),1px) + var(--a));
+  height: 39px;
+  &::-webkit-scrollbar { width: 577px; height: 20px; }
+}
+@supports not selector(::-webkit-scrollbar) {
+  .grip {
+    overflow: hidden;
+    transform-origin: 100% 100%;
+    clip-path: inset(calc(100% - 15px) 0 0 calc(100% - var(--tw)/60));
+    &:not(:active) { scale: 60 1.3333; }
+  }
+}
+.dw > :not(.grip) {
+  position: absolute;
+  left: calc(100% - var(--a));
+  top: calc(100% - 23px);
+  margin: 0;
+}
+.dw:has(>.grip:active) > :not(.grip) { will-change: transform; }
+@media (max-width: 599px), (max-height: 560px) {
+  .grip { width: var(--a); }
+  .dw {
+    left: calc(50vw - 295.5px*min((100vw - 8px)/591px,(100svh - 16px)/546px));
+    transform-origin: 0 0;
+    scale: min((100vw - 8px)/591px,(100svh - 16px)/546px);
+  }
+}
+@media print { * { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+.fc {
+  display: flex;
+  flex-direction: column;
+  width: 591px;
+  height: 544px;
+  min-width: 320px;
+  min-height: 295px;
+  resize: both;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 3px 3px 24px;
+  contain: layout;
+  background: #c0c0c0;
+  box-shadow: var(--frame);
+  color: #222;
+  font-family: ms,Arial;
+  font-size: 11px;
+  -webkit-font-smoothing: none;
+}
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 2px 3px 3px;
+  background: #000080;
+  user-select: none;
+  & > :first-child {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: bold;
+    color: #fff;
+    letter-spacing: 0;
+    margin-right: 24px;
+  }
+}
+.ico {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14'%3E%3Crect x='1' y='2' width='8' height='11' rx='1' fill='%23008080' stroke='%23000'/%3E%3Crect x='5' y='1' width='8' height='11' rx='1' fill='%23fff' stroke='%23000'/%3E%3Cpath d='M9 4l2 2.5L9 9 7 6.5z' fill='%23c00'/%3E%3C/svg%3E") no-repeat;
+}
+.tb { display: flex; }
+.dw .title .tb { pointer-events: none; }
+.tb b {
+  display: block;
+  box-sizing: border-box;
+  min-width: 16px;
+  min-height: 14px;
+  background: #c0c0c0 no-repeat;
+  box-shadow: var(--raised);
+}
+.tb .mn { background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg width='6' height='2' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='6' height='2' fill='%23000'/%3E%3C/svg%3E"); background-position: bottom 3px left 4px; }
+.tb .mx { background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg width='9' height='9' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M0 0h9v9H0V0zm1 2v6h7V2H1z' fill='%23000'/%3E%3C/svg%3E"); background-position: top 2px left 3px; }
+.tb .cl {
+  margin-left: 2px;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg width='8' height='7' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v1h1v1h1v1h1v1H6V6H5V5H3v1H2v1H0V6h1V5h1V4h1V3H2V2H1V1H0V0z' fill='%23000'/%3E%3C/svg%3E");
+  background-position: top 3px left 4px;
+}
+.menu {
+  display: flex;
+  padding: 1px 0;
+  user-select: none;
+}
+.m {
+  position: relative;
+  padding: 2px 6px;
+  outline: none;
+  cursor: default;
+  &:focus { background: #000080; color: #fff; }
+}
+.pop {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 400;
+  min-width: 150px;
+  padding: 3px;
+  background: #c0c0c0;
+  color: #222;
+  box-shadow: var(--frame);
+}
+.m:focus > .pop, .m:focus-within:not(:has(.mi-k:focus:not(:focus-visible))) > .pop, .pop:has(:active) {
+  display: block;
+}
+.pop label, .pop .mi {
+  position: relative;
+  display: block;
+  padding: 3px 20px;
+  outline: none;
+  cursor: default;
+}
+.pop label:hover, .pop .mi:hover, .pop .mi:has(:focus-visible) { background: #000080; color: #fff; }
+.mi-k {
+  appearance: none;
+  -webkit-appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+.pop label::before, .pop .mi::before {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  margin-left: -14px;
+}
+.pop hr {
+  border: 0;
+  border-top: 1px solid #808080;
+  border-bottom: 1px solid #fff;
+  margin: 3px 1px;
+}
+@container style(--dr3: 0) { .pop .d1::before { content: '✓'; } }
+@container style(--dr3: 1) { .pop .d3::before { content: '✓'; } }
+@container style(--veg: 1) { .pop .vg::before { content: '✓'; } }
+@container style(--ucan: 0) {
+  .pop .game-act-undo {
+    color: #808080;
+    text-shadow: 1px 1px #fff;
+    pointer-events: none;
+  }
+}
+@container style(--game-won: 1) {
+  .pop .game-act-undo {
+    color: #808080;
+    text-shadow: 1px 1px #fff;
+    pointer-events: none;
+  }
+  .pop .ht-m { display: none; }
+}
+#ht:checked ~ .nu-vp .pop .ht-m::before { content: '✓'; }
+#ht:checked ~ .nu-vp .card-suit > .nu-c {
+  --h-top: calc(var(--tab)*max(0,1 - abs(var(--cr) - ((max(0,1 - abs(var(--cl)))*var(--h0) + max(0,1 - abs(var(--cl) - 1))*var(--h1) + max(0,1 - abs(var(--cl) - 2))*var(--h2) + max(0,1 - abs(var(--cl) - 3))*var(--h3) + max(0,1 - abs(var(--cl) - 4))*var(--h4) + max(0,1 - abs(var(--cl) - 5))*var(--h5) + max(0,1 - abs(var(--cl) - 6))*var(--h6) - 1)))) + var(--wst)*max(0,1 - abs(var(--cr) - var(--wtop))));
+  --h-fnd: calc(var(--u)*var(--h-top)*max(0,1 - abs(var(--cell-rank) - var(--cell-top))));
+  --h-base: calc(var(--u)*(var(--wst)*max(0,1 - abs(var(--cr) - var(--wtop))) + var(--tab)*max(0,1 - abs(var(--cr) - var(--cd)))));
+  --h-tab: calc(var(--h-base)*min(1,min(1,abs(var(--cl) - 0))*(max(0,1 - abs(var(--h0)))*max(0,1 - abs(var(--cell-rank) - 12))*min(1,var(--wst) + clamp(0,var(--cd),1)) + clamp(0,var(--h0),1)*max(0,1 - abs(var(--bottom-0) - (var(--cell-rank) + 1)))*max(0,1 - abs(var(--rank-colour-0) - var(--cell-parity)))) + min(1,abs(var(--cl) - 1))*(max(0,1 - abs(var(--h1)))*max(0,1 - abs(var(--cell-rank) - 12))*min(1,var(--wst) + clamp(0,var(--cd),1)) + clamp(0,var(--h1),1)*max(0,1 - abs(var(--bottom-1) - (var(--cell-rank) + 1)))*max(0,1 - abs(var(--rank-colour-1) - var(--cell-parity)))) + min(1,abs(var(--cl) - 2))*(max(0,1 - abs(var(--h2)))*max(0,1 - abs(var(--cell-rank) - 12))*min(1,var(--wst) + clamp(0,var(--cd),1)) + clamp(0,var(--h2),1)*max(0,1 - abs(var(--bottom-2) - (var(--cell-rank) + 1)))*max(0,1 - abs(var(--rank-colour-2) - var(--cell-parity)))) + min(1,abs(var(--cl) - 3))*(max(0,1 - abs(var(--h3)))*max(0,1 - abs(var(--cell-rank) - 12))*min(1,var(--wst) + clamp(0,var(--cd),1)) + clamp(0,var(--h3),1)*max(0,1 - abs(var(--bottom-3) - (var(--cell-rank) + 1)))*max(0,1 - abs(var(--rank-colour-3) - var(--cell-parity)))) + min(1,abs(var(--cl) - 4))*(max(0,1 - abs(var(--h4)))*max(0,1 - abs(var(--cell-rank) - 12))*min(1,var(--wst) + clamp(0,var(--cd),1)) + clamp(0,var(--h4),1)*max(0,1 - abs(var(--bottom-4) - (var(--cell-rank) + 1)))*max(0,1 - abs(var(--rank-colour-4) - var(--cell-parity)))) + min(1,abs(var(--cl) - 5))*(max(0,1 - abs(var(--h5)))*max(0,1 - abs(var(--cell-rank) - 12))*min(1,var(--wst) + clamp(0,var(--cd),1)) + clamp(0,var(--h5),1)*max(0,1 - abs(var(--bottom-5) - (var(--cell-rank) + 1)))*max(0,1 - abs(var(--rank-colour-5) - var(--cell-parity)))) + min(1,abs(var(--cl) - 6))*(max(0,1 - abs(var(--h6)))*max(0,1 - abs(var(--cell-rank) - 12))*min(1,var(--wst) + clamp(0,var(--cd),1)) + clamp(0,var(--h6),1)*max(0,1 - abs(var(--bottom-6) - (var(--cell-rank) + 1)))*max(0,1 - abs(var(--rank-colour-6) - var(--cell-parity))))));
+}
+#ht:checked ~ .nu-vp .nu-c > .kc {
+  box-shadow: inset 0 0 0 calc(var(--h-fnd)*2px) #ff0,inset 0 0 0 calc((1 - var(--h-fnd))*var(--h-tab)*2px) #0ff;
+}
+.dlg, .dkd, .abd {
+  display: none;
+  position: fixed;
+  z-index: 600;
+  left: 50%;
+  top: 64px;
+  translate: -50%;
+  box-sizing: border-box;
+  width: min(340px,100vw - 16px);
+  padding: 3px;
+  background: #c0c0c0;
+  box-shadow: var(--frame);
+  color: #222;
+  font: 11px ms,Arial;
+  -webkit-font-smoothing: none;
+  pointer-events: auto;
+}
+@supports (-moz-appearance: none) { .sol-ur > .dlg, .sol-ur > .dkd, .sol-ur > .abd { left: 50vw; } }
+#hw:checked ~ .dlg, #dk:checked ~ .dkd, #ab:checked ~ .abd { display: block; }
+.dlg .title label, .dkd .title label, .abd .title label { display: block; }
+.dtx {
+  margin: 3px 0 0;
+  padding: 8px 10px 4px;
+  background: #fff;
+  line-height: 1.45;
+  box-shadow: inset -1px -1px #fff,inset 1px 1px #808080,inset -2px -2px #dfdfdf,inset 2px 2px #0a0a0a;
+  & b { display: block; margin-bottom: 6px; }
+  & ol { margin: 0 0 6px; padding-left: 18px; }
+  & li { margin-bottom: 4px; }
+  & p { margin: 0 0 6px; }
+}
+.dkd { width: min(468px,100vw - 16px); user-select: none; }
+.dkg {
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  gap: 8px;
+  margin: 4px 0 6px;
+  padding: 10px;
+  background: #fff;
+  box-shadow: inset -1px -1px #fff,inset 1px 1px #808080,inset -2px -2px #dfdfdf,inset 2px 2px #0a0a0a;
+}
+
+/* Cards & drag */
+.kc, .dkc, .wt > p, .wt > p::before, .wt > p::after {
+  background-image: linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),url(data:image/webp;base64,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),none;
+  background-size: 1px 1px,1px 1px,1px 1px,1px 1px,1300% 500%;
+  background-repeat: no-repeat;
+}
+.kc, .base {
+  clip-path: polygon(2px 0,69px 0,69px 1px,70px 1px,70px 2px,71px 2px,71px 94px,70px 94px,70px 95px,69px 95px,69px 96px,2px 96px,2px 95px,1px 95px,1px 94px,0 94px,0 2px,1px 2px,1px 1px,2px 1px);
+}
+.dkc {
+  display: block;
+  aspect-ratio: 71/96;
+  box-sizing: border-box;
+  border-radius: 4px;
+  border: 1px solid #000;
+  background-position: 0 0,100% 0,0 100%,100% 100%,calc(sibling-index()*100%/12) 100%;
+  cursor: default;
+  image-rendering: pixelated;
+}
+#bk0:checked ~ .dkd .b0, #bk1:checked ~ .dkd .b1, #bk2:checked ~ .dkd .b2, #bk3:checked ~ .dkd .b3, #bk4:checked ~ .dkd .b4, #bk5:checked ~ .dkd .b5, #bk6:checked ~ .dkd .b6, #bk7:checked ~ .dkd .b7, #bk8:checked ~ .dkd .b8, #bk9:checked ~ .dkd .b9, #bk10:checked ~ .dkd .b10, #bk11:checked ~ .dkd .b11 {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+.dka {
+  display: flex;
+  justify-content: center;
+  padding: 2px 0 4px;
+}
+.dkok {
+  min-width: 72px;
+  padding: 4px 12px;
+  text-align: center;
+  background: #c0c0c0;
+  box-shadow: var(--raised);
+  cursor: default;
+  &:active { box-shadow: var(--pressed); }
+}
+.felt {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  container-type: size;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #008000;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+.sol-b {
+  position: relative;
+  flex: none;
+  width: 585px;
+  height: 476px;
+  anchor-scope: all;
+  transform-origin: top center;
+  scale: min(100cqw/585px,100cqh/476px);
+  --cd4: linear-gradient(#000,#000) 0 0/1px 1px no-repeat,linear-gradient(#000,#000) 100% 0/1px 1px no-repeat,linear-gradient(#000,#000) 0 100%/1px 1px no-repeat,linear-gradient(#000,#000) 100% 100%/1px 1px no-repeat;
+}
+.stk-hit {
+  position: absolute;
+  left: 11px;
+  top: 5px;
+  width: 75px;
+  height: 98px;
+  z-index: 83;
+  cursor: pointer;
+}
+.base {
+  position: absolute;
+  box-sizing: border-box;
+  width: 71px;
+  height: 96px;
+  border: 1px solid #000;
+  background: var(--cd4);
+  pointer-events: none;
+  &.f { background: var(--cd4),url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M2 1h1v1H2zm4 0h1v1H6zM4 3h1v1H4zM2 5h1v1H2zm4 0h1v1H6zM0 7h1v1H0z' fill='%23000'/%3E%3C/svg%3E") 0 0/8px 8px; }
+  &.stk::before, &.stk::after { content: ''; position: absolute; }
+  &.stk::before {
+    inset: 17px 6px 16px 6px;
+    border-radius: 50%;
+    border: 7px solid #00ff00;
+    opacity: var(--rec-ok);
+  }
+  &.stk::after {
+    inset: -1px;
+    background: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='71' height='96' shape-rendering='crispEdges'%3E%3Cpath d='M12 19L65 72l-5 5L7 24zM60 19l5 5-53 53-5-5z' fill='%23f00'/%3E%3C/svg%3E") 0 0/71px 96px no-repeat;
+    opacity: calc(1 - var(--rec-ok));
+  }
+}
+.nu-dd {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc((1 + var(--dd-pend))*1px);
+  height: 0;
+  container: pg/inline-size;
+  pointer-events: none;
+}
+.nu-dd-in {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 585px;
+  height: 476px;
+  pointer-events: none;
+}
+.wk-s { display: contents; }
+.wk-o { display: none; }
+.nu-c {
+  height: 0;
+  --su: var(--cell-suit);
+  --pk: max(0,1 - abs(var(--pkd,52) - var(--i)));
+  --cl: round(down,var(--v)/24);
+  --cr: mod(var(--v),24);
+}
+.kc {
+  --rk: var(--cell-rank);
+  position: absolute;
+  left: calc(var(--cx)*1px);
+  top: calc(var(--cy)*1px);
+  width: 71px;
+  height: 96px;
+  box-sizing: border-box;
+  padding: 1px;
+  background-color: #000;
+  background-origin: content-box;
+  background-clip: content-box,content-box,content-box,content-box,content-box,border-box;
+  pointer-events: none;
+  image-rendering: pixelated;
+  background-position: 0 0,100% 0,0 100%,100% 100%,calc((var(--u)*var(--rk) + (1 - var(--u))*var(--bi))*100%/12) calc((var(--u)*var(--su)/4 + 1 - var(--u))*100%);
+  z-index: calc(2*var(--cz) + 120*var(--drag-run));
+  filter: invert(var(--pk));
+}
+.nu-dd-g {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  resize: both;
+  overflow: scroll;
+  opacity: 0;
+  cursor: grab;
+  pointer-events: auto;
+  z-index: calc(2*var(--cz) + 3 + var(--pk)*990);
+  min-width: 71px;
+  min-height: 96px;
+  width: calc(var(--cx)*1px + 71px);
+  height: calc(var(--cy)*1px + 96px);
+  clip-path: inset(calc(100% - 96px*var(--ce)) 0 0 calc(100% - 71px*var(--ce)));
+  &::-webkit-scrollbar { width: 71px; height: 96px; }
+  &:active { cursor: grabbing; }
+}
+@container dwg (width: 1px) {
+  @container style(--ce: 0) and style(--dd-me: 0) { .nu-c > .nu-dd-g:not(:active) { display: none; } }
+}
+@container dwg (width: 2px) {
+  @container style(--ce: 0) and style(--dd-me: 0) { .nu-c > .nu-dd-g:not(:active) { display: none; } }
+}
+.nu-tg {
+  position: absolute;
+  left: var(--tx);
+  top: var(--ty);
+  width: var(--ttw);
+  height: var(--th);
+  z-index: 980;
+  pointer-events: auto;
+  cursor: pointer;
+  scale: clamp(0,52 - var(--pkd,52),1);
+  & .nu-dd-g {
+    position: static;
+    left: auto;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%!important;
+    height: 100%!important;
+    min-width: 0;
+    min-height: 0;
+    resize: none;
+    overflow: visible;
+    clip-path: none;
+    scale: 1 1!important;
+    anchor-name: none;
+    cursor: pointer;
+  }
+}
+@container style(--nu-dragging: 1) {
+  .nu-c {
+    --drag-run: calc(max(0,1 - abs(var(--cl) - var(--dloc)))*clamp(0,var(--cr) - var(--drow) + 1,1)*var(--tab) + max(0,1 - abs(var(--nu-drag-id,-1) - var(--i)))*(1 - var(--tab)));
+    --drag-dy: calc((var(--cr) - var(--drow))*15*var(--tab));
+  }
+}
+@supports selector(::-webkit-scrollbar) {
+  .nu-c { --dd-me: calc(var(--dd-pend)*max(0,1 - abs(var(--i) - var(--nu-drag-hold)))); }
+  @container pg (width: 1px) {
+    .nu-c .nu-dd-g:not(:active) {
+      width: calc(var(--cx)*1px + 71px)!important;
+      height: calc(var(--cy)*1px + 96px)!important;
+    }
+    .nu-dd:not(:has(.nu-c .nu-dd-g:active)) .nu-c .nu-dd-g:hover { anchor-name: --nu-da; }
+  }
+  .nu-c .nu-dd-g:active { anchor-name: --nu-da; }
+  @container style(--dd-me: 1) { .nu-dd-g { anchor-name: --nu-da; } }
+}
+.dd-rd {
+  position: absolute;
+  pointer-events: none;
+  width: anchor-size(--nu-da width,0px);
+  height: anchor-size(--nu-da height,0px);
+}
+.dd-rd2 {
+  width: 100%;
+  height: 100%;
+  container-type: size;
+}
+.dd-ro {
+  margin: 0cqh 0cqw;
+  --dd-gw: round(100cqw/1px);
+  --dd-gh: round(100cqh/1px);
+  --dd-dx: calc(var(--dd-gw) - var(--nu-dx) - 71);
+  --dd-dy: calc(var(--dd-gh) - var(--nu-dy) - 96);
+  --dd-lx: var(--dd-dx);
+  --dd-ly: var(--dd-dy);
+  --dd-mv: calc(clamp(0,52 - var(--nu-drag-hold),1)*clamp(0,abs(var(--dd-lx)) + abs(var(--dd-ly)) - 4,1));
+  --dd-cx: calc(var(--nu-dx) + var(--dd-lx) + 35.5);
+  --dd-cy: calc(var(--nu-dy) + var(--dd-ly) + 48);
+  --dd-it: calc(clamp(0,var(--dd-cy) - 114,1)*clamp(0,520 - var(--dd-cy),1)*clamp(0,var(--dd-cx) - 10,1)*clamp(0,575 - var(--dd-cx),1));
+  --dd-if: calc(clamp(0,var(--dd-cy) - 4,1)*clamp(0,115 - var(--dd-cy),1)*clamp(0,var(--dd-cx) - 256,1)*clamp(0,575 - var(--dd-cx),1));
+  --dd-lt: calc(var(--dd-it)*clamp(0,round(down,(var(--dd-cx) - 5.5)/82),6) + (1 - var(--dd-it))*(var(--dd-if)*(7 + clamp(0,round(down,(var(--dd-cx) - 251.5)/82),3)) + (1 - var(--dd-if))*11));
+  --dda: calc(var(--nu-lseq) + 4*clamp(0,var(--nu-drag-hold),127) + 512*var(--dd-mv) + 1024*clamp(0,var(--nu-ldbl),1) + 2048*var(--dd-pend) + 4096*var(--wk-mv,0));
+  --ddb: var(--dd-lt);
+}
+.dd-k, .dd-kv {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  pointer-events: none;
+  contain: strict;
+}
+.dd-kv { display: none; }
+.dd-w, .dd-wv {
+  position: absolute;
+  top: 0;
+  height: 1px;
+  view-timeline-axis: x;
+  view-timeline-inset: -10000px calc(100% - 10000px);
+}
+.dd-w {
+  left: calc(var(--dda)*-1px);
+  width: calc((var(--ddb) + 1)*1px);
+  view-timeline-name: --dd0;
+}
+@supports selector(::-webkit-scrollbar) and (not (-webkit-hyphens: none)) {
+  @container style(--drag-run: 1) {
+    .kc {
+      animation: dd-arm 16ms steps(1,end) both;
+      left: calc((1 - var(--drag-vis,0))*var(--cx)*1px + var(--drag-vis,0)*(anchor(--nu-da right,0px) - 71px));
+      top: calc((1 - var(--drag-vis,0))*var(--cy)*1px + var(--drag-vis,0)*(anchor(--nu-da bottom,0px) - 96px + var(--drag-dy)*1px));
+    }
+  }
+  .dd-w { left: calc(var(--dd-pend)*var(--dda)*-1px); width: calc((1 + var(--dd-pend)*var(--ddb))*1px); }
+}
+@supports selector(::-webkit-scrollbar) {
+  .game-calc { --ev-mv: calc(var(--in-mv)*(1 - abs(var(--wk-c,0) - var(--swkc)))); }
+  .wk-o {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 1050;
+    pointer-events: auto;
+    scale: var(--nu-dragging);
+    clip-path: polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,calc(var(--nu-dx)*1px) calc(var(--nu-dy)*1px),calc((var(--nu-dx) + 71)*1px) calc(var(--nu-dy)*1px),calc((var(--nu-dx) + 71)*1px) calc((var(--nu-dy) + 96)*1px),calc(var(--nu-dx)*1px) calc((var(--nu-dy) + 96)*1px),calc(var(--nu-dx)*1px) calc(var(--nu-dy)*1px));
+  }
+}
+@supports (-webkit-hyphens: none) {
+  .nu-dd {
+    animation: kdd0 linear both;
+    animation-timeline: --dd0;
+    margin-top: 0cqh;
+  }
+  .nu-dd-in {
+    --dd0n: inherit;
+    margin-top: 0cqh;
+    --wk-vis: round(down,(max(0,round(var(--dd0n))) + 0.5)/4096);
+  }
+  .nu-c .nu-dd-g:active {
+    clip-path: none;
+    &::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      pointer-events: auto;
+    }
+  }
+  .nu-dd:has(.nu-c .nu-dd-g:active) .kc {
+    --wk-dr: calc(var(--drag-run)*var(--wk-vis));
+    left: calc((1 - var(--wk-dr))*var(--cx)*1px + var(--wk-dr)*(anchor(--nu-da right,0px) - 71px));
+    top: calc((1 - var(--wk-dr))*var(--cy)*1px + var(--wk-dr)*(anchor(--nu-da bottom,0px) - 96px + var(--drag-dy)*1px));
+  }
+  .dd-rd { position: fixed; }
+  .sol-dr:has(.nu-c .nu-dd-g:active) .dd-rd2 { animation: dd-arm 16ms steps(1,end) both; }
+  .dd-ro {
+    --dd-w0: var(--dd-gw);
+    --dd-h0: var(--dd-gh);
+    --wk-mv: calc(var(--nu-act)*var(--drag-vis,0)*min(1,abs(var(--dd-gw) - var(--dd-w0)) + abs(var(--dd-gh) - var(--dd-h0))));
+  }
+  @container style(--drag-vis: 1) {
+    .dd-ro {
+      --dd-w0: -1;
+      --dd-h0: -1;
+      transition: --dd-w0 0s linear 10000000s,--dd-h0 0s linear 10000000s;
+    }
+  }
+}
+@supports not selector(::-webkit-scrollbar) {
+  .sol-b { timeline-scope: --ddv; }
+  .nu-dd {
+    animation: kddv linear both;
+    animation-timeline: --ddv;
+    width: calc((1 + round(down,(max(0,round(var(--ddvn))) + .5)/2000))*1px);
+  }
+  .nu-dd-in {
+    --ddvn: inherit;
+    --ddvf: inherit;
+    --dd-vdx: calc(mod(max(0,round(var(--ddvn))),2000) - 700);
+    --dd-vdy: calc(round(var(--ddvf) + var(--ddvn)) - 700);
+  }
+  @container style(--drag-run: 1) {
+    .kc { left: calc((var(--cx) + var(--dd-vdx))*1px); top: calc((var(--cy) + var(--dd-vdy))*1px); }
+  }
+  .nu-c .nu-dd-g {
+    position: absolute;
+    left: -100px;
+    top: -100px;
+    width: calc(var(--cx)*1px + 171px);
+    height: calc(var(--cy)*1px + 196px);
+    min-width: 1px;
+    min-height: 1px;
+    overflow: hidden;
+    transform-origin: 100% 100%;
+    clip-path: inset(calc(100% - 15px*var(--ce)) 0 0 calc(100% - 15px*var(--ce)));
+    &:is(:hover,:active) { anchor-name: --nu-da; }
+    &:not(:active) {
+      width: calc(var(--cx)*1px + 171px)!important;
+      height: calc(var(--cy)*1px + 196px)!important;
+      scale: calc(4.7333*var(--ce)) calc(6.4*var(--ce));
+    }
+    &[style*="width: 1"] { --grip-x: 6000px; }
+    &[style*="height: 1"] { --grip-y: 6000px; }
+  }
+  @container pg (width: 1px) {
+    .nu-c .nu-dd-g:active { width: var(--grip-x,15000px)!important; height: var(--grip-y,15000px)!important; }
+  }
+  .nu-c .nu-dd-g:active { clip-path: none; }
+  .dd-rd {
+    width: anchor-size(--nu-da width,200px);
+    height: anchor-size(--nu-da height,200px);
+    animation: kddv linear both;
+    animation-timeline: --ddv;
+  }
+  .dd-rd2 { --ddvn: inherit; }
+  .dd-ro {
+    --ddvn: inherit;
+    --ff-arm: round(down,(max(0,round(var(--ddvn))) + 0.5)/2000);
+    --dd-w0: var(--dd-gw);
+    --dd-h0: var(--dd-gh);
+    --dd-dx: calc(var(--nu-act)*var(--ff-arm)*clamp(0,3500 - abs(var(--dd-gw) - var(--dd-w0)),1)*(var(--dd-gw) - var(--dd-w0)));
+    --dd-dy: calc(var(--nu-act)*var(--ff-arm)*clamp(0,3500 - abs(var(--dd-gh) - var(--dd-h0)),1)*(var(--dd-gh) - var(--dd-h0)));
+    --dd-lx: calc(var(--nu-act)*var(--dd-dx) + (1 - var(--nu-act))*9999);
+    --dd-ly: calc(var(--nu-act)*var(--dd-dy) + (1 - var(--nu-act))*9999);
+    transition: --dd-w0 0s linear calc(var(--nu-act)*var(--ff-arm)*10000000s),--dd-h0 0s linear calc(var(--nu-act)*var(--ff-arm)*10000000s),--dd-lx 0s linear calc((1 - var(--nu-act))*10000000s),--dd-ly 0s linear calc((1 - var(--nu-act))*10000000s);
+  }
+  .dd-kv { display: block; }
+  .sol-dr:has(.nu-c .nu-dd-g:active) .dd-kv { animation: dd-tk 1s linear infinite; }
+  @container pg (width: 2px) { .dd-kv { animation: dd-tk 1s linear infinite; } }
+  .dd-wv {
+    left: calc((var(--nu-act)*2000 + clamp(0,var(--dd-dx) + 700,1400))*-1px);
+    width: calc((clamp(0,var(--dd-dy) + 700,1400) + 1)*1px);
+    view-timeline-name: --ddv;
+  }
+}
+
+/* Win animation */
+.win-g {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(var(--game-won)*585px);
+  height: 476px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 250;
+  container: win/inline-size;
+}
+.win-t {
+  display: none;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  contain: strict;
+}
+@keyframes wtrail { from{width:1px}to{width:calc((var(--wsteps) + 1)*1px)} }
+.wt { display: none; }
+@container trail (min-width: 1px) { .wt { display: block; } }
+@keyframes woff { to{visibility:hidden} }
+@container win (min-width: 1px) {
+  .win-t {
+    display: block;
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: auto;
+    }
+  }
+  .wc {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 0;
+    container: trail/inline-size;
+    contain: layout style;
+    --wrk: calc(12 - round(down,(sibling-index() - 1)/4));
+    --wsu: mod(sibling-index() - 1,4);
+    --x0: calc(257 + var(--wsu)*82 + 2*round(down,var(--wrk)/4));
+    animation: wtrail calc(var(--wsteps)*20ms) steps(var(--wsteps)) calc(var(--wt0)*10ms + 1ms) forwards;
+    --p1: 0;
+    --y1: 9999;
+    --p2: 0;
+    --y2: 9999;
+    --p3: 0;
+    --y3: 9999;
+  }
+  .wt > p {
+    --wp: var(--p0);
+    --wy: var(--y0);
+    &[b], &[f]::before, &[j]::after { --wp: var(--p1); --wy: var(--y1); }
+    &[c], &[g]::before, &[k]::after { --wp: var(--p2); --wy: var(--y2); }
+    &[d], &[h]::before, &[l]::after { --wp: var(--p3); --wy: var(--y3); }
+  }
+  .wt > p, .wt > p::before, .wt > p::after {
+    --wd0: max(0,abs(2*var(--s) - var(--wp)) - 1.5);
+    --py: round(var(--wy) + .15*var(--wd0)*var(--wd0));
+    position: absolute;
+    width: 71px;
+    height: 96px;
+    box-sizing: border-box;
+    border: 1px solid #000;
+    border-radius: 3px;
+    image-rendering: pixelated;
+    background-position: 0 0,100% 0,0 100%,100% 100%,calc(var(--wrk)*100%/12) calc(var(--wsu)*100%/4);
+    opacity: clamp(0,round(100cqw/1px) - var(--s),1);
+  }
+  .wt > p {
+    --s0: calc((sibling-index() - 1)*3);
+    --s: var(--s0);
+    --py0: var(--py);
+    margin: 0;
+    left: calc((var(--x0) + 2*var(--s0)*var(--dx))*1px);
+    top: calc(var(--py0)*1px);
+    &::before, &::after { content: ''; }
+    &::before {
+      --s: calc(var(--s0) + 1);
+      left: calc(2*var(--dx)*1px - 1px);
+      top: calc((var(--py) - var(--py0))*1px - 1px);
+    }
+    &::after {
+      --s: calc(var(--s0) + 2);
+      left: calc(4*var(--dx)*1px - 1px);
+      top: calc((var(--py) - var(--py0))*1px - 1px);
+    }
+  }
+}
+@container style(--game-won: 1) {
+  .kc { animation: woff 1ms linear var(--dl) forwards; }
+  .nu-dd-g, .nu-tg, .stk-hit { display: none; }
+}
+
+/* Status bar & clock */
+.bar {
+  position: fixed;
+  left: 3px;
+  right: 3px;
+  bottom: 3px;
+  z-index: 300;
+  margin: 0 1px;
+  padding-right: 14px;
+  display: flex;
+  gap: 1px;
+  background: #c0c0c0;
+  user-select: none;
+  pointer-events: none;
+  & > span {
+    flex: 1 1 0;
+    padding: 2px 3px;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    box-shadow: inset -1px -1px #dfdfdf,inset 1px 1px #808080;
+  }
+  & .msg { flex-grow: 2.2; }
+}
+.dl {
+  counter-reset: dl var(--sd);
+  &::before { content: "Deal #" counter(dl); }
+}
+.won {
+  display: inline-block;
+  width: calc(var(--game-won,0)*64px);
+  overflow: hidden;
+  vertical-align: top;
+  white-space: nowrap;
+  opacity: var(--game-won,0);
+  &::before { content: " — Solved!"; }
+}
+.sc {
+  counter-reset: sc var(--score) va var(--vabs);
+  &::before { content: "Score: " counter(sc); }
+}
+@container style(--veg: 1) { .sc::before { content: "Score: $" counter(va); } }
+@container style(--veg: 1) and style(--vneg: 1) { .sc::before { content: "Score: -$" counter(va); } }
+.home {
+  counter-reset: hm var(--home);
+  &::before { content: "Home: " counter(hm); }
+}
+@keyframes clock0 { to{--t:1000000} }
+@keyframes clock1 { to{--t:1000000} }
+.clk-g {
+  display: inline-block;
+  width: calc((1 + var(--clk-tog) + 2*var(--clk-run)*(1 - var(--game-won)))*1px);
+  container: clk/inline-size;
+}
+.time {
+  display: inline-block;
+  width: max-content;
+  contain: layout style;
+  animation: clock0 1000000s steps(1000000) infinite;
+  animation-play-state: paused;
+  --tt: var(--t);
+}
+@container clk (width: 2px) { .time { animation-name: clock1; } }
+@container clk (width: 3px) { .time { animation-name: clock0; animation-play-state: running; } }
+@container clk (width: 4px) { .time { animation-name: clock1; animation-play-state: running; } }
+.dg {
+  display: inline-block;
+  vertical-align: top;
+  --dw: round(1ch,1px);
+  --dn-l: calc(1 + clamp(0,var(--tt) - 9,1) + clamp(0,var(--tt) - 99,1) + clamp(0,var(--tt) - 999,1) + clamp(0,var(--tt) - 9999,1));
+}
+.dg-in {
+  display: inline-flex;
+  margin-left: calc((var(--dn-l) - 5)*var(--dw));
+  & > i {
+    display: inline-grid;
+    width: var(--dw);
+    font-style: normal;
+    --dg-d: mod(round(down,var(--tt)/var(--p)),10);
+    & > i {
+      grid-area: 1/1;
+      font-style: normal;
+      --dg-a: calc(clamp(0,var(--tt) - var(--p) + 1 + clamp(0,2 - var(--p),1),1)*(100% - min(1,abs(var(--dg-d) - (sibling-index() - 1)))*100%));
+      color: color-mix(in srgb,currentColor var(--dg-a),transparent);
+    }
+  }
+}
+
+/* Frame */
+body { --pen-top: 55px; }
+.pen-header {
+  position: fixed;
+  z-index: 11;
+  inset: 0 0 auto;
+  padding: 15.5px 10px;
+  background-color: inherit;
+  color: #fff;
+  text-align: center;
+  font: 14px/24px monospace;
+  & p { margin: 0; }
+}
+.dw {
+  top: var(--pen-top);
+  will-change: transform;
+  &:has(>.grip:active) > .fc { will-change: auto; }
+}
+.fc > [role=dialog] {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  max-width: calc(100% - 16px);
+  max-height: calc(100% - 64px);
+  overflow: auto;
+  & .tb { pointer-events: auto; }
+}
+#hw:checked ~ .nu-vp .dlg, #dk:checked ~ .nu-vp .dkd, #ab:checked ~ .nu-vp .abd { display: block; }
+#bk0:checked ~ .nu-vp .dkd .b0, #bk1:checked ~ .nu-vp .dkd .b1, #bk2:checked ~ .nu-vp .dkd .b2, #bk3:checked ~ .nu-vp .dkd .b3, #bk4:checked ~ .nu-vp .dkd .b4, #bk5:checked ~ .nu-vp .dkd .b5, #bk6:checked ~ .nu-vp .dkd .b6, #bk7:checked ~ .nu-vp .dkd .b7, #bk8:checked ~ .nu-vp .dkd .b8, #bk9:checked ~ .nu-vp .dkd .b9, #bk10:checked ~ .nu-vp .dkd .b10, #bk11:checked ~ .nu-vp .dkd .b11 {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+@media (max-width: 780px) {
+  body { --pen-top: 60px; }
+  .pen-header {
+    padding: 12px 8px;
+    font: 12px/18px monospace;
+    & p {
+      max-width: 50ch;
+      margin: auto;
+      text-wrap: balance;
+    }
+  }
+}
+@media (max-width: 340px) { body { --pen-top: 78px; } }
+@media (height < 480px) {
+  body { --pen-top: 0px; }
+  .pen-header { display: none; }
+}
+@media (max-width: 599px), (max-height: 620px) {
+  .grip { width: var(--a); }
+  .dw {
+    --pen-scale: min(1,(100vw - 8px)/591px,(100svh - var(--pen-top) - 16px)/546px);
+    left: calc(50vw - 295.5px*var(--pen-scale));
+    transform-origin: 0 0;
+    scale: var(--pen-scale);
+  }
+}
+@container style(--ucan: 0) or style(--game-won: 1) { .pop .game-act-undo { display: none; } }
+
+/* Fonts */
+/* "MS Sans Serif" & "MS Sans Serif Bold" by lou (Fontstruct #1384746, #1384862), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/) */
+@font-face { font-family: ms; font-weight: normal; src: url(data:font/woff2;base64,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) format("woff2"); }
+@font-face { font-family: ms; font-weight: bold; src: url(data:font/woff2;base64,d09GMgABAAAAABh4ABAAAAAAQfQAABgWAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP0ZGVE0cGh4GYACDOggkCYRlEQgK4izWYguBVAABNgIkA4MkBCAFijMHgx0MgggbPDoVbFxlho0DGGTtQqKoCWuTJfn/WwInYxxrXLXKkpieimBoUtdUauZuHe2Up1KgmVrHBlFwLTygB5PLMpxXj+n7LD+1YjY+3IX9YX74k9KlOzYmuFx3ctyrFAZzDerxIzT2SS788+VRf19VhW1lIGI588Gd0wOd/RewhIOwuSGWqGDOxsPz4b5p+9QTLAjshbsA1+nqTFqgMqn9baU/9nlIaR7kQsAvmGiCWi3eM+mqBf8mrWpV/hO3JD/+WrNLKgq8ibSOiA/z3Ie5ioQAMW1HV07MX+eHe2tjrlLdl7T6J+B6U61l6e0NtQvH6WSx+LwRGmO5ZIUk/ssIdZtWIowxFsKWOPa533f5HiWi8kyapt4qRWPoX1fsV4Lbcp7xe6gmCCtmXldpjEM4On0FNqL//8ss0Z5zX1X36FdP1GxIyKEdoAGy5JCQUcImpPq97l9V/1dJXVXdI3UpjNQTjtQ9URoHaTa1eoMkpwmRLVwze5nZhhSYqZEzNTZBGYEFzBgYIODXXt8juJONC5Vnu3/ba2z9j5f6oq8xkBaWEDB+mlrN3QUMPc5whciKXDMyrmtFPF7tq3/hgADe/XXEHQDe+fOXAnz0XOEZBOQC5YBBiNUIBxjAOOkyHs7hgIzDAQ5W6j4AR/m14h2NnDZ9KoNJWvz73P8rEYzUA/VuC+/lVeQkNxK7tbXFKNywOo46rvx2m5LgMDShJW3oQD/msZB9HOQRnk7ipBRw+GvxbwaR0IzWdKAzg1nAYg7Uu4Wk8D/R7Ouvvvzskw/ef+/dG9kvTn+x/CL/hf29HvFxjnyOPZntzAZ6R9bh+UFIFAM5kJuXX+B/CdHJ2P+LKExl6eyc3Lz8gsIiNsUlpWXlFSJTJXI1tXX1DY1NzS2tbe0dnV3dPb19/QODQ8Mjo2NifEJsKifFt/T6hnh+8kR7wX5IcUgIqabZzATHD0lneAxgEDeA8aMWYw8c0C3J8Itsk7v9Gz939BWKK042ENNv5BYZGB4Yt13aKQPLO8mEwaNWYbAzcNz8cZRWJ/affOekdMH+l79mPtuE17wTIw+cf334ZAOPIy7OGvh82TT4OWqRXMyfl8AZBHzZ/PrI4CcOOTaG6koMIqbznt7wW/nOEWxOnya43H4wav0Kv4TOVtdKpZz0N9xx6TWOGZyOltGcj4dymD7z9NZymUoQFM1boh7dvbJLltZXu+G6Jo94TTfJj8CHOs59sz6N7iHFYJs6WdKo2djX5mw+scdt+p6slKTvfty4XY/3EZhizyrU6QLWggYFS5rswMT2GJCzPtXcPv2S78Mx1qxs5Mgftd0UDgUVmyIuqPgLFRv/M9R6y7IwvF8oYfK3OSW7U/vXtQ9AptMoX3ZftJSvaQ1a29uDgYdCQYsTbpDNsMXjTLV6lYBulxpacITB/ONdQaK91n4lCuAHkayhaiONXKeM0eloED2BIYEIZRmdj8oa1Fu8u33g/QT+/wBQCLV/Was1/i7xvN5WnZI5aDGfib09pCibL0Uw9z3ZovoPpLXhe/hhRESqTUSvU96FT0+kEL5Arn50+/DE4UULVyBd1E0/p1FWlmlLfzH2Bj/Fp0bqeqSm71K+2n5et7TdCH1fh3qFbNqw3/YqtIz8Xlo+UR6TzdrCLg6vLWYfP2tPoOjvrCEIc3+jFI+S635OMb/u/x2ixOESCBQFBSUHBTs5JRxAfH5zkUeP0OkUBZqvL+TjVhcWgt0UzkXu5NA5FI2cJr71IyhBMR3tSYZTfkMnTEzuWFszJwo14kSGQA5bUqpB6x9ZJ8u/UJYohpReg0isZlGbffMVr95zCuV6uwYNdkO/T4nUumCQFbf3j1lNk3sUsICbVhJXUZe3jaPNJN9a0YMaN5PNvQiJhRROVxz6iCLr+t30HY08sM8IOrm0739ILoFQm6jZZw9OafytJDFPlOQfsR33nGmjf2l+iOsbLDx/DLE6+remvdzndEBgbSEk0ZfLrivtViON5acGMDWo+3ducU5mOehjf8KlJ+/ETLl+BwtxINLMKExFK5/BM6kRzADvRp8NTpw+qWu3xhANdl/BJ1fmkdA0dhDHkHB7E7fLdDGcGLn90JRMK5g+uzpDzotba7tqJ8nRCRW7zC+owBU/XOLVo0SS8+QUS669IhN8FBdMRjD3b3j2sRF6ZB9tYnAPIWme2pQqOprlQ8sBkZFrSjvd1487CkVc53C5J2DNcGOSDAP1wQUf84U6bqw5b938ujIdtrOSXLHXlvcuzxqHQKL5GMiGYZrFPnulXIP9FKqjBAOWcNaLxkZyDe2U4evtnXzZNoKYgFGtGiR1hly9KtZa7ilrazvApLhIh56KGSvLhEZ9DBLidbBEupa/lLmVBvIPf96pBXm04fR3qEOGMAdIrVL9/MfdHCWXW7ljN3xPnf4TNyp0P94k7HfSdKcYm0H0vH/2zvydUSH47JmMVYI+YyPIwH0Gg9UrnwsDATwr6Xua33GtGnYcrn0sm+Fd3G58CILFBRfETrcvMlb3Vqu5Ob87QnLidz3/XxjRbW3JLVQ2E+h9o4yfu8WnfPVCe7h/3gOlp3IRZayCXt1Tvx1V05OxClwt/XHAnL81t0FAWxrwXaXNRHgtGu/0kkJpAEUEOF75HaA0GtSXAZRy2KvNqC4NozeIM6/V5DOauF07KB7uYd0bGXvTozm+rkKJOedAPdsEopqe+CFtiSJpIdMy2/eey0K3N/nZ6mVIFjFneLG2bxvak8CzG9iOfUSY9RZEjsMe7Aw5GE1ny9TMP8Fg+IEZNGoEz95QegAfRMbPp7d2X3bxE15HszPS0ipQ5jIvN+KNZSEvFo/+2ugtKFUbd1+7YN3SoYXx9VqKfPq6jJGOLO1b1br5ao3MIkaXKWNvARhk9txDgWtshgirOX1Wk5mPO24z17j2IHwLUIwOry9zT4lJ5hwSrkt4ql5klE+ZMxE9vioMS/dXt5o06Om6wkBSdTSf9WcLxsoicavtbgz1IHjsa+CkbmcEmtjEd6RAxsxExxTb8qGA4Kc5wdHDwPD9fmR3QhQfYA20a/4IHFleaoq87tDkrG4/JSQN5wBakZCqTZ9xcXU8elwoeOofd4tcCZlErTgJVm30ti1IrCYG6krIuEp4i+tmyb1CqQrKU6bJ3teVCa4npnay4jTrs6lDyIW5fCfTMJjItTM5XnMeDYenKT2IByJjb3qjRWc6ipmyvs2O10nP+jeYfNRzkSwN48rDEhG7/ay212OYOt3B/bV4LXgFayAbMcYpXIXxksRjj6U1k5AkeTKdkJjwJ3uZ5dAi9JurBEy6yiFECx3lxqxBOVwpUZ1prdr0h0Bp4FaXyl/wNOBWnrqnmBF41zaLmXur4e6bOQiSg/vRrMU04yGkt8XzHflu1D77dilQNrSCsbNLJSA878lYiFauZlTxibBRg/S2FBs+aj+OY4gepezKwP/j5cSV9KOkTRlc32iFPJdX81I5/YkE/tvl8f/pofdbDjq0FInyr131OxdwokgFB6TtSYEbxkQ8YFPw0MGPkkA6Zl+3yslVEasD6rgchwoO29O+Y9TyUiXyXHm9ooTevimnmzra7hFp5a87p/vL5r8TXIQxjuwG6Z/H1CIvcmWdvTUWsnnvzq51K0DZyRYBKDx4+pGuFjiQkAct6UJIZy/WyvnJO+9hZSqXR3UB5tTcc0l99aR4uv2+e6YvXb+B/e5X3Xv9d+GnckS8bYIGT8JWoWcI4WXcKx/o6qW3s1+qt177P9niQufX98w4s68g+du++w053/cX/MY83n4XnxQ8UbU81ePibVv4asD5ktrfHfV5yeufZk/kd4hofkSKwu/n8vx56ZpxH7wSDsltjyvH5W+iz3z4nUFf91kYe/lWs9P7ztRtcXgV4Z1J26nNqMpBR7kCBYOgaDBOv77DA7THDamJNZXkvRRO1Qxsv8uk79SGT5zYPWdDaZet1wq6OWtAbW0dsFOFtV/GqWLAxkjRIZ8FGo8XGo6hahKGXTKfxRLl8z6wIBCMQSiyTgCSL5MHGXYJRZ5VH1MRTAAo/jYN4k8IkFgOCX6UuhxPsVtU7AsMoLgY2TShhNCez+ikRw+4j6GUctSkOaptSbri4MUpcio/pvzxboAV1ghxg5EW6KRgaFARHpWpGNo6phygM2KcBrLr1cKeeZFDiwhE15MtBjFPc2s+AMxsWekI7YmtP6r1wioej081pTsrcU7AwClFYz9eiOPJhRICYZax5u7R6arQ7Tt5ih70tHtglmZt9w+qhophpes8BgLePrEyGaGcU4xzbwU0ymNlZIkShqXxcaMxxRgZYr26OUin7qXw0lXVJgJRR1o/+SPchWLLfBvHrXt27VGZ7JjaHHxpZwGWbGHdHq1XY3DZKtyv02ku7mpwsDHZYeJNzb3GU6GYpUUFTMd4Qs6paTltdxrixZvVK25plyReakUYdjdPeJNjQqjwcEX8zK/noeuZGIzYIlc5Nucf5lihxSPEELssrMKfAjwPPIg6qWDMkgmKg/YxbnzYWRXwwNDEwfT+n1XHfthWWjIZlI7wuE4WwTJq7QWqDWTZwkJzZGKhSEHYm4y5wpJKFKiMQXGnpOPTYVlcwwFSXaPS0/2Kq0EDyIEQu4kFE8hVMMwZUqYxFEVR2jsP6Qk9lSB5W/cFvMAwXqvNU822O364msoMEJxAp0DsJUB/t/bfYKLb5FlwVQ8LTtk9+oYet2zuv/l5r+NFnhe6Vi8eN3nRppd28NZkMDQRUt+mUw/f1LWWF0LaHT/Y/dv1AdPuwDM2uOBDxi1qN2nZUDa9dgcC0aAd4GL7u1g6rla7gcQaoWVxsnzEzjxVBZQehUm11KIjS03D2x4+VmZWg634rKQdnZgpFdgMXt5UCTfsY7KF+na1ahXNdBSZOKAoVxanjviXzmKSgzPFemobqqLUZHAeRqsyLG24FFABlLcXH+A2CmFw4yOtcQHUioHtAFdDhOEyLlFLVHYdrYvklO9CzF5EGIcObHKeKzF9OdSI3EWcMyTPYeotg5xrsosNO/gSsFGWw6Ypv4vbynHnUnZHkXyHWeV6jrscnZaPJf+9vgyZimY3l06CiR1VqPNLIdP2RBYGsgGnTaVyNwDlezC1ABZBZEyhlhR9glrosYXDyUR6gycptPPBQ1QwnQGJNjuUswPCdXAJmUYZuJu9ZbprKYfj48Rbtpwj1rikc/EISHQ/dVqdnE3BS1csf1so16Xd8fhgfo2Xk+Lw/GpTQBF/R5wJOl5B5ylKykJXKzm3xYNJos3DxbUbaO1mvAR7Bm63VC5sojzwju+DzSXKbp6R7jKEM8gSnsaBinKQj0A66AAs+SQ5x8iSeQt7FHpEh+XUZFJ5nPArn5qQ2TZ5nbKTdEqHORkpB/MNqnGVEa265VRi9uKgY6nS0iMKLcgXmkSD+NmWOHNRds3cg+136jHCKlwnqudL2pNbKSEjkR8pzgDCib2EIHuU0OocQ+5v4kqjVOHQx4SSRTenOPJsjP3wuDK2BK9FzWXdHCSsdXGVJJ3LM2HCtj+Keva0Iw7N6R0feJihfuDLpTHK7ZJvVVQQLWOboGhKCKJODU1xVomQnKAswu4KmOM5q82g0NjRCoOMZEoKaGrsGB2ntMFgcG6iaIqdj6mvKCiclWSm0y0eCdsXuaETHUtHcpE7kCXez7FeDMlaUTLvaaYX94KrF0/oaDQUPXXTnl9hDLT9yXmJhwrH/NauSVKC+y4yFB5xVS+G7LFpNzxXVAkYiNgpxcuE7xEPjtb+c1ZEL5GNxgNvn2cVipf0CFM9xNWb8ZC5XyBwqEk32T0lxSt9DfnSexJvTG2ez2LDJ+x+eXpZ8Uhyenm76N5XzqYByHmqAjxTPl1rqwaCiUJ4vhhYzkCxWxyULVcoomtzURYCaJTcUpeY0dat0uMJ1uYckEq2tXsYgyhB1yTPH1ubLtKk+Vm4U8kUkiM42k1KSn1ynIo5WCyp3oQAWDYr5QaajNplFdoYX3DbPahaAg40pMKseRTASUNtk4aVwL4B55iS6lPUgY1fwJvEwznZd1RgEPKU0OqVOKuj+ToVVkmZvUwAtFHlS0ce9nMcvupxAjiP0oo8dMmXxZGbTJrJueJRAv5YTk0ple3nfzvL+HiSUhSkN7HHF6eCEgErBbMw7VRybi4F6ltXRhi7AB+78QUjTlvaS87hSsLKsvrLj6sjmCRVG65bIXC0rASngpPXhkKgLADQtEuDg5SRCNASC5cm3fwOI4UCLyai8tgNTole5aEw0EFByfH+rBt28qSHbdGRjdPYQcCUEtI4i3QAAxbQeSgZyqUpnfoCB1zrgdfWEct3cRnChOl0r6UdOyZ3ghKsgeBSX/X0iiyWpVa90fpWphkWex9oOu5Al+Z+6DSRETxQEpfwetZJDBJleRRJOxEINcZk1EXaRhtLEroBjUtlS/qjkHAGVvnfAloEmF0GbmTrxAhfGSIIYgHFRmK1wwWzis03+V/pfOho+JU9CoeKMSudcfAK09N5LczXfQeiNCFm98qcR+VPGDww6oyoQZYBPsNI5Hw3X6BBUezjhRX/JrccXK93A/NgSqhQDSx997RF3F0llGNfW0raN7AIHmI2zBy/oBCPddLNLsQdKom5YkmItvC7irkB2ymTIdctgTJvhMCGbfp9USWsSIpmHS8kveZya5vXTiHJRJuwgkPZzfed3F0Up5UivZxIQfd3LcZWq5I6QgFLHoPdrWPhtBV3Ei2aHlWqknuguTCD7X45xJAxwkfrDo3zQlISrMEQ37k4V0KG/Egj8hq1N7f1v6TNXz0ru1SmxL7wQNoybb3VToac/psBJJ6ylyuKjsB5rV4xGBkQekp0VPzSGgy4M4SRpZJCoQgpWygQVQRnQKiXXKtDuKLKvpecp4dWlBHIyqjk2A3yLEMJVhNXIZwSS7OGBOrvP3GNTeDa/dThmvS3FNz4/6mOiwr6/xbehPxLwUtm/j8f3gtGAiEGdrvCoLO0HNF2gcoyrg6+99aYXxg+p+YJKnX0vDdR0fLPHbbMD/OCfYx7nByCB7CIHH6YCu9JsbSWH6gJ/zy3QFtmXYb2Ci+Ptq/0SqMG2MPRgpa2rE9lHtojeEGvIHKdi8pGsicyazvilbKPcxz6UJn1qd6kUs+UH4C2x6t69KK87RRBMrNGhsLq0x+PjUI55Zfs39XboEwQGC2hzVqLXAQ0Z+pEKk+oGvLZUrX05VDV0Z27VY9yfq36NJetBuxWq2pIez1cjfD1cjVmod6s5nLadKrmMdncruYz3wbVEqbaZdUXKLc3j75IZytbfYl8+0/4Muxy0YoP7T065f63IPMr8v+jTn6p+YfzWUMILRuOrjhwQ3hkAMsySJvOELKIeAIHUOhcICUhKW9qDayRNDZZtuezOaBF7zBWfIfnYkT2Oz26PHIMOYWLln7AUg+ctx0o2t0c2laUV4MkTGI1go5FR9DhqDUge4YEjQ6JAauq9WVAx4l6c3Z4qEWs4GYBhjXR89OC5IDJy5MpQJ+KMvA6cia+vwSH42Q22yARlkQ6xngglz3lTjptQ18ktExxiR3rkF+MOoShpn9GcaThDG0zssHaXjyeD5eUVpCh1TkpODWISTuSsXaZitqQsM5FXhEBy8qJqtEHTc6LFS3qFwsRGFJAeJGyQ97I2na0wlaaOhgdZ3g4gZaGZY3NUUL8EAdJ2EFcD9NS47MMTK5oNU0m0qpRtBUGYcTEwJxED2VOFcblBsssxn6ZoDzWWZaGZYzNGKzBtKl2mFxkQI+XpBQHlgsnFhwPiNiX51oCVyeAPRPgUNxl62Meg398z/9fw+mvgSg836jB/0NYThBVBw4dOXbi1JlzFy5duXbrzr0Hj548e/HqDQqDS0hKScvIyskrKCopq6iqaWhq6+jq6RsYGhmbmJqZW1haWdvY2tl79+HTl28/fgFbzBI5efIVKFSkWDnKVZ7yVaBCFalYJVzjukpVpnJ/1fo9m1d3+Xn3rsGOjWs6d2523jvD+T9+bygny6lyupwpZ8u5cr5cKBdLzd3JRCsZ/+fKw8uXbFt9vZXqFaWsj29s2B2VnUiDC4xL7eTZjUoX5zT+/zev6bRwDqZzarZw2NWl4c3On02qZESK7YanOhlxD+RWY9odgHPXdE5pDMIt1h0h2m1Ch2/x3DMkuzlw7C2Be5TcLhvNKY0pcMJofChbbLQjd1rE4h7kENU3o7Qj6jeTX6/JM3uRqOzJQXdOOtsBAAAA) format("woff2"); }

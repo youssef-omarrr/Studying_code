@@ -7,3 +7,7 @@ fpl_2025-26/
 
 # cache
 __pycache__/
+
+# other
+.agents/
+.opencode/
