@@ -32,6 +32,8 @@
 - [ ] Webhooks
 - [ ] DevOps for Backend Engineers
 
+---
+
 ## Lesson Dictionary
 
 | Lesson | What It Mainly Covers | Example |
