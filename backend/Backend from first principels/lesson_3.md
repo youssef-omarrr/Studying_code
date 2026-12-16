@@ -1,0 +1,8 @@
+- DNS: translates domain/ sub domain names into ip address
+- ip adress comes from server (like aws)
+- before a request comes to us it has to pass a firewall (security group), specifies what ports we allow to pass (ssh is used to login to our instance from the terminal to do different types of operations, http/https for the internet 80/443 port range)
+- reverse poxy, server which sits in front of other servers so that we can manage different types redirects or configs from a centeralized place
+- certbot, manges redirects (redirecting port 80 to 443) and certifcates
+- browser request -> dns -> aws and firewall -> aws instance -> ngnx -> localhost (final server)
+-  browser is the runtime ofr the frontend, server is the runtime for the backend
+-  why cant we run backend logic on frontend: security, api aclls, databsases, computing power

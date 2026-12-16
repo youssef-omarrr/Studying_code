@@ -1,0 +1,5 @@
+- power of learning backend from 1st priciples pors:
+  - seeing the big picture 
+  - faster onboarding
+  - faster in new porjects
+  - choosing the right tool for the right job
