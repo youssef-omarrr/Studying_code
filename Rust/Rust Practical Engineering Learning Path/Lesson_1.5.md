@@ -33,7 +33,7 @@ There are four major reasons.
 
 Consider Python:
 
-```
+```python
 x = 10y = 20print(x + y)
 ```
 
@@ -41,7 +41,7 @@ Python normally executes your program through its runtime (CPython), which handl
 
 Rust:
 
-```
+```rs
 fn main() {
     let x = 10;
     let y = 20;
@@ -75,7 +75,7 @@ Languages such as Java and C# generally use garbage collection (GC).
 
 Imagine you create 1 million objects:
 
-```
+```c#
 var users = new List<User>();
 
 for (int i = 0; i < 1_000_000; i++)
@@ -101,7 +101,7 @@ It uses a system called **ownership** to determine when memory should be release
 
 For example:
 
-```
+```rs
 fn main() {
     let message = String::from("Hello Rust");
 }
@@ -121,7 +121,7 @@ Rust gives developers more control over how data is stored.
 
 For example:
 
-```
+```rs
 let numbers: [i32; 3] = [10, 20, 30];
 ```
 
@@ -129,21 +129,7 @@ This creates a fixed-size array of three 32-bit integers.
 
 Its elements are stored contiguously in memory.
 
-**Conceptual memory layout**
-
-# **10**
-
-i32
-
-# **20**
-
-i32
-
-# **30**
-
-i32
-
-Three adjacent integer values in memory.
+![alt text](../imgs/lesson_1/image.png)
 
 Contiguous memory can improve CPU cache utilization and reduce the overhead of accessing data.
 
@@ -164,7 +150,7 @@ Rust allows you to write high-level code without necessarily paying the runtime 
 
 For example:
 
-```
+```rs
 let numbers = vec![1, 2, 3, 4, 5];
 
 let result: Vec<i32> = numbers
@@ -206,7 +192,7 @@ In Rust, variables are immutable by default.
 
 ### **Immutable example**
 
-```
+```rs
 fn main() {
     let age = 25;
 
@@ -220,7 +206,7 @@ Because Rust doesn't allow reassignment of `age` unless you explicitly permit it
 
 ### **Mutable example**
 
-```
+```rs
 fn main() {
     let mut age = 25;
 
@@ -249,7 +235,7 @@ Rust encourages you to make modifications explicit.
 
 For example:
 
-```
+```rs
 let mut counter = 0;
 
 counter += 1;
@@ -281,34 +267,14 @@ Two important ones are:
 
 For example:
 
-```
+```rs
 let age = 25;
 let name = String::from("Youssef");
 ```
 
 Conceptually:
 
-**Stack**
-
-**age**
-
-# **25**
-
-Integer stored directly in the stack variable.
-
-**name**
-
-## **Pointer**
-
-Heap allocation
-
-The String value holds metadata including a pointer, length, and capacity.
-
-**Heap**
-
-## **Youssef**
-
-Actual dynamically allocated string bytes.
+![alt text](../imgs/lesson_1/image-1.png)
 
 This is a conceptual representation. Rust's actual memory layout can depend on the type and compiler.
 
@@ -324,7 +290,7 @@ Rust has three fundamental ownership rules:
 
 Consider:
 
-```
+```rs
 fn main() {
     let name = String::from("Youssef");
 
@@ -338,7 +304,7 @@ What happened?
 
 Initially:
 
-```
+```rs
 let name = String::from("Youssef");
 ```
 
@@ -346,7 +312,7 @@ let name = String::from("Youssef");
 
 Then:
 
-```
+```rs
 let another_name = name;
 ```
 
@@ -356,7 +322,7 @@ This is called a **move**.
 
 The old variable can no longer be used:
 
-```
+```rs
 println!("{name}"); // Compiler error!
 ```
 
@@ -368,23 +334,13 @@ If both variables owned the same allocation, they could both attempt to free it,
 
 Instead, Rust transfers ownership.
 
-**Ownership transfer**
-
-**name**
-
-Owns String
-
-Move ownership
-
-**another_name**
-
-Now owns String
+![alt text](../imgs/lesson_1/image-2.png)
 
 ### **What about integers?**
 
 Try this:
 
-```
+```rs
 let age = 25;
 let another_age = age;
 
@@ -411,7 +367,7 @@ This is an important distinction:
 
 A `String` can also be explicitly cloned:
 
-```
+```rs
 let name = String::from("Youssef");
 
 let another_name = name.clone();
@@ -433,7 +389,7 @@ Borrowing allows you to use a value without taking ownership of it.
 
 Look at this:
 
-```
+```rs
 fn print_name(name: &String) {
     println!("{name}");
 }
@@ -461,23 +417,13 @@ After the function finishes, `name` is still valid.
 
 No ownership transfer occurred.
 
-**Borrowing**
-
-**name owns String**
-
-## **Youssef**
-
-**print_name(&name)**
-
-Temporarily borrows a reference.
-
-Original owner remains name
+![alt text](../imgs/lesson_1/image-3.png)
 
 ### **What about changing the original value?**
 
 In Rust, you need a mutable reference.
 
-```
+```rs
 fn change_name(name: &mut String) {
     name.push_str(" Omar");
 }
@@ -554,29 +500,7 @@ Rust and C# have different execution models.
 
 ## **How they execute**
 
-**Rust**
-
-Rust source code
-
-Rust compiler (`rustc`)
-
-Native machine code
-
-CPU
-
-**C#**
-
-C# source code
-
-C# compiler
-
-.NET Intermediate Language (IL)
-
-.NET runtime / JIT compiler
-
-Native machine code
-
-CPU
+![alt text](../imgs/lesson_1/image-4.png)
 
 The distinction is that Rust normally compiles ahead of time, while C# normally uses JIT compilation through .NET.
 
@@ -615,7 +539,7 @@ For example, a heavily optimized C# application can be faster than poorly writte
 
 Now let's break down the code you asked about.
 
-```
+```rs
 let path = env::args()
     .nth(1)
     .ok_or("Usage: cargo run -- <file>")?;
@@ -625,7 +549,7 @@ This is a good example because it combines several important Rust concepts.
 
 ## **1.&#x20;**`let path`
 
-```
+```rs
 let path = ...
 ```
 
@@ -637,7 +561,7 @@ In this example, it will be a `String`.
 
 ## **2.&#x20;**`env::args()`
 
-```
+```rs
 env::args()
 ```
 
@@ -649,7 +573,7 @@ In Rust, `::` is used to access something inside a module or type namespace.
 
 For example:
 
-```
+```rs
 std::fs::read_to_string()
 ```
 
@@ -661,13 +585,13 @@ Means:
 
 Similarly:
 
-```
+```rs
 env::args()
 ```
 
 Here, `env` was imported from `std`:
 
-```
+```rs
 use std::{env, fs};
 ```
 
@@ -675,7 +599,7 @@ use std::{env, fs};
 
 For example:
 
-```
+```powershell
 cargo run -- sample.txt
 ```
 
@@ -690,7 +614,7 @@ The `--` tells Cargo that what follows should be passed to your application inst
 
 ## **3. What do the dots mean?**
 
-```
+```rs
 env::args()
     .nth(1)
     .ok_or(...)
@@ -700,7 +624,7 @@ The dot `.` is used to access a method or field on a value.
 
 For example:
 
-```
+```rs
 let name = String::from("Youssef");
 
 name.len();
@@ -714,7 +638,7 @@ When you put multiple method calls together, this is called **method chaining**.
 
 For your example:
 
-```
+```rs
 env::args()
     .nth(1)
     .ok_or(...)
@@ -742,7 +666,7 @@ Extract the successful value or return the error from the function.
 
 You asked about:
 
-```
+```rs
 "Usage: cargo run -- <file>"
 ```
 
@@ -752,19 +676,19 @@ But angle brackets have another very important meaning in Rust: **generics and t
 
 For example:
 
-```
+```rs
 Vec<i32>
 ```
 
 Means a vector containing `i32` integers.
 
-```
+```rs
 Option<String>
 ```
 
 Means an optional String.
 
-```
+```rs
 Result<String, String>
 ```
 
@@ -774,7 +698,7 @@ Think of the angle brackets as specifying what type a generic structure works wi
 
 For example:
 
-```
+```rs
 Vec<i32>
 ```
 
@@ -783,7 +707,7 @@ Vec<i32>
 
 This is similar to generics in C#:
 
-```
+```rs
 List<int>
 ```
 
@@ -793,7 +717,7 @@ The concept is almost identical.
 
 Remember this function from Lesson 1?
 
-```
+```rs
 fn main() -> Result<(), Box<dyn Error>>
 ```
 
@@ -801,7 +725,7 @@ Let's break it down.
 
 First:
 
-```
+```rs
 Result<T, E>
 ```
 
@@ -809,14 +733,14 @@ Result<T, E>
 
 It has two possible variants:
 
-```
+```rs
 Ok(value)
 Err(error)
 ```
 
 For example:
 
-```
+```rs
 fn divide(a: f64, b: f64) -> Result<f64, String> {
     if b == 0.0 {
         return Err("Cannot divide by zero".to_string());
@@ -833,7 +757,7 @@ The function can return:
 
 Now let's understand the types.
 
-```
+```rs
 Result<(), Box<dyn Error>>
 ```
 
@@ -881,7 +805,7 @@ This is another important Rust concept.
 
 You saw:
 
-```
+```rs
 fn main() -> Result<(), Box<dyn Error>> {
     println!("Hello Rust");
 
@@ -901,7 +825,7 @@ It's similar to `void` in C# or C.
 
 For example, in C#:
 
-```
+```c#
 void SayHello()
 {
     Console.WriteLine("Hello");
@@ -910,7 +834,7 @@ void SayHello()
 
 In Rust:
 
-```
+```rs
 fn say_hello() {
     println!("Hello");
 }
@@ -924,7 +848,7 @@ Unlike C#'s `void`, Rust's unit type is an actual type and has a value, also wri
 
 Remember:
 
-```
+```rs
 Result<T, E>
 ```
 
@@ -934,7 +858,7 @@ The second parameter `E` is the error type.
 
 Our function returns:
 
-```
+```rs
 Result<(), Box<dyn Error>>
 ```
 
@@ -945,7 +869,7 @@ That means:
 
 Therefore:
 
-```
+```rs
 Ok(())
 ```
 
@@ -955,19 +879,19 @@ Means:
 
 Compare:
 
-```
+```rs
 Result<String, String>
 ```
 
 A function returning this could return:
 
-```
+```rs
 Ok("Success".to_string())
 ```
 
 Or:
 
-```
+```rs
 Err("Something went wrong".to_string())
 ```
 
@@ -989,7 +913,7 @@ Instead, Rust provides a type called `Result`, which functions can choose to ret
 
 For example:
 
-```
+```rs
 fn add(a: i32, b: i32) -> i32 {
     a + b
 }
@@ -999,7 +923,7 @@ This function returns an `i32`, not a tuple or `Result`.
 
 But:
 
-```
+```rs
 fn read_file() -> Result<String, std::io::Error> {
     std::fs::read_to_string("sample.txt")
 }
@@ -1011,7 +935,7 @@ Technically, `Result` is an enum, not a tuple.
 
 Its simplified definition looks like this:
 
-```
+```rs
 enum Result<T, E> {
     Ok(T),
     Err(E),
@@ -1034,7 +958,7 @@ The compiler makes you deal with the possibility of errors instead of silently i
 
 Imagine calling:
 
-```
+```rs
 let contents = std::fs::read_to_string("sample.txt");
 ```
 
@@ -1046,7 +970,7 @@ You must decide what to do with the possibility of failure.
 
 For example:
 
-```
+```rs
 match contents {
     Ok(text) => println!("{text}"),
     Err(error) => println!("Failed: {error}"),
@@ -1063,7 +987,7 @@ Now that the syntax makes more sense, let's return to our Text Statistics applic
 
 The original code:
 
-```
+```rs
 use std::{env, fs, error::Error};
 
 fn main() -> Result<(), Box<dyn Error>> {
@@ -1153,41 +1077,3 @@ Bytes: 77
 Average word length: 5.5
 Longest word: programming
 ```
-
-# **What you should take away from Lesson 1**
-
-**Knowledge checklist**
-
-0 / 13 understood
-
-Reset
-
-Rust compiles to native machine code and uses AOT compilation.
-
-Rust has no traditional garbage collector.
-
-Ownership determines who is responsible for a value.
-
-Move transfers ownership; Copy duplicates simple values.
-
-Borrowing allows temporary access without ownership transfer.
-
-Immutable variables cannot be reassigned.
-
-Mutable references allow controlled modifications.
-
-Result\<T, E> represents success or failure.
-
-Option\<T> represents a value that may be absent.
-
-? propagates errors.
-
-Box\<dyn Error> is an owning pointer to a dynamically dispatched error.
-
-Ok(()) means successful completion with no meaningful return value.
-
-Cargo manages builds, dependencies and tests.
-
-**For future lessons:** We'll maintain this level of explanation. Every unfamiliar Rust syntax element will be explained, and we'll connect it to C#, C, Python, or TypeScript when that helps.
-
-One final distinction: this chat branch is our Rust Q&A space, so you can ask questions about any concept without interrupting the structured course in the other branch.
