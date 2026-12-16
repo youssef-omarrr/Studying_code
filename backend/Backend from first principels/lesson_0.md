@@ -1,6 +1,6 @@
 # Roadmap for Backend from First Principles
 
-- [ ] High-Level Understanding
+- [x] High-Level Understanding
 - [ ] HTTP Protocol
 - [ ] Routing
 - [ ] Serialization and Deserialization
@@ -38,7 +38,7 @@
 
 | Lesson | What It Mainly Covers | Example |
 |---|---|---|
-| High-Level Understanding | The big picture: client–server model, request/response cycle, and how the backend fits with frontends, databases, and external services. | A browser requests a user profile and the server returns JSON. |
+| High-Level Understanding | The big picture: client-server model, request/response cycle, and how the backend fits with frontends, databases, and external services. | A browser requests a user profile and the server returns JSON. |
 | HTTP Protocol | How HTTP works: methods (GET, POST, PUT, DELETE), status codes, headers, and request/response structure. | `GET /users/123` returns `200 OK` with a JSON body. |
 | Routing | Mapping incoming URLs and HTTP methods to the code that handles them. | `POST /orders` is handled by `createOrderHandler`. |
 | Serialization and Deserialization | Converting data to a transfer/storage format (JSON, Protobuf) and back again. | Turning a struct into JSON bytes to send over HTTP. |
