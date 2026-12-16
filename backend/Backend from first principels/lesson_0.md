@@ -1,7 +1,7 @@
 # Roadmap for Backend from First Principles
 
 - [x] High-Level Understanding
-- [ ] HTTP Protocol
+- [x] HTTP Protocol
 - [ ] Routing
 - [ ] Serialization and Deserialization
 - [ ] Authentication and Authorization
