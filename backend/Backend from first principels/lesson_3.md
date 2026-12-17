@@ -30,14 +30,14 @@ Nginx (pronounced "engine-x") in front of your apps means redirects and configs 
 - **Routing:** `/api` to one service, `/static` from disk, two domains for two apps on one IP.
 - **TLS, caching, limits:** certs, compression, rate limiting and load balancing all live in the proxy, so the app stays dumb about the internet.
 
-## TLS certificate
+## TLS (Transport Layer Security) certificate
 A file on your server that says "I am shop.example.com", stamped by a company the browser trusts.
 
 **What is inside**
 
 - **Domain(s):** the names this file is allowed to speak for. A cert for `shop.example.com` is useless for `bank.com`.
 - **Public key:** think of it as a padlock you hand out. Anyone can snap it shut on a message, but only the matching key opens it. That matching key is the **private key**, it sits on your server and never leaves. That is why the cert is safe to publish: it has the padlock, not the key.
-- **Issued by a CA:** the stamping company (Let's Encrypt, DigiCert). Your browser ships with a list of companies it trusts. The CA checked one thing: that you really control that domain, usually by having you place a file on it.
+- **Issued by a CA (Certificate Authority):** the stamping company (Let's Encrypt, DigiCert). Your browser ships with a list of companies it trusts. The CA checked one thing: that you really control that domain, usually by having you place a file on it.
 - **Expiry date:** so a cert stolen or forgotten years ago stops working. Let's Encrypt uses 90 days.
 
 **Two things people get wrong**
