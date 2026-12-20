@@ -39,11 +39,11 @@ Youssef Omar
 What is happening?
 
 - `String::from("Youssef")` creates an owned `String`.
-- The string's contents are stored in heap-allocated memory.
+- The string's contents are stored in **heap-allocated** memory.
 - `mut` allows us to modify the string.
 - `.push_str()` appends text to the existing string.
 
-A `String` owns its contents, meaning it is responsible for managing that memory.
+A `String` owns its contents, meaning it is responsible for *managing that memory*.
 
 You can also create one using:
 
@@ -86,6 +86,7 @@ Here:
 - `name` owns the complete string.
 - `first_name` borrows part of it.
 - `0..7` selects a byte range, with the end excluded.
+- if `0..=7` then this is an inclusive byte range.
 
 ### **Comparison**
 
