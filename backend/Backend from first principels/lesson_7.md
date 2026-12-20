@@ -34,7 +34,7 @@ Human-readable formats that represent data as text.
 
 Example JSON:
 
-```
+```json
 {
   "id": 123,
   "name": "Sara",

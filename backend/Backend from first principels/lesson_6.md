@@ -90,8 +90,8 @@ req.query.page     // "2"
 
 **Difference:**
 
-- **Path Parameters:** Identify which resource (`/users/123`).
-- **Query Parameters:** Specify how to retrieve or filter resources (`/users?role=admin`).
+- **Path Parameters:** Identify *which* resource (`/users/123`).
+- **Query Parameters:** Specify how to *retrieve* or *filter* resources (`/users?role=admin`).
 
 Query parameters are not limited to GET requests. They can also be used with POST, PUT, and other methods.
 
@@ -157,7 +157,7 @@ Useful for:
 - Returning consistent 404 responses.
 - Providing fallback behavior.
 
-**Important:** Register catch-all routes after your actual routes; otherwise, they may intercept requests before the correct handler.
+**Important:** Register catch-all routes ***after*** your actual routes; otherwise, they may intercept requests before the correct handler.
 
 ## **8. Complete Routing Example**
 
