@@ -34,7 +34,8 @@ There are four major reasons.
 Consider Python:
 
 ```python
-x = 10y = 20print(x + y)
+x = 10y = 20
+print(x + y)
 ```
 
 Python normally executes your program through its runtime (CPython), which handles objects, dynamic types, and other runtime operations.
