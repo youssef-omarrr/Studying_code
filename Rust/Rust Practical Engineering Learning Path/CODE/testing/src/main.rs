@@ -1,5 +1,3 @@
-use std;
-
 fn main() {
     println!("Hello, world!");
 
@@ -7,7 +5,7 @@ fn main() {
     let mut name = String::from("Dani"); // stored in heap
     name.push_str(" Olmo");
 
-    println!({"name"});
+    println!("{}", {name});
 
 
     // you can also create one using '.to_string()' -> both create an OWNED string

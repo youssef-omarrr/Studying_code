@@ -1,0 +1,19 @@
+# Lesson 8: Authentication and autherization
+- authentication: who are you
+- autherization: what can you do
+- cryptographic algorithms -> hashing: algorithm that takes plain text and hash it into a fixed length text
+- assymetric cryptography: share data over untrust medium (like token based authentication systems now)
+- multiactor authentication:
+  - something you know -> passwords, pins
+  - something you have -> cards, otp
+  - something you are -> biometric data
+- currently used, more advanced methods, are:
+  - OAuth 2.0
+  - JWT
+  - zero trust arcitecture
+  - passwordless authentication
+- future tech:
+  - decenteralized identity -> blockchain
+  - behavioral biometrict
+  - post quantum cryptography
+  - 

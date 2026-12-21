@@ -1,7 +1,3 @@
-use std::{env, fs, error::Error};
-
-fn main() -> Result< (), Box<dyn Error> > {
+fn main() {
     println!("Hello, world!");
-
-    Ok(())
 }
