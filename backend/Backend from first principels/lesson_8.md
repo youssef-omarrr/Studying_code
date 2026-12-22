@@ -16,4 +16,7 @@
   - decenteralized identity -> blockchain
   - behavioral biometrict
   - post quantum cryptography
-  - 
+- statelessness of http became a bottleneck in modern dynamic tech -> stateful http -> session (temp server side context for each user)
+- 1.session creation and seesion ids -> in persistent storgae in server side (like database or redis cache)
+- 2. session id is sent to the broswer (client) as cookies 
+- 
