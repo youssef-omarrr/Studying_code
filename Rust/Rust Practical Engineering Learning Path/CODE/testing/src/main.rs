@@ -1,17 +1,17 @@
 fn main() {
-    println!("Hello, world!");
+    println!("Hello, world!\n");
 
-    // 'String' is owned, and expandable text
+    // 1.1. 'String' is owned, and expandable text
     let mut name = String::from("Dani"); // stored in heap
     name.push_str(" Olmo");
 
-    println!("{}", {name.clone()});
+    println!("{}\n", {name.clone()});
 
 
     // you can also create one using '.to_string()' -> both create an OWNED string
     let _name_2 = "Dani".to_string();
 
-    // '&str' is a BORROWED string slice
+    // 1.2. '&str' is a BORROWED string slice
     let _name_3 = "Dani"; // notice no String::from() or to_string() funcitons, just a pure string in ""
     // here name_3 is &str -> DOES NOT OWN THE TEXT
     
@@ -19,7 +19,33 @@ fn main() {
     let first_name = &name[0..4]; // select from 0 to 4, with 4 being excluded
     let last_name = &name[5..=8]; // inclusive
 
+    println!("String indexing:");
     println!("{}", {first_name});
     println!("{}", {last_name});
+
+    /* ======================================================= */
+    println!("\n=======================================================\n");
+    // 2. Vec<T>
+    let mut numbers: Vec<i32> = Vec::new();
+
+    numbers.push(10);
+    numbers.push(20);
+    numbers.push(30);
+
+    println!("Normal print -> {:?}", numbers);
+    println!("pretty print -> {:#?}", numbers);
+
+    let numbers_2 = vec![10, 20, 30];
+    println!("\nRUST is zero indexed! -> {}", numbers_2[0]);
+
+    // This causes a runtime panic because the index does not exist.
+    // println!("{}", numbers_2[10]);
+
+    // a safer way to get an index is using 'get()' as it returns Option<&T>
+    println!("\nUsing get() to get an undefined index:");
+    match numbers_2.get(10){
+        Some(value) => println!("{value}"),
+        None => println!("Index does NOT exist!")
+    }
 
 }
