@@ -19,7 +19,7 @@ fn main() {
     let first_name = &name[0..4]; // select from 0 to 4, with 4 being excluded
     let last_name = &name[5..=8]; // inclusive
 
-    println!("String indexing:");
+    println!("> String indexing:");
     println!("{}", {first_name});
     println!("{}", {last_name});
 
@@ -36,16 +36,30 @@ fn main() {
     println!("pretty print -> {:#?}", numbers);
 
     let numbers_2 = vec![10, 20, 30];
-    println!("\nRUST is zero indexed! -> {}", numbers_2[0]);
+    println!("\n> RUST is zero indexed! -> {}", numbers_2[0]);
 
     // This causes a runtime panic because the index does not exist.
     // println!("{}", numbers_2[10]);
 
     // a safer way to get an index is using 'get()' as it returns Option<&T>
-    println!("\nUsing get() to get an undefined index:");
+    println!("\n> Using get() to get an undefined index:");
     match numbers_2.get(10){
         Some(value) => println!("{value}"),
         None => println!("Index does NOT exist!")
     }
 
+    // iterating through a vector
+    println!("\n> iterating over a vector");
+    for num in &numbers { // &numbers not just numbers so we can use it later (without it it is just consumed)
+        println!("{num}");
+    }
+    println!("{:?}", numbers); // error if not &numbers at the for loop
+
+
+    // modifying elements in the vector
+    println!("\n> modifying elements over a vector");
+    for num in &mut numbers{
+        *num += 5 // notice how we used * to 'dereference' the borrowed variable
+    }
+    println!("{:?}", numbers);
 }
