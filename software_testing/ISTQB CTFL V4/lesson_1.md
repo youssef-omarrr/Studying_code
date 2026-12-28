@@ -1,0 +1,20 @@
+# Leeson 1: Fundamentals of Testing
+- verification vs validation
+- qa vs qc vs testing
+- testing princples:
+  - testing shows precesnces of defects not their absence
+  - axhastive testing is impossible
+  - early testing
+  - defect clustering
+  - tests wear out
+  - testing is context dependent
+  - abscence-of-defects fallacy
+- test activities and tasks:
+  - test planning 
+  - test monitoring and test control
+  - test analysis
+  - test desing
+  - test implementation
+  - test execution
+  - test completion
+- 
