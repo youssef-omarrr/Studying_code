@@ -2,9 +2,9 @@
 
 ## 🎧 Listen
 
-<audio controls src="assets/summary-voice.mp3"></audio>
+<audio controls src="summary-voice.mp3"></audio>
 
-If the player doesn't show, open [assets/summary-voice.mp3](assets/summary-voice.mp3).
+If the player doesn't show, open [summary-voice.mp3](summary-voice.mp3).
 
 ---
 
