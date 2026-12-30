@@ -1,0 +1,270 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "findings.schema.json",
+  "title": "findings.json",
+  "description": "Merged, ranked findings written by findings-lister and read by fixer agents.",
+  "type": "object",
+  "required": [
+    "generated_at",
+    "findings"
+  ],
+  "properties": {
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "project": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "critical": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "high": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "medium": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "low": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "spec_file": {
+      "type": "string",
+      "description": "Active feature prompt log used as the spec, e.g. .cursor/prompts/checkout-flow.md (Cursor) or .claude/prompts/checkout-flow.md (Claude Code)"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "finding": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "severity",
+        "category",
+        "file",
+        "explanation",
+        "evidence",
+        "suggested_fix",
+        "acceptance_check",
+        "files_allowed",
+        "depends_on",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^F-[0-9]{3,}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "severity": {
+          "enum": [
+            "critical",
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "category": {
+          "enum": [
+            "logic",
+            "security",
+            "performance",
+            "maintainability",
+            "dependency",
+            "test",
+            "intent-mismatch"
+          ]
+        },
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "explanation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "detail"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "test",
+                  "code",
+                  "tool",
+                  "data_flow",
+                  "spec"
+                ]
+              },
+              "source": {
+                "type": "string"
+              },
+              "detail": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "spec_reference": {
+          "description": "What the user asked for (from the prompt log). Required for intent-mismatch findings; use it for logic findings when a prompt states the rule.",
+          "type": "object",
+          "required": [
+            "file",
+            "quote"
+          ],
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "entry": {
+              "type": "string",
+              "pattern": "^(P-[0-9]{3,}|summary)$",
+              "description": "Prompt entry id (P-007), or 'summary' for the Requirements & decisions section"
+            },
+            "timestamp": {
+              "type": "string"
+            },
+            "quote": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Exact words from the prompt or summary"
+            }
+          },
+          "additionalProperties": false
+        },
+        "suggested_fix": {
+          "type": "string",
+          "minLength": 1
+        },
+        "acceptance_check": {
+          "type": "object",
+          "required": [
+            "commands"
+          ],
+          "properties": {
+            "tests": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "commands": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "files_allowed": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "depends_on": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^F-[0-9]{3,}$"
+          },
+          "uniqueItems": true
+        },
+        "status": {
+          "enum": [
+            "open",
+            "in-progress",
+            "fixed",
+            "wont-fix"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "test-writer",
+              "static-reviewer"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "fix_summary": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "category": {
+                "const": "intent-mismatch"
+              }
+            },
+            "required": [
+              "category"
+            ]
+          },
+          "then": {
+            "properties": {
+              "spec_reference": true
+            },
+            "required": [
+              "spec_reference"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

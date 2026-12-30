@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": "node .cursor/hooks/log-prompt.mjs --tool cursor",
+        "timeout": 10
+      }
+    ]
+  }
+}
