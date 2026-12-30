@@ -1,5 +1,7 @@
 # code-review-and-tests
 
+Repo: [github.com/youssef-omarrr/code-review-and-tests-skill](https://github.com/youssef-omarrr/code-review-and-tests-skill)
+
 A small team of AI subagents that reads what you asked for (a saved prompt log per feature), reviews a Node.js project, writes tests, lists every problem in one place, and fixes them one at a time while you approve each fix.
 
 | Agent | Does |
@@ -15,50 +17,61 @@ A small team of AI subagents that reads what you asked for (a saved prompt log p
 
 The skill is installed **per project**. Paths below are relative to the project root. Each tool uses only its own folder: Cursor and Grok Build always use `.cursor/`, Claude Code always uses `.claude/`.
 
-You need Node 18 or newer on your `PATH`. Pick one of the three options.
+You need Node 18 or newer on your `PATH`, and git (or a way to download a ZIP). Pick one of the three options.
 
 ### Option 1: Let the AI install it (easiest)
 
-Copy this prompt into the Grok Build, Cursor or Claude Code chat, and replace `<path-to>/code-review-and-tests` with the folder that holds this README (or with the git URL if the skill is in a repo):
+Copy this prompt into the Grok Build, Cursor or Claude Code chat:
 
 ```text
-Install the "code-review-and-tests" skill into this project. The skill source is: <path-to>/code-review-and-tests (if this is a git URL, clone it to a temp folder first).
+Install the "code-review-and-tests" skill into this project from https://github.com/youssef-omarrr/code-review-and-tests-skill
 
-1. Detect which tool you are running in: Cursor or Grok Build -> .cursor/ ; Claude Code -> .claude/. If you cannot tell, ask me.
-2. If you can run shell commands, run the installer from the skill source: install.sh on macOS/Linux, or install.ps1 in PowerShell on Windows, passing this project's root and the tool (cursor, claude). Otherwise copy the files by hand as listed in the README "Option 3: Manual" section.
-3. If .cursor/hooks.json or .claude/settings.json already exists, merge the prompt-log hook into it. Never overwrite or drop existing hooks or settings.
-4. Make sure .gitignore contains .cursor/prompts/ and .claude/prompts/ (add them only if missing).
-5. Do not overwrite an existing agent file in .cursor/agents/ or .claude/agents/ that has different content; skip it and tell me.
-6. Verify: list the installed files; run "node --check" on the installed log-prompt.mjs; run the hook once with sample input, e.g. echo '{"prompt":"install test","hook_event_name":"beforeSubmitPrompt"}' | node .cursor/hooks/log-prompt.mjs --tool cursor (for Claude Code: echo '{"prompt":"install test","hook_event_name":"UserPromptSubmit"}' | node .claude/hooks/log-prompt.mjs --tool claude); confirm <tool-dir>/prompts/ was created and does not appear in "git status".
-7. Report what you installed, what you merged, what you skipped, and the verification results. Remind me to restart the tool.
+1. Clone the repo into a temp folder: git clone --depth 1 https://github.com/youssef-omarrr/code-review-and-tests-skill <temp-folder>. If git is not available, download https://github.com/youssef-omarrr/code-review-and-tests-skill/archive/refs/heads/main.zip and unzip it into a temp folder instead.
+2. Detect which tool you are running in: Cursor or Grok Build -> .cursor/ ; Claude Code -> .claude/. If you cannot tell, ask me.
+3. Run the installer from the temp folder against this project's root: install.sh on macOS/Linux, or install.ps1 in PowerShell on Windows, passing the project root and the tool (cursor, claude). If you cannot run it, copy the files by hand as listed in the README "Option 3: Manual" section.
+4. If .cursor/hooks.json or .claude/settings.json already exists, merge the prompt-log hook into it. Never overwrite or drop existing hooks or settings.
+5. Make sure .gitignore contains .cursor/prompts/ and .claude/prompts/ (add them only if missing).
+6. Do not overwrite an existing agent file in .cursor/agents/ or .claude/agents/ that has different content; skip it and tell me.
+7. Verify: list the installed files; run "node --check" on the installed log-prompt.mjs; run the hook once with sample input, e.g. echo '{"prompt":"install test","hook_event_name":"beforeSubmitPrompt"}' | node .cursor/hooks/log-prompt.mjs --tool cursor (for Claude Code: echo '{"prompt":"install test","hook_event_name":"UserPromptSubmit"}' | node .claude/hooks/log-prompt.mjs --tool claude); confirm <tool-dir>/prompts/ was created and does not appear in "git status".
+8. Delete the temp folder, then report what you installed, what you merged, what you skipped, and the verification results. Remind me to restart the tool.
 ```
 
 ### Option 2: One command
 
-Run the installer from anywhere. The first argument is the project folder (default: the current folder), the second is the tool: `cursor` (default, also for Grok Build), `claude`, or `both`.
+Run these from the project root. They clone the repo to a temp folder, install into the current project, and delete the clone. The installer's first argument is the project folder (`.` = the current folder), the second is the tool: `cursor` (default, also for Grok Build), `claude`, or `both`.
 
 **Windows (PowerShell)**
 ```powershell
-# Cursor / Grok Build, into the current folder
-& "<path-to>\code-review-and-tests\install.ps1"
+# Cursor / Grok Build
+$tmp = Join-Path $env:TEMP "crt-skill"; Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue; git clone --depth 1 https://github.com/youssef-omarrr/code-review-and-tests-skill.git $tmp; & "$tmp\install.ps1" . cursor; Remove-Item $tmp -Recurse -Force
 
-# Claude Code, into a specific project
-& "<path-to>\code-review-and-tests\install.ps1" "C:\path\to\project" claude
+# Claude Code
+$tmp = Join-Path $env:TEMP "crt-skill"; Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue; git clone --depth 1 https://github.com/youssef-omarrr/code-review-and-tests-skill.git $tmp; & "$tmp\install.ps1" . claude; Remove-Item $tmp -Recurse -Force
 
-# Both tools, and overwrite agent files that already exist
-& "<path-to>\code-review-and-tests\install.ps1" "C:\path\to\project" both -Force
+# Both tools
+$tmp = Join-Path $env:TEMP "crt-skill"; Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue; git clone --depth 1 https://github.com/youssef-omarrr/code-review-and-tests-skill.git $tmp; & "$tmp\install.ps1" . both; Remove-Item $tmp -Recurse -Force
 ```
 
 **macOS / Linux (bash)**
 ```bash
-# Cursor / Grok Build, into the current folder
-bash "<path-to>/code-review-and-tests/install.sh"
+# Cursor / Grok Build
+rm -rf /tmp/crt && git clone --depth 1 https://github.com/youssef-omarrr/code-review-and-tests-skill.git /tmp/crt && bash /tmp/crt/install.sh . cursor && rm -rf /tmp/crt
 
-# Claude Code, into a specific project
-bash "<path-to>/code-review-and-tests/install.sh" /path/to/project claude
+# Claude Code
+rm -rf /tmp/crt && git clone --depth 1 https://github.com/youssef-omarrr/code-review-and-tests-skill.git /tmp/crt && bash /tmp/crt/install.sh . claude && rm -rf /tmp/crt
 
-# Both tools, and overwrite agent files that already exist
-bash "<path-to>/code-review-and-tests/install.sh" /path/to/project both --force
+# Both tools
+rm -rf /tmp/crt && git clone --depth 1 https://github.com/youssef-omarrr/code-review-and-tests-skill.git /tmp/crt && bash /tmp/crt/install.sh . both && rm -rf /tmp/crt
+```
+
+**Keep a copy:** clone the repo once, then run its installer in each project. Run `git pull` in the clone to get updates.
+
+```bash
+git clone https://github.com/youssef-omarrr/code-review-and-tests-skill.git ~/code-review-and-tests-skill
+# later, from a project root (macOS / Linux):
+bash ~/code-review-and-tests-skill/install.sh . cursor
+# Windows (PowerShell):
+& "$HOME\code-review-and-tests-skill\install.ps1" . cursor
 ```
 
 What the installer does:
@@ -71,6 +84,8 @@ What the installer does:
 - Is safe to run again: nothing is duplicated.
 
 ### Option 3: Manual
+
+Get the repo first (`git clone https://github.com/youssef-omarrr/code-review-and-tests-skill.git`, or download the ZIP), then copy these files from the repo into the project:
 
 **Cursor / Grok Build**
 ```text
@@ -120,6 +135,10 @@ Notes:
 4. Run `git status`: the prompts folder must not be listed.
 
 If the folder does not appear, the hook did not fire. Cursor / Grok Build: check the Hooks tab and the Hooks output channel. Claude Code: run `/hooks`. Also check that `node --version` works in a terminal.
+
+### Update
+
+Re-run the one-command install from Option 2 (or the installer from a kept copy after `git pull`). This refreshes the skill files, the hook, the rule and the templates and scripts. An agent file that was changed locally is kept unless you add `--force` (macOS / Linux) or `-Force` (Windows); with that flag, changed agent files are overwritten too. Hook settings, `.gitignore` and the saved prompts are never reset.
 
 ### Uninstall
 
