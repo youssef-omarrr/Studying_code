@@ -13,43 +13,121 @@ A small team of AI subagents that reads what you asked for (a saved prompt log p
 
 ## Install
 
-Copy the files into your project. Paths below are relative to the project root. Each tool uses only its own folder: Cursor (including Grok Build's Cursor setup) always uses `.cursor/`, Claude Code always uses `.claude/`.
+The skill is installed **per project**. Paths below are relative to the project root. Each tool uses only its own folder: Cursor and Grok Build always use `.cursor/`, Claude Code always uses `.claude/`.
 
-**Cursor**
+You need Node 18 or newer on your `PATH`. Pick one of the three options.
+
+### Option 1: Let the AI install it (easiest)
+
+Copy this prompt into the Grok Build, Cursor or Claude Code chat, and replace `<path-to>/code-review-and-tests` with the folder that holds this README (or with the git URL if the skill is in a repo):
+
 ```text
-.cursor/skills/code-review-and-tests/SKILL.md
-.cursor/skills/code-review-and-tests/templates/
-.cursor/skills/code-review-and-tests/scripts/
-.cursor/agents/test-writer.md
-.cursor/agents/static-reviewer.md
-.cursor/agents/findings-lister.md
-.cursor/agents/fixer.md
-.cursor/hooks/log-prompt.mjs          <- from hooks/
-.cursor/rules/prompt-log.mdc          <- from rules/
+Install the "code-review-and-tests" skill into this project. The skill source is: <path-to>/code-review-and-tests (if this is a git URL, clone it to a temp folder first).
+
+1. Detect which tool you are running in: Cursor or Grok Build -> .cursor/ ; Claude Code -> .claude/. If you cannot tell, ask me.
+2. If you can run shell commands, run the installer from the skill source: install.sh on macOS/Linux, or install.ps1 in PowerShell on Windows, passing this project's root and the tool (cursor, claude). Otherwise copy the files by hand as listed in the README "Option 3: Manual" section.
+3. If .cursor/hooks.json or .claude/settings.json already exists, merge the prompt-log hook into it. Never overwrite or drop existing hooks or settings.
+4. Make sure .gitignore contains .cursor/prompts/ and .claude/prompts/ (add them only if missing).
+5. Do not overwrite an existing agent file in .cursor/agents/ or .claude/agents/ that has different content; skip it and tell me.
+6. Verify: list the installed files; run "node --check" on the installed log-prompt.mjs; run the hook once with sample input, e.g. echo '{"prompt":"install test","hook_event_name":"beforeSubmitPrompt"}' | node .cursor/hooks/log-prompt.mjs --tool cursor (for Claude Code: echo '{"prompt":"install test","hook_event_name":"UserPromptSubmit"}' | node .claude/hooks/log-prompt.mjs --tool claude); confirm <tool-dir>/prompts/ was created and does not appear in "git status".
+7. Report what you installed, what you merged, what you skipped, and the verification results. Remind me to restart the tool.
 ```
-Then add the hook: copy `templates/hooks.cursor.json` to `.cursor/hooks.json`. If that file already exists, add the `beforeSubmitPrompt` entry to its `hooks` object instead.
+
+### Option 2: One command
+
+Run the installer from anywhere. The first argument is the project folder (default: the current folder), the second is the tool: `cursor` (default, also for Grok Build), `claude`, or `both`.
+
+**Windows (PowerShell)**
+```powershell
+# Cursor / Grok Build, into the current folder
+& "<path-to>\code-review-and-tests\install.ps1"
+
+# Claude Code, into a specific project
+& "<path-to>\code-review-and-tests\install.ps1" "C:\path\to\project" claude
+
+# Both tools, and overwrite agent files that already exist
+& "<path-to>\code-review-and-tests\install.ps1" "C:\path\to\project" both -Force
+```
+
+**macOS / Linux (bash)**
+```bash
+# Cursor / Grok Build, into the current folder
+bash "<path-to>/code-review-and-tests/install.sh"
+
+# Claude Code, into a specific project
+bash "<path-to>/code-review-and-tests/install.sh" /path/to/project claude
+
+# Both tools, and overwrite agent files that already exist
+bash "<path-to>/code-review-and-tests/install.sh" /path/to/project both --force
+```
+
+What the installer does:
+- Checks that Node 18+ is available, and stops before changing anything if an existing `hooks.json` or `settings.json` is not valid JSON.
+- Copies the skill, agents, hook and rule into the right folders (see Option 3).
+- Adds the prompt-log hook to `.cursor/hooks.json` (Cursor / Grok Build) or `.claude/settings.json` (Claude Code). If the file already exists, the hook is merged in and your other hooks and settings stay.
+- Claude Code only: adds the prompt-log rule to the project's `CLAUDE.md`, between two marker comments.
+- Adds `.cursor/prompts/` and `.claude/prompts/` to `.gitignore`.
+- Leaves an existing agent file alone if it has the same name but different content, and tells you. Use `-Force` / `--force` to overwrite it.
+- Is safe to run again: nothing is duplicated.
+
+### Option 3: Manual
+
+**Cursor / Grok Build**
+```text
+SKILL.md                    -> .cursor/skills/code-review-and-tests/SKILL.md
+templates/                  -> .cursor/skills/code-review-and-tests/templates/
+scripts/                    -> .cursor/skills/code-review-and-tests/scripts/
+agents/test-writer.md       -> .cursor/agents/test-writer.md
+agents/static-reviewer.md   -> .cursor/agents/static-reviewer.md
+agents/findings-lister.md   -> .cursor/agents/findings-lister.md
+agents/fixer.md             -> .cursor/agents/fixer.md
+hooks/log-prompt.mjs        -> .cursor/hooks/log-prompt.mjs
+rules/prompt-log.mdc        -> .cursor/rules/prompt-log.mdc
+templates/hooks.cursor.json -> .cursor/hooks.json   (only if .cursor/hooks.json does not exist yet)
+```
+If `.cursor/hooks.json` already exists, add the `beforeSubmitPrompt` entry from `templates/hooks.cursor.json` to its `hooks` object instead of replacing the file.
 
 **Claude Code**
 ```text
-.claude/skills/code-review-and-tests/SKILL.md
-.claude/skills/code-review-and-tests/templates/
-.claude/skills/code-review-and-tests/scripts/
-.claude/agents/test-writer.md
-.claude/agents/static-reviewer.md
-.claude/agents/findings-lister.md
-.claude/agents/fixer.md
-.claude/hooks/log-prompt.mjs          <- from hooks/
+SKILL.md                    -> .claude/skills/code-review-and-tests/SKILL.md
+templates/                  -> .claude/skills/code-review-and-tests/templates/
+scripts/                    -> .claude/skills/code-review-and-tests/scripts/
+agents/test-writer.md       -> .claude/agents/test-writer.md
+agents/static-reviewer.md   -> .claude/agents/static-reviewer.md
+agents/findings-lister.md   -> .claude/agents/findings-lister.md
+agents/fixer.md             -> .claude/agents/fixer.md
+hooks/log-prompt.mjs        -> .claude/hooks/log-prompt.mjs
 ```
-Then add the hook: merge `templates/claude-settings.hooks.json` into `.claude/settings.json` (the `UserPromptSubmit` entry goes under `hooks`). Paste `rules/CLAUDE.prompt-log.md` into your project's `CLAUDE.md`.
+Then merge the `UserPromptSubmit` entry from `templates/claude-settings.hooks.json` into `.claude/settings.json` (under `hooks`), and paste the contents of `rules/CLAUDE.prompt-log.md` into the project's `CLAUDE.md`.
 
-**Both:** the first prompt after install adds `.cursor/prompts/` and `.claude/prompts/` to `.gitignore` for you. To do it now, add those two lines yourself. Check with `git status`: the prompts folder must not show up.
+**Both:** add these two lines to the project's `.gitignore`:
+```text
+.cursor/prompts/
+.claude/prompts/
+```
 
 Notes:
 - The `tools:` line in each agent file limits what the agent can use in Claude Code. Cursor ignores that line, so there "never edit app code" is an instruction only.
 - The agent files must sit directly in the `agents/` folder, not inside the skill folder, or they won't load as subagents.
 - The hook needs Node on your `PATH` (same Node as `node --test`). It works on Windows, macOS and Linux.
-- If you use both tools on one project, install both sets. Each keeps its own log (`.cursor/prompts/` and `.claude/prompts/`); they are not shared. If Cursor also runs your Claude Code hooks, the `--tool claude` hook sees it is inside Cursor and does nothing, so Cursor still writes only to `.cursor/`.
-- Restart Cursor / Claude Code if the hook doesn't fire. Cursor: check the Hooks tab and Hooks output channel. Claude Code: run `/hooks`.
+- If you use both tools on one project, install both sets (`both`). Each keeps its own log (`.cursor/prompts/` and `.claude/prompts/`); they are not shared. If Cursor also runs your Claude Code hooks, the `--tool claude` hook sees it is inside Cursor and does nothing, so Cursor still writes only to `.cursor/`.
+
+### Check it works
+
+1. Restart Cursor / Grok Build / Claude Code so it loads the new files.
+2. Send any prompt.
+3. Check that the prompts folder appeared: `.cursor/prompts/` in Cursor / Grok Build, `.claude/prompts/` in Claude Code.
+4. Run `git status`: the prompts folder must not be listed.
+
+If the folder does not appear, the hook did not fire. Cursor / Grok Build: check the Hooks tab and the Hooks output channel. Claude Code: run `/hooks`. Also check that `node --version` works in a terminal.
+
+### Uninstall
+
+Delete these, depending on the tool:
+
+- Cursor / Grok Build: `.cursor/skills/code-review-and-tests/`, the four agent files in `.cursor/agents/`, `.cursor/hooks/log-prompt.mjs`, `.cursor/rules/prompt-log.mdc`, and the `beforeSubmitPrompt` entry that runs `log-prompt.mjs` in `.cursor/hooks.json` (or the whole file if it has nothing else).
+- Claude Code: `.claude/skills/code-review-and-tests/`, the four agent files in `.claude/agents/`, `.claude/hooks/log-prompt.mjs`, the `UserPromptSubmit` entry that runs `log-prompt.mjs` in `.claude/settings.json`, and the prompt-log block in `CLAUDE.md` (between the `code-review-and-tests:prompt-log` start and end markers).
+- Optional: the saved prompts in `.cursor/prompts/` and `.claude/prompts/`, and their two lines in `.gitignore`.
 
 ## Prompt log
 
